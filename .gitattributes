@@ -1,0 +1,2 @@
+# Preserve the reviewed byte streams, including the original line endings.
+* -text

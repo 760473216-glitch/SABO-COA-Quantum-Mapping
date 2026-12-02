@@ -1,0 +1,14 @@
+/.cache/
+/.venv*/
+/external/
+/reruns/
+/rebuilt/
+/input-sources-*/
+__pycache__/
+*.py[cod]
+*.qpy
+*.qasm
+*.whl
+*.zip
+.env
+.env.*

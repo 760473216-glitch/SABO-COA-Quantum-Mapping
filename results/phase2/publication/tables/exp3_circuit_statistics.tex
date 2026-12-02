@@ -1,0 +1,32 @@
+% Requires longtable, booktabs, array, and either lscape or pdflscape.
+\begingroup
+\setlength{\tabcolsep}{2pt}
+\small
+\begin{landscape}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.0702\linewidth}>{\raggedright\arraybackslash}p{0.0982\linewidth}>{\raggedright\arraybackslash}p{0.0631\linewidth}>{\raggedright\arraybackslash}p{0.0281\linewidth}>{\raggedright\arraybackslash}p{0.0421\linewidth}>{\raggedright\arraybackslash}p{0.1614\linewidth}>{\raggedright\arraybackslash}p{0.0982\linewidth}>{\raggedright\arraybackslash}p{0.1544\linewidth}>{\raggedright\arraybackslash}p{0.1544\linewidth}}
+\toprule
+circuit\_\allowbreak{}id & metric & Method & n & W/\allowbreak{}T/\allowbreak{}L & Mean [95\% CI] & Rank biserial & p & Holm p \\
+\midrule
+\endfirsthead
+\toprule
+circuit\_\allowbreak{}id & metric & Method & n & W/\allowbreak{}T/\allowbreak{}L & Mean [95\% CI] & Rank biserial & p & Holm p \\
+\midrule
+\endhead
+all & swaps & A* & 30 & 30/\allowbreak{}0/\allowbreak{}0 & 67.75 [48.06, 90.05] & 1 & 1.8626e-09 & 3.7253e-09 \\
+all & mapped\_\allowbreak{}cx & A* & 30 & 30/\allowbreak{}0/\allowbreak{}0 & 203.2 [141.9, 269.6] & 1 & 1.8626e-09 & 3.7253e-09 \\
+all & mapped\_\allowbreak{}gates & A* & 30 & 30/\allowbreak{}0/\allowbreak{}0 & 203.2 [142.1, 267.4] & 1 & 1.8626e-09 & 3.7253e-09 \\
+all & mapped\_\allowbreak{}depth & A* & 30 & 30/\allowbreak{}0/\allowbreak{}0 & 111.2 [78.63, 145.3] & 1 & 1.8626e-09 & 3.7253e-09 \\
+all & dir\_\allowbreak{}h\_\allowbreak{}gates & A* & 30 & 0/\allowbreak{}30/\allowbreak{}0 & 0 [0, 0] & 0 & 1 & 1 \\
+all & f\_\allowbreak{}proxy & A* & 30 & 30/\allowbreak{}0/\allowbreak{}0 & 0.07734 [0.04976, 0.108] & 1 & 1.8626e-09 & 3.7253e-09 \\
+all & mapping\_\allowbreak{}seconds & A* & 30 & 0/\allowbreak{}0/\allowbreak{}30 & -9.285 [-13.62, -5.78] & -1 & 1.8626e-09 & 3.7253e-09 \\
+all & swaps & SABRE & 30 & 0/\allowbreak{}0/\allowbreak{}30 & -16.38 [-22.82, -10.85] & -1 & 1.7333e-06 & 1.7333e-06 \\
+all & mapped\_\allowbreak{}cx & SABRE & 30 & 0/\allowbreak{}0/\allowbreak{}30 & -49.14 [-68.06, -32.33] & -1 & 1.7333e-06 & 1.7333e-06 \\
+all & mapped\_\allowbreak{}gates & SABRE & 30 & 0/\allowbreak{}0/\allowbreak{}30 & -49.14 [-68.13, -32.68] & -1 & 1.7333e-06 & 1.7333e-06 \\
+all & mapped\_\allowbreak{}depth & SABRE & 30 & 7/\allowbreak{}1/\allowbreak{}22 & -20 [-31.45, -10.63] & -0.82299 & 0.00010849 & 0.00010849 \\
+all & dir\_\allowbreak{}h\_\allowbreak{}gates & SABRE & 30 & 0/\allowbreak{}30/\allowbreak{}0 & 0 [0, 0] & 0 & 1 & 1 \\
+all & f\_\allowbreak{}proxy & SABRE & 30 & 2/\allowbreak{}0/\allowbreak{}28 & -0.01232 [-0.01743, -0.007395] & -0.88817 & 1.9912e-06 & 1.9912e-06 \\
+all & mapping\_\allowbreak{}seconds & SABRE & 30 & 0/\allowbreak{}0/\allowbreak{}30 & -9.44 [-13.77, -5.797] & -1 & 1.8626e-09 & 3.7253e-09 \\
+\bottomrule
+\end{longtable}
+\end{landscape}
+\endgroup

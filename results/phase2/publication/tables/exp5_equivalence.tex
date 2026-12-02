@@ -1,0 +1,20 @@
+% Requires longtable, booktabs, array, and either lscape or pdflscape.
+\begingroup
+\setlength{\tabcolsep}{2pt}
+\small
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.0551\linewidth}>{\raggedright\arraybackslash}p{0.1542\linewidth}>{\raggedright\arraybackslash}p{0.1322\linewidth}>{\raggedright\arraybackslash}p{0.1542\linewidth}>{\raggedright\arraybackslash}p{0.1322\linewidth}>{\raggedright\arraybackslash}p{0.2423\linewidth}}
+\toprule
+suite & tier1\_\allowbreak{}required & tier1\_\allowbreak{}passed & tier2\_\allowbreak{}required & tier2\_\allowbreak{}passed & max\_\allowbreak{}l2 \\
+\midrule
+\endfirsthead
+\toprule
+suite & tier1\_\allowbreak{}required & tier1\_\allowbreak{}passed & tier2\_\allowbreak{}required & tier2\_\allowbreak{}passed & max\_\allowbreak{}l2 \\
+\midrule
+\endhead
+exp2 & 2280 & 2280 & 1440 & 1440 & 4.1654e-14 \\
+exp3 & 1800 & 1800 & 300 & 300 & 1.123e-15 \\
+exp4 & 1200 & 1200 & 720 & 720 & 6.7833e-15 \\
+exp5 & 350 & 350 & 210 & 210 & 3.2083e-14 \\
+\bottomrule
+\end{longtable}
+\endgroup

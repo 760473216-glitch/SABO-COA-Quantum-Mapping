@@ -1,0 +1,1201 @@
+circuit_id,topology,method,run_id,seed,swaps,mapped_cx,mapped_gates,mapped_depth,dir_h_gates,f_proxy
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Full SABO-COA,0,42,8,78,294,119,0,0.14198494208946727
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm+Schedule,0,42,13,93,309,136,0,0.10658747105982326
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm-only,0,42,9,81,297,149,0,0.10837202706458976
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,SABO-COA w/o key,0,42,11,87,303,128,0,0.12069515514733464
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Full SABO-COA,1,43,8,78,294,119,0,0.14198494208946727
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm+Schedule,1,43,11,87,303,144,0,0.10619404010276942
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm-only,1,43,14,96,312,142,0,0.0985747323917393
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,SABO-COA w/o key,1,43,10,84,300,132,0,0.12047219690555547
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Full SABO-COA,2,44,8,78,294,126,0,0.13425231945272284
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm+Schedule,2,44,12,90,306,142,0,0.10470187019286148
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm-only,2,44,12,90,306,143,0,0.10386759677444572
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,SABO-COA w/o key,2,44,7,75,291,144,0,0.11980579034157839
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Full SABO-COA,3,45,7,75,291,128,0,0.1361656307532154
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm+Schedule,3,45,17,105,321,160,0,0.07797294771070581
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm-only,3,45,12,90,306,130,0,0.11525153263191329
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,SABO-COA w/o key,3,45,9,81,297,150,0,0.10750850952365876
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Full SABO-COA,4,46,8,78,294,119,0,0.14198494208946727
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm+Schedule,4,46,11,87,303,152,0,0.09961054053676452
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm-only,4,46,11,87,303,139,0,0.11052790109398099
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,SABO-COA w/o key,4,46,8,78,294,123,0,0.13751335096978276
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Full SABO-COA,5,47,7,75,291,123,0,0.141722655562649
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm+Schedule,5,47,11,87,303,168,0,0.08764267068969678
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm-only,5,47,13,93,309,144,0,0.09997958074145115
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,SABO-COA w/o key,5,47,8,78,294,123,0,0.13751335096978276
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Full SABO-COA,6,48,9,81,297,125,0,0.13131119005788566
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm+Schedule,6,48,18,108,324,140,0,0.08878439785676834
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm-only,6,48,11,87,303,146,0,0.10450845609218197
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,SABO-COA w/o key,6,48,9,81,297,124,0,0.1323658927640985
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Full SABO-COA,7,49,7,75,291,144,0,0.11980579034157839
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm+Schedule,7,49,14,96,312,133,0,0.10593386295444296
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm-only,7,49,11,87,303,124,0,0.12461986049514019
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,SABO-COA w/o key,7,49,8,78,294,135,0,0.12492593108507434
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Full SABO-COA,8,50,9,81,297,129,0,0.12717575187171476
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm+Schedule,8,50,16,102,318,157,0,0.08231167444001043
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm-only,8,50,12,90,306,125,0,0.11995503690548097
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,SABO-COA w/o key,8,50,10,84,300,126,0,0.1263958937757803
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Full SABO-COA,9,51,8,78,294,132,0,0.12796042166391267
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm+Schedule,9,51,13,93,309,139,0,0.10405982483494018
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm-only,9,51,9,81,297,138,0,0.11834096631465035
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,SABO-COA w/o key,9,51,11,87,303,137,0,0.11231057083932175
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Full SABO-COA,10,52,8,78,294,138,0,0.12196340129655947
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm+Schedule,10,52,16,102,318,135,0,0.09815157327353195
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm-only,10,52,9,81,297,138,0,0.11834096631465035
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,SABO-COA w/o key,10,52,10,84,300,140,0,0.1130035230018615
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Full SABO-COA,11,53,8,78,294,126,0,0.13425231945272284
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm+Schedule,11,53,11,87,303,153,0,0.09881683526664116
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm-only,11,53,14,96,312,132,0,0.10678473279949102
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,SABO-COA w/o key,11,53,8,78,294,140,0,0.12002751526281036
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Full SABO-COA,12,54,8,78,294,119,0,0.14198494208946727
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm+Schedule,12,54,14,96,312,143,0,0.09778928052912797
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm-only,12,54,12,90,306,150,0,0.09821087770112155
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,SABO-COA w/o key,12,54,9,81,297,137,0,0.11929149107474796
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Full SABO-COA,13,55,9,81,297,129,0,0.12717575187171476
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm+Schedule,13,55,13,93,309,163,0,0.08588128817031748
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm-only,13,55,19,111,327,137,0,0.08823996049003577
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,SABO-COA w/o key,13,55,9,81,297,134,0,0.12218911931459984
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Full SABO-COA,14,56,8,78,294,119,0,0.14198494208946727
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm+Schedule,14,56,10,84,300,139,0,0.11391117696089659
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm-only,14,56,12,90,306,132,0,0.11342218194130906
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,SABO-COA w/o key,14,56,9,81,297,126,0,0.13026489131265753
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Full SABO-COA,15,57,8,78,294,132,0,0.12796042166391267
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm+Schedule,15,57,13,93,309,126,0,0.11546482897528547
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm-only,15,57,15,99,315,155,0,0.08619946381713496
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,SABO-COA w/o key,15,57,9,81,297,126,0,0.13026489131265753
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Full SABO-COA,16,58,9,81,297,126,0,0.13026489131265753
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm+Schedule,16,58,13,93,309,132,0,0.11005342971547022
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm-only,16,58,11,87,303,125,0,0.1236268788337213
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,SABO-COA w/o key,16,58,9,81,297,134,0,0.12218911931459984
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Full SABO-COA,17,59,8,78,294,135,0,0.12492593108507434
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm+Schedule,17,59,12,90,306,133,0,0.1125184243362343
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm-only,17,59,12,90,306,153,0,0.09588187644238667
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,SABO-COA w/o key,17,59,7,75,291,123,0,0.141722655562649
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Full SABO-COA,18,60,8,78,294,119,0,0.14198494208946727
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm+Schedule,18,60,16,102,318,135,0,0.09815157327353195
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm-only,18,60,13,93,309,139,0,0.10405982483494018
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,SABO-COA w/o key,18,60,11,87,303,134,0,0.11503863030748605
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Full SABO-COA,19,61,8,78,294,123,0,0.13751335096978276
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm+Schedule,19,61,12,90,306,166,0,0.08641117261409312
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm-only,19,61,15,99,315,161,0,0.0821596213920762
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,SABO-COA w/o key,19,61,8,78,294,132,0,0.12796042166391267
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Full SABO-COA,20,62,8,78,294,132,0,0.12796042166391267
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm+Schedule,20,62,15,99,315,124,0,0.11046115905826676
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm-only,20,62,11,87,303,165,0,0.08977153902153256
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,SABO-COA w/o key,20,62,9,81,297,138,0,0.11834096631465035
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Full SABO-COA,21,63,8,78,294,119,0,0.14198494208946727
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm+Schedule,21,63,11,87,303,151,0,0.10041062091548271
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm-only,21,63,12,90,306,177,0,0.07913197119177255
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,SABO-COA w/o key,21,63,10,84,300,141,0,0.11210310130687048
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Full SABO-COA,22,64,7,75,291,123,0,0.141722655562649
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm+Schedule,22,64,10,84,300,139,0,0.11391117696089659
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm-only,22,64,10,84,300,139,0,0.11391117696089659
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,SABO-COA w/o key,22,64,10,84,300,139,0,0.11391117696089659
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Full SABO-COA,23,65,7,75,291,137,0,0.1267063263634874
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm+Schedule,23,65,10,84,300,150,0,0.10431539928229658
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm-only,23,65,12,90,306,167,0,0.08572264103167458
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,SABO-COA w/o key,23,65,8,78,294,144,0,0.11624743856264316
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Full SABO-COA,24,66,9,81,297,125,0,0.13131119005788566
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm+Schedule,24,66,13,93,309,152,0,0.09378134658646745
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm-only,24,66,14,96,312,149,0,0.09320626728631225
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,SABO-COA w/o key,24,66,9,81,297,150,0,0.10750850952365876
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Full SABO-COA,25,67,7,75,291,137,0,0.1267063263634874
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm+Schedule,25,67,11,87,303,159,0,0.09418566442470762
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm-only,25,67,15,99,315,157,0,0.08483124731655955
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,SABO-COA w/o key,25,67,10,84,300,126,0,0.1263958937757803
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Full SABO-COA,26,68,9,81,297,126,0,0.13026489131265753
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm+Schedule,26,68,11,87,303,162,0,0.09195211824189593
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm-only,26,68,12,90,306,143,0,0.10386759677444572
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,SABO-COA w/o key,26,68,10,84,300,126,0,0.1263958937757803
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Full SABO-COA,27,69,8,78,294,119,0,0.14198494208946727
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm+Schedule,27,69,12,90,306,157,0,0.09286222843655585
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm-only,27,69,9,81,297,147,0,0.11011992539593533
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,SABO-COA w/o key,27,69,7,75,291,123,0,0.141722655562649
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Full SABO-COA,28,70,7,75,291,144,0,0.11980579034157839
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm+Schedule,28,70,15,99,315,160,0,0.08281953449609608
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm-only,28,70,13,93,309,161,0,0.08726644044948671
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,SABO-COA w/o key,28,70,10,84,300,126,0,0.1263958937757803
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Full SABO-COA,29,71,8,78,294,119,0,0.14198494208946727
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm+Schedule,29,71,10,84,300,132,0,0.12047219690555547
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm-only,29,71,12,90,306,158,0,0.09212229429195304
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,SABO-COA w/o key,29,71,9,81,297,126,0,0.13026489131265753
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Full SABO-COA,0,42,2,24,45,23,0,0.6400438639921388
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm+Schedule,0,42,4,30,51,38,0,0.534448137793394
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm-only,0,42,6,36,57,29,0,0.5407368147386036
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,SABO-COA w/o key,0,42,2,24,45,23,0,0.6400438639921388
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Full SABO-COA,1,43,2,24,45,23,0,0.6400438639921388
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm+Schedule,1,43,6,36,57,29,0,0.5407368147386036
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm-only,1,43,5,33,54,32,0,0.5440731413402556
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,SABO-COA w/o key,1,43,2,24,45,23,0,0.6400438639921388
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Full SABO-COA,2,44,2,24,45,24,0,0.6349439399758325
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm+Schedule,2,44,7,39,60,27,0,0.5331387310481104
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm-only,2,44,5,33,54,29,0,0.5572888508991596
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,SABO-COA w/o key,2,44,3,27,48,24,0,0.6160854700146104
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Full SABO-COA,3,45,2,24,45,23,0,0.6400438639921388
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm+Schedule,3,45,5,33,54,31,0,0.5484431833320792
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm-only,3,45,7,39,60,30,0,0.5204957244407356
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,SABO-COA w/o key,3,45,2,24,45,23,0,0.6400438639921388
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Full SABO-COA,4,46,2,24,45,23,0,0.6400438639921388
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm+Schedule,4,46,6,36,57,30,0,0.5364281777480299
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm-only,4,46,6,36,57,30,0,0.5364281777480299
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,SABO-COA w/o key,4,46,2,24,45,23,0,0.6400438639921388
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Full SABO-COA,5,47,2,24,45,24,0,0.6349439399758325
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm+Schedule,5,47,3,27,48,29,0,0.591928413205233
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm-only,5,47,4,30,51,32,0,0.5607273029656381
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,SABO-COA w/o key,5,47,2,24,45,23,0,0.6400438639921388
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Full SABO-COA,6,48,2,24,45,23,0,0.6400438639921388
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm+Schedule,6,48,5,33,54,30,0,0.5528483258748385
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm-only,6,48,6,36,57,27,0,0.5494581887110163
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,SABO-COA w/o key,6,48,2,24,45,23,0,0.6400438639921388
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Full SABO-COA,7,49,2,24,45,23,0,0.6400438639921388
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm+Schedule,7,49,7,39,60,33,0,0.5081525377615806
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm-only,7,49,8,42,63,29,0,0.5090929771267213
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,SABO-COA w/o key,7,49,2,24,45,23,0,0.6400438639921388
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Full SABO-COA,8,50,2,24,45,23,0,0.6400438639921388
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm+Schedule,8,50,7,39,60,30,0,0.5204957244407356
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm-only,8,50,5,33,54,30,0,0.5528483258748385
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,SABO-COA w/o key,8,50,2,24,45,23,0,0.6400438639921388
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Full SABO-COA,9,51,2,24,45,23,0,0.6400438639921388
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm+Schedule,9,51,5,33,54,30,0,0.5528483258748385
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm-only,9,51,3,27,48,31,0,0.5825329229522433
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,SABO-COA w/o key,9,51,2,24,45,23,0,0.6400438639921388
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Full SABO-COA,10,52,2,24,45,23,0,0.6400438639921388
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm+Schedule,10,52,5,33,54,31,0,0.5484431833320792
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm-only,10,52,5,33,54,37,0,0.5227397283261469
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,SABO-COA w/o key,10,52,2,24,45,23,0,0.6400438639921388
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Full SABO-COA,11,53,2,24,45,23,0,0.6400438639921388
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm+Schedule,11,53,4,30,51,26,0,0.5882986319107814
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm-only,11,53,4,30,51,26,0,0.5882986319107814
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,SABO-COA w/o key,11,53,2,24,45,29,0,0.6100474319825466
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Full SABO-COA,12,54,2,24,45,23,0,0.6400438639921388
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm+Schedule,12,54,6,36,57,26,0,0.5538714838637664
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm-only,12,54,6,36,57,26,0,0.5538714838637664
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,SABO-COA w/o key,12,54,2,24,45,23,0,0.6400438639921388
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Full SABO-COA,13,55,2,24,45,23,0,0.6400438639921388
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm+Schedule,13,55,6,36,57,33,0,0.5237071642468772
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm-only,13,55,6,36,57,31,0,0.5321538723439332
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,SABO-COA w/o key,13,55,2,24,45,23,0,0.6400438639921388
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Full SABO-COA,14,56,2,24,45,23,0,0.6400438639921388
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm+Schedule,14,56,3,27,48,23,0,0.6210339211877083
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm-only,14,56,6,36,57,29,0,0.5407368147386036
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,SABO-COA w/o key,14,56,2,24,45,23,0,0.6400438639921388
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Full SABO-COA,15,57,2,24,45,23,0,0.6400438639921388
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm+Schedule,15,57,8,42,63,34,0,0.4891311559699691
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm-only,15,57,6,36,57,29,0,0.5407368147386036
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,SABO-COA w/o key,15,57,2,24,45,30,0,0.6051865220910773
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Full SABO-COA,16,58,2,24,45,23,0,0.6400438639921388
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm+Schedule,16,58,7,39,60,30,0,0.5204957244407356
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm-only,16,58,6,36,57,29,0,0.5407368147386036
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,SABO-COA w/o key,16,58,2,24,45,23,0,0.6400438639921388
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Full SABO-COA,17,59,3,27,48,29,0,0.591928413205233
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm+Schedule,17,59,4,30,51,26,0,0.5882986319107814
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm-only,17,59,4,30,51,30,0,0.569771097233779
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,SABO-COA w/o key,17,59,2,24,45,30,0,0.6051865220910773
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Full SABO-COA,18,60,2,24,45,23,0,0.6400438639921388
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm+Schedule,18,60,5,33,54,37,0,0.5227397283261469
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm-only,18,60,3,27,48,24,0,0.6160854700146104
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,SABO-COA w/o key,18,60,2,24,45,23,0,0.6400438639921388
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Full SABO-COA,19,61,2,24,45,23,0,0.6400438639921388
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm+Schedule,19,61,6,36,57,26,0,0.5538714838637664
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm-only,19,61,5,33,54,26,0,0.5708255742443993
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,SABO-COA w/o key,19,61,2,24,45,23,0,0.6400438639921388
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Full SABO-COA,20,62,2,24,45,23,0,0.6400438639921388
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm+Schedule,20,62,5,33,54,24,0,0.5800322403531406
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm-only,20,62,5,33,54,26,0,0.5708255742443993
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,SABO-COA w/o key,20,62,2,24,45,23,0,0.6400438639921388
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Full SABO-COA,21,63,2,24,45,23,0,0.6400438639921388
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm+Schedule,21,63,4,30,51,35,0,0.5474300529564462
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm-only,21,63,4,30,51,35,0,0.5474300529564462
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,SABO-COA w/o key,21,63,2,24,45,23,0,0.6400438639921388
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Full SABO-COA,22,64,2,24,45,23,0,0.6400438639921388
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm+Schedule,22,64,5,33,54,31,0,0.5484431833320792
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm-only,22,64,5,33,54,25,0,0.5754104940647563
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,SABO-COA w/o key,22,64,2,24,45,23,0,0.6400438639921388
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Full SABO-COA,23,65,2,24,45,23,0,0.6400438639921388
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm+Schedule,23,65,4,30,51,36,0,0.5430680836737368
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm-only,23,65,4,30,51,28,0,0.578960756014548
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,SABO-COA w/o key,23,65,3,27,48,27,0,0.6014754403647491
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Full SABO-COA,24,66,2,24,45,23,0,0.6400438639921388
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm+Schedule,24,66,8,42,63,30,0,0.5050364809291213
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm-only,24,66,7,39,60,29,0,0.5246763906040522
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,SABO-COA w/o key,24,66,2,24,45,23,0,0.6400438639921388
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Full SABO-COA,25,67,2,24,45,24,0,0.6349439399758325
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm+Schedule,25,67,8,42,63,27,0,0.5173039775972504
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm-only,25,67,6,36,57,29,0,0.5407368147386036
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,SABO-COA w/o key,25,67,2,24,45,23,0,0.6400438639921388
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Full SABO-COA,26,68,2,24,45,23,0,0.6400438639921388
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm+Schedule,26,68,5,33,54,26,0,0.5708255742443993
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm-only,26,68,5,33,54,26,0,0.5708255742443993
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,SABO-COA w/o key,26,68,2,24,45,23,0,0.6400438639921388
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Full SABO-COA,27,69,2,24,45,24,0,0.6349439399758325
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm+Schedule,27,69,5,33,54,26,0,0.5708255742443993
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm-only,27,69,5,33,54,26,0,0.5708255742443993
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,SABO-COA w/o key,27,69,2,24,45,23,0,0.6400438639921388
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Full SABO-COA,28,70,3,27,48,27,0,0.6014754403647491
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm+Schedule,28,70,5,33,54,30,0,0.5528483258748385
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm-only,28,70,4,30,51,33,0,0.5562593800624226
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,SABO-COA w/o key,28,70,2,24,45,24,0,0.6349439399758325
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Full SABO-COA,29,71,2,24,45,23,0,0.6400438639921388
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm+Schedule,29,71,6,36,57,32,0,0.5279136249693087
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm-only,29,71,6,36,57,35,0,0.5153945280440323
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,SABO-COA w/o key,29,71,2,24,45,23,0,0.6400438639921388
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Full SABO-COA,0,42,4,36,64,27,0,0.545623500800185
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm+Schedule,0,42,6,42,70,32,0,0.4935514771632268
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm-only,0,42,8,48,76,29,0,0.4759558741999239
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,SABO-COA w/o key,0,42,4,36,64,30,0,0.5326844267393038
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Full SABO-COA,1,43,4,36,64,29,0,0.5369629936016688
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm+Schedule,1,43,7,45,73,32,0,0.4788925047400017
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm-only,1,43,7,45,73,32,0,0.4788925047400017
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,SABO-COA w/o key,1,43,6,42,70,27,0,0.5136936950500548
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Full SABO-COA,2,44,5,39,67,28,0,0.5251994899924982
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm+Schedule,2,44,10,54,82,40,0,0.4103552030563725
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm-only,2,44,7,45,73,27,0,0.4984364786133731
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,SABO-COA w/o key,2,44,7,45,73,27,0,0.4984364786133731
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Full SABO-COA,3,45,4,36,64,24,0,0.5588768690832152
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm+Schedule,3,45,11,57,85,45,0,0.3825548822545107
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm-only,3,45,11,57,85,33,0,0.4211007541168019
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,SABO-COA w/o key,3,45,4,36,64,30,0,0.5326844267393038
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Full SABO-COA,4,46,4,36,64,29,0,0.5369629936016688
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm+Schedule,4,46,10,54,82,38,0,0.4169736930312229
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm-only,4,46,10,54,82,32,0,0.4374765627706328
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,SABO-COA w/o key,4,46,4,36,64,29,0,0.5369629936016688
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Full SABO-COA,5,47,4,36,64,24,0,0.5588768690832152
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm+Schedule,5,47,7,45,73,30,0,0.48661641129229
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm-only,5,47,7,45,73,43,0,0.4385510199969333
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,SABO-COA w/o key,5,47,4,36,64,29,0,0.5369629936016688
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Full SABO-COA,6,48,5,39,67,30,0,0.5168631665807198
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm+Schedule,6,48,9,51,79,37,0,0.43318900811675826
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm-only,6,48,9,51,79,33,0,0.44727523398631386
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,SABO-COA w/o key,6,48,6,42,70,28,0,0.509600539940231
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Full SABO-COA,7,49,5,39,67,30,0,0.5168631665807198
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm+Schedule,7,49,12,60,88,32,0,0.41187549967673137
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm-only,7,49,10,54,82,39,0,0.4136512111344448
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,SABO-COA w/o key,7,49,4,36,64,28,0,0.541275926278908
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Full SABO-COA,8,50,4,36,64,27,0,0.545623500800185
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm+Schedule,8,50,12,60,88,37,0,0.3957256303349896
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm-only,8,50,10,54,82,36,0,0.423698930548741
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,SABO-COA w/o key,8,50,7,45,73,30,0,0.48661641129229
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Full SABO-COA,9,51,4,36,64,27,0,0.545623500800185
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm+Schedule,9,51,8,48,76,34,0,0.4572933774337986
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm-only,9,51,6,42,70,38,0,0.4704205885462829
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,SABO-COA w/o key,9,51,7,45,73,29,0,0.4905249559155723
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Full SABO-COA,10,52,5,39,67,28,0,0.5251994899924982
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm+Schedule,10,52,10,54,82,39,0,0.4136512111344448
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm-only,10,52,11,57,85,33,0,0.4211007541168019
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,SABO-COA w/o key,10,52,5,39,67,28,0,0.5251994899924982
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Full SABO-COA,11,53,4,36,64,27,0,0.545623500800185
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm+Schedule,11,53,10,54,82,34,0,0.4305326373064605
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm-only,11,53,10,54,82,34,0,0.4305326373064605
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,SABO-COA w/o key,11,53,6,42,70,33,0,0.4896188169608956
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Full SABO-COA,12,54,4,36,64,29,0,0.5369629936016688
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm+Schedule,12,54,7,45,73,39,0,0.4528116051162487
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm-only,12,54,12,60,88,36,0,0.3989041324340727
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,SABO-COA w/o key,12,54,7,45,73,32,0,0.4788925047400017
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Full SABO-COA,13,55,4,36,64,28,0,0.541275926278908
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm+Schedule,13,55,10,54,82,37,0,0.42032286138668234
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm-only,13,55,13,63,91,34,0,0.3932989897840706
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,SABO-COA w/o key,13,55,5,39,67,26,0,0.5336702673420286
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Full SABO-COA,14,56,4,36,64,27,0,0.545623500800185
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm+Schedule,14,56,9,51,79,36,0,0.4366684192694634
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm-only,14,56,9,51,79,36,0,0.4366684192694634
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,SABO-COA w/o key,14,56,5,39,67,27,0,0.5294179372029187
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Full SABO-COA,15,57,4,36,64,24,0,0.5588768690832152
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm+Schedule,15,57,11,57,85,36,0,0.41111464861251285
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm-only,15,57,9,51,79,28,0,0.46552888256237696
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,SABO-COA w/o key,15,57,5,39,67,32,0,0.5086591629623722
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Full SABO-COA,16,58,4,36,64,24,0,0.5588768690832152
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm+Schedule,16,58,12,60,88,30,0,0.41851851003749546
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm-only,16,58,9,51,79,35,0,0.4401757773500517
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,SABO-COA w/o key,16,58,4,36,64,29,0,0.5369629936016688
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Full SABO-COA,17,59,5,39,67,28,0,0.5251994899924982
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm+Schedule,17,59,11,57,85,34,0,0.41774538744582135
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm-only,17,59,10,54,82,39,0,0.4136512111344448
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,SABO-COA w/o key,17,59,6,42,70,29,0,0.5055399994389074
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Full SABO-COA,18,60,4,36,64,31,0,0.5284399518620735
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm+Schedule,18,60,8,48,76,32,0,0.464668918456719
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm-only,18,60,11,57,85,34,0,0.41774538744582135
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,SABO-COA w/o key,18,60,4,36,64,29,0,0.5369629936016688
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Full SABO-COA,19,61,4,36,64,24,0,0.5588768690832152
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm+Schedule,19,61,11,57,85,34,0,0.41774538744582135
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm-only,19,61,10,54,82,40,0,0.4103552030563725
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,SABO-COA w/o key,19,61,4,36,64,31,0,0.5284399518620735
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Full SABO-COA,20,62,5,39,67,28,0,0.5251994899924982
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm+Schedule,20,62,11,57,85,34,0,0.41774538744582135
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm-only,20,62,10,54,82,35,0,0.4271021165869778
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,SABO-COA w/o key,20,62,4,36,64,29,0,0.5369629936016688
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Full SABO-COA,21,63,5,39,67,28,0,0.5251994899924982
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm+Schedule,21,63,12,60,88,36,0,0.3989041324340727
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm-only,21,63,11,57,85,38,0,0.4045891573745025
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,SABO-COA w/o key,21,63,5,39,67,28,0,0.5251994899924982
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Full SABO-COA,22,64,5,39,67,28,0,0.5251994899924982
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm+Schedule,22,64,10,54,82,41,0,0.4070854578513641
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm-only,22,64,6,42,70,36,0,0.47800785422749587
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,SABO-COA w/o key,22,64,6,42,70,28,0,0.509600539940231
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Full SABO-COA,23,65,4,36,64,27,0,0.545623500800185
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm+Schedule,23,65,7,45,73,31,0,0.48273901028542904
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm-only,23,65,8,48,76,34,0,0.4572933774337986
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,SABO-COA w/o key,23,65,5,39,67,29,0,0.5210146557287056
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Full SABO-COA,24,66,5,39,67,26,0,0.5336702673420286
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm+Schedule,24,66,8,48,76,29,0,0.4759558741999239
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm-only,24,66,8,48,76,40,0,0.4358617686389392
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,SABO-COA w/o key,24,66,6,42,70,27,0,0.5136936950500548
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Full SABO-COA,25,67,5,39,67,28,0,0.5251994899924982
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm+Schedule,25,67,8,48,76,38,0,0.4428916459858607
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm-only,25,67,10,54,82,36,0,0.423698930548741
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,SABO-COA w/o key,25,67,4,36,64,25,0,0.5544236905947633
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Full SABO-COA,26,68,4,36,64,27,0,0.545623500800185
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm+Schedule,26,68,8,48,76,32,0,0.464668918456719
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm-only,26,68,8,48,76,32,0,0.464668918456719
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,SABO-COA w/o key,26,68,5,39,67,27,0,0.5294179372029187
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Full SABO-COA,27,69,4,36,64,24,0,0.5588768690832152
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm+Schedule,27,69,8,48,76,32,0,0.464668918456719
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm-only,27,69,11,57,85,33,0,0.4211007541168019
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,SABO-COA w/o key,27,69,4,36,64,29,0,0.5369629936016688
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Full SABO-COA,28,70,4,36,64,27,0,0.545623500800185
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm+Schedule,28,70,7,45,73,42,0,0.442073499287535
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm-only,28,70,6,42,70,29,0,0.5055399994389074
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,SABO-COA w/o key,28,70,5,39,67,24,0,0.5422776671945747
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Full SABO-COA,29,71,4,36,64,29,0,0.5369629936016688
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm+Schedule,29,71,10,54,82,34,0,0.4305326373064605
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm-only,29,71,8,48,76,36,0,0.4500349060129542
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,SABO-COA w/o key,29,71,8,48,76,30,0,0.4721634172604977
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Full SABO-COA,0,42,11,81,129,55,0,0.27195974495011677
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm+Schedule,0,42,14,90,138,66,0,0.22751155678483506
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm-only,0,42,17,99,147,62,0,0.21459403061424445
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,SABO-COA w/o key,0,42,10,78,126,56,0,0.27805114355622645
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Full SABO-COA,1,43,9,75,123,53,0,0.29352302148415904
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm+Schedule,1,43,16,96,144,57,0,0.2301886110783138
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm-only,1,43,16,96,144,54,0,0.2357799656162067
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,SABO-COA w/o key,1,43,13,87,135,59,0,0.24798097852203502
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Full SABO-COA,2,44,10,78,126,52,0,0.2870926730919103
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm+Schedule,2,44,18,102,150,64,0,0.20491535796743668
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm-only,2,44,11,81,129,56,0,0.26979274654146296
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,SABO-COA w/o key,2,44,10,78,126,65,0,0.25873517969470555
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Full SABO-COA,3,45,9,75,123,53,0,0.29352302148415904
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm+Schedule,3,45,16,96,144,59,0,0.22653490092774925
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm-only,3,45,13,87,135,60,0,0.24600504496638242
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,SABO-COA w/o key,3,45,15,93,141,62,0,0.22793261307822166
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Full SABO-COA,4,46,12,84,132,58,0,0.2576244878588532
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm+Schedule,4,46,19,105,153,66,0,0.19567321519024328
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm-only,4,46,20,108,156,74,0,0.1780910596928022
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,SABO-COA w/o key,4,46,13,87,135,62,0,0.24210028562284586
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Full SABO-COA,5,47,9,75,123,53,0,0.29352302148415904
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm+Schedule,5,47,18,102,150,61,0,0.20989281715313626
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm-only,5,47,18,102,150,68,0,0.1984618729605774
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,SABO-COA w/o key,5,47,17,99,147,56,0,0.22514575972826636
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Full SABO-COA,6,48,10,78,126,52,0,0.2870926730919103
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm+Schedule,6,48,24,120,168,53,0,0.18673508609383574
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm-only,6,48,21,111,159,62,0,0.19021290229705418
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,SABO-COA w/o key,6,48,15,93,141,64,0,0.2243147116618685
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Full SABO-COA,7,49,11,81,129,62,0,0.25714858223710596
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm+Schedule,7,49,19,105,153,71,0,0.1880007586797657
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm-only,7,49,17,99,147,78,0,0.18881128298021213
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,SABO-COA w/o key,7,49,16,96,144,65,0,0.21591806802649302
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Full SABO-COA,8,50,8,72,120,57,0,0.29298080107181573
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm+Schedule,8,50,16,96,144,55,0,0.23390125077046187
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm-only,8,50,18,102,150,58,0,0.21499118040474402
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,SABO-COA w/o key,8,50,13,87,135,58,0,0.24997278294495742
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Full SABO-COA,9,51,11,81,129,47,0,0.28993421686043713
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm+Schedule,9,51,13,87,135,60,0,0.24600504496638242
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm-only,9,51,15,93,141,78,0,0.20054727983414197
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,SABO-COA w/o key,9,51,11,81,129,68,0,0.24509700202926396
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Full SABO-COA,10,52,10,78,126,52,0,0.2870926730919103
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm+Schedule,10,52,19,105,153,70,0,0.18951079684834984
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm-only,10,52,19,105,153,64,0,0.1988291669204458
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,SABO-COA w/o key,10,52,14,90,138,55,0,0.24843991763318368
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Full SABO-COA,11,53,8,72,120,57,0,0.29298080107181573
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm+Schedule,11,53,19,105,153,70,0,0.18951079684834984
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm-only,11,53,22,114,162,61,0,0.18604581780641963
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,SABO-COA w/o key,11,53,10,78,126,53,0,0.28480509422305805
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Full SABO-COA,12,54,8,72,120,58,0,0.29064630509776934
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm+Schedule,12,54,17,99,147,67,0,0.20617967831929637
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm-only,12,54,19,105,153,56,0,0.21197026350596984
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,SABO-COA w/o key,12,54,16,96,144,68,0,0.21079772429280128
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Full SABO-COA,13,55,10,78,126,52,0,0.2870926730919103
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm+Schedule,13,55,15,93,141,65,0,0.22252735293604659
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm-only,13,55,17,99,147,60,0,0.21805515022404748
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,SABO-COA w/o key,13,55,12,84,132,61,0,0.25151510598029847
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Full SABO-COA,14,56,12,84,132,54,0,0.26600179350953196
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm+Schedule,14,56,19,105,153,61,0,0.20365879059087091
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm-only,14,56,15,93,141,66,0,0.22075423603676866
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,SABO-COA w/o key,14,56,12,84,132,51,0,0.27246306163335393
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Full SABO-COA,15,57,9,75,123,53,0,0.29352302148415904
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm+Schedule,15,57,15,93,141,70,0,0.21380193062347524
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm-only,15,57,20,108,156,64,0,0.19292374183374167
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,SABO-COA w/o key,15,57,14,90,138,61,0,0.23679647955493974
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Full SABO-COA,16,58,9,75,123,53,0,0.29352302148415904
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm+Schedule,16,58,18,102,150,66,0,0.2016628020746629
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm-only,16,58,18,102,150,60,0,0.21157869420724307
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,SABO-COA w/o key,16,58,15,93,141,50,0,0.25089888982568503
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Full SABO-COA,17,59,9,75,123,52,0,0.29588062349019245
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm+Schedule,17,59,21,111,159,68,0,0.18129834391739466
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm-only,17,59,20,108,156,63,0,0.19447332182395466
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,SABO-COA w/o key,17,59,10,78,126,62,0,0.265019939458977
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Full SABO-COA,18,60,9,75,123,52,0,0.29588062349019245
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm+Schedule,18,60,17,99,147,65,0,0.20950508548803817
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm-only,18,60,19,105,153,66,0,0.19567321519024328
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,SABO-COA w/o key,18,60,14,90,138,67,0,0.22569872532482058
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Full SABO-COA,19,61,9,75,123,53,0,0.29352302148415904
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm+Schedule,19,61,16,96,144,63,0,0.2194005426191841
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm-only,19,61,14,90,138,72,0,0.21684895172222862
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,SABO-COA w/o key,19,61,15,93,141,63,0,0.22611642660580308
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Full SABO-COA,20,62,11,81,129,62,0,0.25714858223710596
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm+Schedule,20,62,19,105,153,66,0,0.19567321519024328
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm-only,20,62,20,108,156,59,0,0.20079710909806908
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,SABO-COA w/o key,20,62,12,84,132,56,0,0.261779632176435
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Full SABO-COA,21,63,12,84,132,57,0,0.2596937497733302
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm+Schedule,21,63,17,99,147,58,0,0.2215720931431899
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm-only,21,63,14,90,138,65,0,0.22933894906214125
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,SABO-COA w/o key,21,63,19,105,153,56,0,0.21197026350596984
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Full SABO-COA,22,64,11,81,129,54,0,0.2741441488752765
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm+Schedule,22,64,14,90,138,61,0,0.23679647955493974
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm-only,22,64,16,96,144,61,0,0.22293918494901543
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,SABO-COA w/o key,22,64,11,81,129,47,0,0.28993421686043713
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Full SABO-COA,23,65,11,81,129,57,0,0.2676430149606772
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm+Schedule,23,65,20,108,156,64,0,0.19292374183374167
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm-only,23,65,20,108,156,62,0,0.19603534817314475
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,SABO-COA w/o key,23,65,11,81,129,66,0,0.24905009446897092
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Full SABO-COA,24,66,10,78,126,63,0,0.2629082380114909
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm+Schedule,24,66,18,102,150,63,0,0.20656125564376995
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm-only,24,66,14,90,138,73,0,0.21512108080741182
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,SABO-COA w/o key,24,66,13,87,135,63,0,0.24017120992903107
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Full SABO-COA,25,67,9,75,123,50,0,0.300652788984225
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm+Schedule,25,67,19,105,153,72,0,0.1865027526239081
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm-only,25,67,22,114,162,58,0,0.19056492986315818
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,SABO-COA w/o key,25,67,11,81,129,61,0,0.2592140216369371
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Full SABO-COA,26,68,12,84,132,63,0,0.2475228872018121
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm+Schedule,26,68,18,102,150,68,0,0.1984618729605774
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm-only,26,68,18,102,150,58,0,0.21499118040474402
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,SABO-COA w/o key,26,68,16,96,144,55,0,0.23390125077046187
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Full SABO-COA,27,69,8,72,120,58,0,0.29064630509776934
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm+Schedule,27,69,18,102,150,58,0,0.21499118040474402
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm-only,27,69,18,102,150,57,0,0.21671800794841958
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,SABO-COA w/o key,27,69,14,90,138,52,0,0.25447460220921353
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Full SABO-COA,28,70,9,75,123,53,0,0.29352302148415904
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm+Schedule,28,70,19,105,153,72,0,0.1865027526239081
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm-only,28,70,17,99,147,71,0,0.1996863755432102
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,SABO-COA w/o key,28,70,11,81,129,60,0,0.2612960508226315
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Full SABO-COA,29,71,11,81,129,66,0,0.24905009446897092
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm+Schedule,29,71,20,108,156,66,0,0.1898615250258779
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm-only,29,71,21,111,159,62,0,0.19021290229705418
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,SABO-COA w/o key,29,71,15,93,141,68,0,0.217250274701717
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Full SABO-COA,0,42,7,51,86,36,0,0.4336208951032613
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm+Schedule,0,42,11,63,98,40,0,0.37225034878799174
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm-only,0,42,14,72,107,41,0,0.33734750995501905
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,SABO-COA w/o key,0,42,6,48,83,36,0,0.4468940966684098
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Full SABO-COA,1,43,8,54,89,35,0,0.4241213559816827
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm+Schedule,1,43,12,66,101,45,0,0.3470315163281301
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm-only,1,43,15,75,110,50,0,0.30458877199089057
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,SABO-COA w/o key,1,43,8,54,89,39,0,0.4107643248686142
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Full SABO-COA,2,44,7,51,86,39,0,0.42333788334174743
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm+Schedule,2,44,14,72,107,47,0,0.3215373097245935
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm-only,2,44,13,69,104,52,0,0.3183860351055077
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,SABO-COA w/o key,2,44,8,54,89,33,0,0.4309618759063176
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Full SABO-COA,3,45,8,54,89,43,0,0.39782795231857065
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm+Schedule,3,45,18,84,119,44,0,0.291928688685668
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm-only,3,45,16,78,113,43,0,0.31256472593879747
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,SABO-COA w/o key,3,45,9,57,92,45,0,0.37988501835521693
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Full SABO-COA,4,46,7,51,86,33,0,0.44415368448933534
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm+Schedule,4,46,11,63,98,44,0,0.36052691298244705
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm-only,4,46,13,69,104,41,0,0.34767376855486715
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,SABO-COA w/o key,4,46,9,57,92,36,0,0.4082454651052138
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Full SABO-COA,5,47,11,63,98,35,0,0.3874421737154162
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm+Schedule,5,47,12,66,101,46,0,0.3442663396518036
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm-only,5,47,12,66,101,40,0,0.36119414117863957
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,SABO-COA w/o key,5,47,9,57,92,36,0,0.4082454651052138
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Full SABO-COA,6,48,8,54,89,35,0,0.4241213559816827
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm+Schedule,6,48,14,72,107,39,0,0.342788481815613
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm-only,6,48,15,75,110,48,0,0.30950138847256037
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,SABO-COA w/o key,6,48,7,51,86,36,0,0.4336208951032613
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Full SABO-COA,7,49,6,48,83,43,0,0.4225558579983674
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm+Schedule,7,49,13,69,104,39,0,0.35328128939184
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm-only,7,49,13,69,104,40,0,0.3504663139914928
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,SABO-COA w/o key,7,49,9,57,92,37,0,0.4049925304718717
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Full SABO-COA,8,50,7,51,86,34,0,0.4406146301058911
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm+Schedule,8,50,14,72,107,42,0,0.33465949626619185
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm-only,8,50,16,78,113,49,0,0.29791600094088844
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,SABO-COA w/o key,8,50,12,66,101,42,0,0.3554610221778048
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Full SABO-COA,9,51,7,51,86,41,0,0.4166183766109908
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm+Schedule,9,51,14,72,107,45,0,0.32672328383946353
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm-only,9,51,10,60,95,43,0,0.37454711998478185
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,SABO-COA w/o key,9,51,11,63,98,38,0,0.3782542575559023
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Full SABO-COA,10,52,8,54,89,32,0,0.43442339854267925
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm+Schedule,10,52,16,78,113,42,0,0.3150752725431577
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm-only,10,52,15,75,110,42,0,0.3247197745675897
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,SABO-COA w/o key,10,52,7,51,86,37,0,0.43016576688264857
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Full SABO-COA,11,53,7,51,86,36,0,0.4336208951032613
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm+Schedule,11,53,13,69,104,56,0,0.30835897064178275
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm-only,11,53,15,75,110,39,0,0.3326073211172074
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,SABO-COA w/o key,11,53,10,60,95,37,0,0.3929638473243267
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Full SABO-COA,12,54,6,48,83,30,0,0.4688681722622328
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm+Schedule,12,54,16,78,113,48,0,0.30030888773353687
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm-only,12,54,15,75,110,40,0,0.32995707765672844
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,SABO-COA w/o key,12,54,8,54,89,36,0,0.4207419208977993
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Full SABO-COA,13,55,7,51,86,36,0,0.4336208951032613
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm+Schedule,13,55,15,75,110,46,0,0.3144932389999838
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm-only,13,55,13,69,104,46,0,0.3340412850978054
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,SABO-COA w/o key,13,55,6,48,83,36,0,0.4468940966684098
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Full SABO-COA,14,56,7,51,86,36,0,0.4336208951032613
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm+Schedule,14,56,15,75,110,43,0,0.3221323797497447
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm-only,14,56,12,66,101,46,0,0.3442663396518036
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,SABO-COA w/o key,14,56,8,54,89,35,0,0.4241213559816827
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Full SABO-COA,15,57,7,51,86,36,0,0.4336208951032613
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm+Schedule,15,57,12,66,101,44,0,0.34981890313995534
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm-only,15,57,12,66,101,44,0,0.34981890313995534
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,SABO-COA w/o key,15,57,8,54,89,36,0,0.4207419208977993
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Full SABO-COA,16,58,6,48,83,35,0,0.45048358826420554
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm+Schedule,16,58,13,69,104,39,0,0.35328128939184
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm-only,16,58,14,72,107,36,0,0.3511149230081577
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,SABO-COA w/o key,16,58,9,57,92,43,0,0.3860120643067568
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Full SABO-COA,17,59,9,57,92,37,0,0.4049925304718717
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm+Schedule,17,59,13,69,104,43,0,0.34215525410142283
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm-only,17,59,12,66,101,52,0,0.3281318800756341
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,SABO-COA w/o key,17,59,5,45,80,33,0,0.47176107193754463
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Full SABO-COA,18,60,7,51,86,33,0,0.44415368448933534
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm+Schedule,18,60,15,75,110,41,0,0.327327951561845
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm-only,18,60,15,75,110,48,0,0.30950138847256037
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,SABO-COA w/o key,18,60,7,51,86,36,0,0.4336208951032613
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Full SABO-COA,19,61,8,54,89,34,0,0.427527934977116
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm+Schedule,19,61,16,78,113,42,0,0.3150752725431577
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm-only,19,61,16,78,113,53,0,0.2885336078179629
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,SABO-COA w/o key,19,61,11,63,98,36,0,0.3843550014795374
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Full SABO-COA,20,62,7,51,86,36,0,0.4336208951032613
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm+Schedule,20,62,11,63,98,37,0,0.3812924280949468
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm-only,20,62,13,69,104,47,0,0.3313796156902084
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,SABO-COA w/o key,20,62,6,48,83,33,0,0.4577492963399276
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Full SABO-COA,21,63,8,54,89,39,0,0.4107643248686142
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm+Schedule,21,63,13,69,104,46,0,0.3340412850978054
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm-only,21,63,12,66,101,40,0,0.36119414117863957
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,SABO-COA w/o key,21,63,9,57,92,33,0,0.41816187723002407
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Full SABO-COA,22,64,6,48,83,43,0,0.4225558579983674
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm+Schedule,22,64,13,69,104,45,0,0.33672433326166834
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm-only,22,64,14,72,107,45,0,0.32672328383946353
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,SABO-COA w/o key,22,64,7,51,86,36,0,0.4336208951032613
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Full SABO-COA,23,65,5,45,80,30,0,0.483220298343328
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm+Schedule,23,65,10,60,95,36,0,0.3961201665461239
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm-only,23,65,11,63,98,53,0,0.33548143130160507
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,SABO-COA w/o key,23,65,7,51,86,37,0,0.43016576688264857
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Full SABO-COA,24,66,7,51,86,37,0,0.43016576688264857
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm+Schedule,24,66,15,75,110,48,0,0.30950138847256037
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm-only,24,66,14,72,107,50,0,0.3139122806381235
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,SABO-COA w/o key,24,66,7,51,86,37,0,0.43016576688264857
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Full SABO-COA,25,67,7,51,86,37,0,0.43016576688264857
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm+Schedule,25,67,15,75,110,43,0,0.3221323797497447
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm-only,25,67,14,72,107,41,0,0.33734750995501905
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,SABO-COA w/o key,25,67,13,69,104,39,0,0.35328128939184
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Full SABO-COA,26,68,7,51,86,36,0,0.4336208951032613
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm+Schedule,26,68,14,72,107,41,0,0.33734750995501905
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm-only,26,68,16,78,113,46,0,0.3051524753084453
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,SABO-COA w/o key,26,68,9,57,92,33,0,0.41816187723002407
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Full SABO-COA,27,69,7,51,86,34,0,0.4406146301058911
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm+Schedule,27,69,12,66,101,42,0,0.3554610221778048
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm-only,27,69,15,75,110,50,0,0.30458877199089057
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,SABO-COA w/o key,27,69,9,57,92,39,0,0.3985642136556915
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Full SABO-COA,28,70,8,54,89,35,0,0.4241213559816827
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm+Schedule,28,70,14,72,107,42,0,0.33465949626619185
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm-only,28,70,17,81,116,43,0,0.30328124101368925
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,SABO-COA w/o key,28,70,8,54,89,36,0,0.4207419208977993
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Full SABO-COA,29,71,7,51,86,36,0,0.4336208951032613
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm+Schedule,29,71,14,72,107,43,0,0.33199290089935646
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm-only,29,71,13,69,104,40,0,0.3504663139914928
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,SABO-COA w/o key,29,71,9,57,92,37,0,0.4049925304718717
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Full SABO-COA,0,42,17,111,171,60,0,0.19097413102773075
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm+Schedule,0,42,24,132,192,68,0,0.14505035040315062
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm-only,0,42,27,141,201,74,0,0.12629594258509302
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,SABO-COA w/o key,0,42,22,126,186,64,0,0.15907613775731855
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Full SABO-COA,1,43,12,96,156,74,0,0.1985206285772029
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm+Schedule,1,43,21,123,183,80,0,0.1442479868030943
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm-only,1,43,25,135,195,78,0,0.1299214346275723
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,SABO-COA w/o key,1,43,17,111,171,65,0,0.18348592824273574
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Full SABO-COA,2,44,12,96,156,71,0,0.20334275775318914
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm+Schedule,2,44,21,123,183,78,0,0.14657451720270395
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm-only,2,44,30,150,210,76,0,0.11354223485244608
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,SABO-COA w/o key,2,44,23,129,189,63,0,0.15559118117196902
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Full SABO-COA,3,45,15,105,165,63,0,0.19803424976557454
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm+Schedule,3,45,26,138,198,80,0,0.12406168619018758
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm-only,3,45,25,135,195,88,0,0.1199326000507147
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,SABO-COA w/o key,3,45,22,126,186,71,0,0.15041271383583663
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Full SABO-COA,4,46,16,108,168,63,0,0.19215243451328723
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm+Schedule,4,46,24,132,192,69,0,0.14389457685822407
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm-only,4,46,25,135,195,78,0,0.1299214346275723
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,SABO-COA w/o key,4,46,17,111,171,60,0,0.19097413102773075
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Full SABO-COA,5,47,14,102,162,62,0,0.2057354256702999
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm+Schedule,5,47,21,123,183,91,0,0.13209666286037636
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm-only,5,47,17,111,171,71,0,0.17488663766142998
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,SABO-COA w/o key,5,47,15,105,165,67,0,0.19179747437507472
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Full SABO-COA,6,48,12,96,156,74,0,0.1985206285772029
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm+Schedule,6,48,24,132,192,78,0,0.13389834950625767
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm-only,6,48,23,129,189,69,0,0.14829921174630098
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,SABO-COA w/o key,6,48,23,129,189,74,0,0.14248431648046014
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Full SABO-COA,7,49,12,96,156,74,0,0.1985206285772029
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm+Schedule,7,49,22,126,186,74,0,0.1468457830838331
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm-only,7,49,24,132,192,69,0,0.14389457685822407
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,SABO-COA w/o key,7,49,15,105,165,72,0,0.18427698783566016
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Full SABO-COA,8,50,15,105,165,64,0,0.19645629599826364
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm+Schedule,8,50,21,123,183,73,0,0.15255633672662183
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm-only,8,50,26,138,198,80,0,0.12406168619018758
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,SABO-COA w/o key,8,50,16,108,168,63,0,0.19215243451328723
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Full SABO-COA,9,51,12,96,156,74,0,0.1985206285772029
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm+Schedule,9,51,26,138,198,86,0,0.11824738478967445
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm-only,9,51,26,138,198,80,0,0.12406168619018758
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,SABO-COA w/o key,9,51,12,96,156,53,0,0.23483731951278933
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Full SABO-COA,10,52,15,105,165,63,0,0.19803424976557454
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm+Schedule,10,52,27,141,201,71,0,0.12936371117878062
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm-only,10,52,24,132,192,81,0,0.13072304518312935
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,SABO-COA w/o key,10,52,19,117,177,63,0,0.17553456307385867
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Full SABO-COA,11,53,12,96,156,71,0,0.20334275775318914
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm+Schedule,11,53,24,132,192,74,0,0.138252389796674
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm-only,11,53,28,144,204,72,0,0.124521313753884
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,SABO-COA w/o key,11,53,12,96,156,53,0,0.23483731951278933
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Full SABO-COA,12,54,15,105,165,63,0,0.19803424976557454
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm+Schedule,12,54,25,135,195,83,0,0.12482714230969041
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm-only,12,54,28,144,204,78,0,0.11868547135010564
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,SABO-COA w/o key,12,54,19,117,177,60,0,0.17979835341171405
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Full SABO-COA,13,55,15,105,165,64,0,0.19645629599826364
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm+Schedule,13,55,28,144,204,81,0,0.11587092963498988
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm-only,13,55,28,144,204,76,0,0.12059971197978556
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,SABO-COA w/o key,13,55,11,93,153,68,0,0.21465756223573332
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Full SABO-COA,14,56,17,111,171,59,0,0.1925080515772498
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm+Schedule,14,56,25,135,195,75,0,0.13307726757548166
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm-only,14,56,30,150,210,74,0,0.11537352183868613
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,SABO-COA w/o key,14,56,22,126,186,68,0,0.1540662864697002
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Full SABO-COA,15,57,12,96,156,74,0,0.1985206285772029
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm+Schedule,15,57,19,117,177,77,0,0.15693566810901763
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm-only,15,57,19,117,177,77,0,0.15693566810901763
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,SABO-COA w/o key,15,57,15,105,165,72,0,0.18427698783566016
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Full SABO-COA,16,58,15,105,165,63,0,0.19803424976557454
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm+Schedule,16,58,26,138,198,69,0,0.1354738877184745
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm-only,16,58,27,141,201,65,0,0.1357246096326468
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,SABO-COA w/o key,16,58,17,111,171,64,0,0.18495970290721234
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Full SABO-COA,17,59,13,99,159,60,0,0.21545283219690545
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm+Schedule,17,59,25,135,195,72,0,0.13630975670890538
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm-only,17,59,25,135,195,72,0,0.13630975670890538
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,SABO-COA w/o key,17,59,19,117,177,57,0,0.18416571257229492
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Full SABO-COA,18,60,16,108,168,59,0,0.19840075232196444
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm+Schedule,18,60,20,120,180,59,0,0.17585942539528798
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm-only,18,60,27,141,201,87,0,0.11382109841934185
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,SABO-COA w/o key,18,60,21,123,183,69,0,0.15751708821545915
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Full SABO-COA,19,61,17,111,171,65,0,0.18348592824273574
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm+Schedule,19,61,29,147,207,76,0,0.11701777993427394
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm-only,19,61,25,135,195,85,0,0.12284580103139531
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,SABO-COA w/o key,19,61,24,132,192,66,0,0.14738982187284683
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Full SABO-COA,20,62,15,105,165,63,0,0.19803424976557454
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm+Schedule,20,62,22,126,186,74,0,0.1468457830838331
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm-only,20,62,28,144,204,78,0,0.11868547135010564
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,SABO-COA w/o key,20,62,12,96,156,53,0,0.23483731951278933
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Full SABO-COA,21,63,13,99,159,60,0,0.21545283219690545
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm+Schedule,21,63,28,144,204,76,0,0.12059971197978556
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm-only,21,63,29,147,207,71,0,0.12179336612766618
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,SABO-COA w/o key,21,63,17,111,171,61,0,0.1894524328877835
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Full SABO-COA,22,64,13,99,159,53,0,0.22786241628594
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm+Schedule,22,64,25,135,195,76,0,0.1320168965741889
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm-only,22,64,21,123,183,86,0,0.13748762993993918
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,SABO-COA w/o key,22,64,19,117,177,67,0,0.17000637971942817
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Full SABO-COA,23,65,17,111,171,60,0,0.19097413102773075
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm+Schedule,23,65,20,120,180,62,0,0.17168904393965684
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm-only,23,65,25,135,195,71,0,0.137404608329858
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,SABO-COA w/o key,23,65,16,108,168,59,0,0.19840075232196444
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Full SABO-COA,24,66,15,105,165,59,0,0.20447382953292176
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm+Schedule,24,66,25,135,195,69,0,0.13962076403095797
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm-only,24,66,25,135,195,87,0,0.12089590894907185
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,SABO-COA w/o key,24,66,14,102,162,60,0,0.20905366762782518
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Full SABO-COA,25,67,12,96,156,71,0,0.20334275775318914
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm+Schedule,25,67,22,126,186,69,0,0.15283867317837177
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm-only,25,67,27,141,201,77,0,0.12330092394623171
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,SABO-COA w/o key,25,67,22,126,186,62,0,0.16164182673882294
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Full SABO-COA,26,68,15,105,165,74,0,0.1813520181865686
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm+Schedule,26,68,29,147,207,66,0,0.1267638476908332
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm-only,26,68,26,138,198,82,0,0.12209249475188909
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,SABO-COA w/o key,26,68,21,123,183,67,0,0.16005763177737037
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Full SABO-COA,27,69,14,102,162,57,0,0.21413164767070536
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm+Schedule,27,69,24,132,192,69,0,0.14389457685822407
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm-only,27,69,23,129,189,76,0,0.14022270852782434
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,SABO-COA w/o key,27,69,18,114,174,56,0,0.19132756740203904
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Full SABO-COA,28,70,12,96,156,71,0,0.20334275775318914
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm+Schedule,28,70,27,141,201,75,0,0.12528960575884132
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm-only,28,70,30,150,210,79,0,0.11084966134041954
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,SABO-COA w/o key,28,70,20,120,180,73,0,0.15722610940196974
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Full SABO-COA,29,71,15,105,165,63,0,0.19803424976557454
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm+Schedule,29,71,25,135,195,74,0,0.13414615556732298
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm-only,29,71,27,141,201,79,0,0.12134380784354554
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,SABO-COA w/o key,29,71,19,117,177,76,0,0.15819618881393951
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Full SABO-COA,0,42,6,54,96,39,0,0.40789758628297296
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm+Schedule,0,42,17,87,129,52,0,0.26384321541279643
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm-only,0,42,15,81,123,45,0,0.2963843408357866
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,SABO-COA w/o key,0,42,11,69,111,42,0,0.34249638095099944
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Full SABO-COA,1,43,7,57,99,41,0,0.38950048921668634
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm+Schedule,1,43,16,84,126,49,0,0.2785245073822162
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm-only,1,43,15,81,123,49,0,0.2870501849246636
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,SABO-COA w/o key,1,43,9,63,105,38,0,0.3756144078667516
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Full SABO-COA,2,44,5,51,93,35,0,0.4340532126786429
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm+Schedule,2,44,17,87,129,47,0,0.27461086129920165
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm-only,2,44,16,84,126,40,0,0.29931785031103975
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,SABO-COA w/o key,2,44,13,75,117,42,0,0.3224535439070488
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Full SABO-COA,3,45,7,57,99,41,0,0.38950048921668634
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm+Schedule,3,45,16,84,126,45,0,0.2875814295286229
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm-only,3,45,15,81,123,53,0,0.27800999348658756
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,SABO-COA w/o key,3,45,11,69,111,49,0,0.323843732089996
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Full SABO-COA,4,46,6,54,96,39,0,0.40789758628297296
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm+Schedule,4,46,13,75,117,45,0,0.3148067869772463
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm-only,4,46,14,78,120,51,0,0.29114111135978005
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,SABO-COA w/o key,4,46,7,57,99,42,0,0.3863969161476012
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Full SABO-COA,5,47,6,54,96,39,0,0.40789758628297296
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm+Schedule,5,47,16,84,126,47,0,0.2830167415396715
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm-only,5,47,15,81,123,48,0,0.289355796553996
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,SABO-COA w/o key,5,47,8,60,102,40,0,0.38096751680467483
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Full SABO-COA,6,48,6,54,96,39,0,0.40789758628297296
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm+Schedule,6,48,16,84,126,51,0,0.27410357701977894
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm-only,6,48,18,90,132,48,0,0.26433151081144285
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,SABO-COA w/o key,6,48,7,57,99,39,0,0.3957826200727823
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Full SABO-COA,7,49,6,54,96,39,0,0.40789758628297296
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm+Schedule,7,49,17,87,129,45,0,0.2790399734901932
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm-only,7,49,14,78,120,48,0,0.298213021505738
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,SABO-COA w/o key,7,49,8,60,102,35,0,0.39651509610762525
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Full SABO-COA,8,50,6,54,96,39,0,0.40789758628297296
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm+Schedule,8,50,17,87,129,49,0,0.27025205098845695
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm-only,8,50,18,90,132,48,0,0.26433151081144285
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,SABO-COA w/o key,8,50,9,63,105,46,0,0.3523281924747876
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Full SABO-COA,9,51,7,57,99,41,0,0.38950048921668634
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm+Schedule,9,51,13,75,117,56,0,0.2882877392407363
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm-only,9,51,9,63,105,44,0,0.3580107830509115
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,SABO-COA w/o key,9,51,8,60,102,42,0,0.37492054134110137
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Full SABO-COA,10,52,6,54,96,39,0,0.40789758628297296
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm+Schedule,10,52,17,87,129,46,0,0.27681655921755904
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm-only,10,52,16,84,126,48,0,0.2807616400405458
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,SABO-COA w/o key,10,52,11,69,111,42,0,0.34249638095099944
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Full SABO-COA,11,53,7,57,99,40,0,0.3926289904500311
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm+Schedule,11,53,11,69,111,47,0,0.3290669057656112
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm-only,11,53,15,81,123,53,0,0.27800999348658756
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,SABO-COA w/o key,11,53,8,60,102,34,0,0.3996999392632969
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Full SABO-COA,12,54,6,54,96,39,0,0.40789758628297296
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm+Schedule,12,54,17,87,129,41,0,0.28811365730850075
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm-only,12,54,14,78,120,43,0,0.31038332578763844
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,SABO-COA w/o key,12,54,15,81,123,41,0,0.30602202021126834
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Full SABO-COA,13,55,6,54,96,39,0,0.40789758628297296
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm+Schedule,13,55,16,84,126,49,0,0.2785245073822162
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm-only,13,55,17,87,129,48,0,0.2724227385697015
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,SABO-COA w/o key,13,55,11,69,111,47,0,0.3290669057656112
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Full SABO-COA,14,56,8,60,102,35,0,0.39651509610762525
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm+Schedule,14,56,16,84,126,45,0,0.2875814295286229
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm-only,14,56,16,84,126,45,0,0.2875814295286229
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,SABO-COA w/o key,14,56,5,51,93,39,0,0.42038339345188747
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Full SABO-COA,15,57,6,54,96,39,0,0.40789758628297296
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm+Schedule,15,57,17,87,129,43,0,0.2835405214383416
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm-only,15,57,19,93,135,52,0,0.2484031498652798
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,SABO-COA w/o key,15,57,11,69,111,42,0,0.34249638095099944
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Full SABO-COA,16,58,7,57,99,41,0,0.38950048921668634
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm+Schedule,16,58,12,72,114,51,0,0.309237652588866
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm-only,16,58,15,81,123,49,0,0.2870501849246636
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,SABO-COA w/o key,16,58,5,51,93,35,0,0.4340532126786429
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Full SABO-COA,17,59,6,54,96,39,0,0.40789758628297296
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm+Schedule,17,59,15,81,123,42,0,0.3035836106924901
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm-only,17,59,17,87,129,45,0,0.2790399734901932
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,SABO-COA w/o key,17,59,10,66,108,36,0,0.37033651735044515
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Full SABO-COA,18,60,6,54,96,39,0,0.40789758628297296
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm+Schedule,18,60,16,84,126,48,0,0.2807616400405458
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm-only,18,60,16,84,126,46,0,0.285289956206859
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,SABO-COA w/o key,18,60,7,57,99,37,0,0.40216607344113614
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Full SABO-COA,19,61,6,54,96,39,0,0.40789758628297296
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm+Schedule,19,61,15,81,123,50,0,0.2847629446051464
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm-only,19,61,17,87,129,54,0,0.2596553164989646
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,SABO-COA w/o key,19,61,8,60,102,40,0,0.38096751680467483
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Full SABO-COA,20,62,7,57,99,39,0,0.3957826200727823
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm+Schedule,20,62,21,99,141,42,0,0.25334470087358896
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm-only,20,62,16,84,126,52,0,0.271919496374619
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,SABO-COA w/o key,20,62,12,72,114,43,0,0.3296759108358411
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Full SABO-COA,21,63,6,54,96,39,0,0.40789758628297296
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm+Schedule,21,63,18,90,132,53,0,0.25396692402281246
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm-only,21,63,18,90,132,52,0,0.25600680807182097
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,SABO-COA w/o key,21,63,9,63,105,42,0,0.36378502634272925
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Full SABO-COA,22,64,6,54,96,39,0,0.40789758628297296
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm+Schedule,22,64,16,84,126,47,0,0.2830167415396715
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm-only,22,64,17,87,129,42,0,0.2858179431504606
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,SABO-COA w/o key,22,64,11,69,111,46,0,0.3317099992893473
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Full SABO-COA,23,65,6,54,96,39,0,0.40789758628297296
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm+Schedule,23,65,14,78,120,45,0,0.30545671059723506
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm-only,23,65,14,78,120,40,0,0.31792263543896854
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,SABO-COA w/o key,23,65,6,54,96,35,0,0.42116139820887455
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Full SABO-COA,24,66,7,57,99,38,0,0.3989615799183122
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm+Schedule,24,66,17,87,129,45,0,0.2790399734901932
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm-only,24,66,14,78,120,57,0,0.2774964300443007
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,SABO-COA w/o key,24,66,11,69,111,42,0,0.34249638095099944
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Full SABO-COA,25,67,7,57,99,33,0,0.4152435108677969
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm+Schedule,25,67,17,87,129,50,0,0.26809865963072194
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm-only,25,67,20,96,138,48,0,0.2488628702901492
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,SABO-COA w/o key,25,67,11,69,111,42,0,0.34249638095099944
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Full SABO-COA,26,68,7,57,99,36,0,0.40539630572993324
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm+Schedule,26,68,18,90,132,42,0,0.27732886442094884
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm-only,26,68,12,72,114,46,0,0.32185788060045434
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,SABO-COA w/o key,26,68,13,75,117,42,0,0.3224535439070488
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Full SABO-COA,27,69,7,57,99,41,0,0.38950048921668634
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm+Schedule,27,69,16,84,126,46,0,0.285289956206859
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm-only,27,69,15,81,123,54,0,0.2757947861823382
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,SABO-COA w/o key,27,69,7,57,99,36,0,0.40539630572993324
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Full SABO-COA,28,70,6,54,96,39,0,0.40789758628297296
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm+Schedule,28,70,17,87,129,51,0,0.26596242667871445
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm-only,28,70,17,87,129,51,0,0.26596242667871445
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,SABO-COA w/o key,28,70,8,60,102,39,0,0.3840274804740007
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Full SABO-COA,29,71,6,54,96,39,0,0.40789758628297296
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm+Schedule,29,71,14,78,120,57,0,0.2774964300443007
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm-only,29,71,17,87,129,48,0,0.2724227385697015
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,SABO-COA w/o key,29,71,10,66,108,36,0,0.37033651735044515
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Full SABO-COA,0,42,14,114,186,66,0,0.17450981171675625
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm+Schedule,0,42,29,159,231,80,0,0.09925733828926538
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm-only,0,42,30,162,234,79,0,0.09708286058574489
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,SABO-COA w/o key,0,42,18,126,198,71,0,0.148617655492458
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Full SABO-COA,1,43,18,126,198,71,0,0.148617655492458
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm+Schedule,1,43,28,156,228,79,0,0.10311726768483875
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm-only,1,43,30,162,234,88,0,0.09033860122876759
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,SABO-COA w/o key,1,43,20,132,204,64,0,0.14797967337957424
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Full SABO-COA,2,44,14,114,186,66,0,0.17450981171675625
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm+Schedule,2,44,26,150,222,79,0,0.10952675714984036
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm-only,2,44,29,159,231,81,0,0.09846644736472983
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,SABO-COA w/o key,2,44,24,144,216,71,0,0.1240234787029044
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Full SABO-COA,3,45,18,126,198,71,0,0.148617655492458
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm+Schedule,3,45,28,156,228,78,0,0.10394551439585044
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm-only,3,45,31,165,237,76,0,0.0964875359763756
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,SABO-COA w/o key,3,45,14,114,186,65,0,0.17591148944579993
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Full SABO-COA,4,46,14,114,186,62,0,0.18018443544505108
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm+Schedule,4,46,28,156,228,78,0,0.10394551439585044
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm-only,4,46,28,156,228,76,0,0.1056220188969158
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,SABO-COA w/o key,4,46,23,141,213,72,0,0.12680137675334682
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Full SABO-COA,5,47,14,114,186,63,0,0.17874871051838878
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm+Schedule,5,47,26,150,222,90,0,0.10030031915220058
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm-only,5,47,30,162,234,73,0,0.10185648846152019
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,SABO-COA w/o key,5,47,25,147,219,80,0,0.11197995527280752
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Full SABO-COA,6,48,14,114,186,63,0,0.17874871051838878
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm+Schedule,6,48,31,165,237,83,0,0.09123274139129572
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm-only,6,48,26,150,222,86,0,0.10356183531233733
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,SABO-COA w/o key,6,48,18,126,198,63,0,0.15844015284226556
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Full SABO-COA,7,49,14,114,186,59,0,0.18456117266095354
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm+Schedule,7,49,29,159,231,95,0,0.0880333618228979
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm-only,7,49,26,150,222,78,0,0.11040648542827368
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,SABO-COA w/o key,7,49,22,138,210,72,0,0.13068278618585283
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Full SABO-COA,8,50,14,114,186,62,0,0.18018443544505108
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm+Schedule,8,50,32,168,240,87,0,0.08573514471609221
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm-only,8,50,25,147,219,81,0,0.11108768945265164
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,SABO-COA w/o key,8,50,15,117,189,63,0,0.1734396950672821
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Full SABO-COA,9,51,18,126,198,72,0,0.14743345735677774
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm+Schedule,9,51,33,171,243,79,0,0.08868686758012771
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm-only,9,51,28,156,228,73,0,0.10818761131217114
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,SABO-COA w/o key,9,51,23,141,213,77,0,0.12182942365459053
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Full SABO-COA,10,52,14,114,186,61,0,0.181631692237085
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm+Schedule,10,52,32,168,240,77,0,0.09287577351618377
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm-only,10,52,30,162,234,81,0,0.09554189541154998
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,SABO-COA w/o key,10,52,25,147,219,69,0,0.12228078106315461
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Full SABO-COA,11,53,15,117,189,62,0,0.17483277752789764
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm+Schedule,11,53,24,144,216,74,0,0.12108234993210998
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm-only,11,53,24,144,216,69,0,0.12602381437387303
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,SABO-COA w/o key,11,53,22,138,210,77,0,0.12555864084636853
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Full SABO-COA,12,54,12,108,180,62,0,0.19138421087230598
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm+Schedule,12,54,30,162,234,96,0,0.0847380596031969
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm-only,12,54,32,168,240,78,0,0.09213573144323295
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,SABO-COA w/o key,12,54,28,156,228,73,0,0.10818761131217114
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Full SABO-COA,13,55,14,114,186,63,0,0.17874871051838878
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm+Schedule,13,55,33,171,243,75,0,0.09157074326715886
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm-only,13,55,30,162,234,81,0,0.09554189541154998
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,SABO-COA w/o key,13,55,24,144,216,64,0,0.13116694380514862
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Full SABO-COA,14,56,17,123,195,60,0,0.16725639676166096
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm+Schedule,14,56,24,144,216,90,0,0.1065347147425412
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm-only,14,56,24,144,216,90,0,0.1065347147425412
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,SABO-COA w/o key,14,56,17,123,195,69,0,0.1556372447087828
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Full SABO-COA,15,57,14,114,186,59,0,0.18456117266095354
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm+Schedule,15,57,31,165,237,83,0,0.09123274139129572
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm-only,15,57,26,150,222,95,0,0.09636748738504182
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,SABO-COA w/o key,15,57,16,120,192,60,0,0.17237614051097747
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Full SABO-COA,16,58,20,132,204,75,0,0.1355139954313103
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm+Schedule,16,58,26,150,222,79,0,0.10952675714984036
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm-only,16,58,32,168,240,76,0,0.09362175967034128
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,SABO-COA w/o key,16,58,22,138,210,72,0,0.13068278618585283
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Full SABO-COA,17,59,12,108,180,62,0,0.19138421087230598
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm+Schedule,17,59,31,165,237,84,0,0.09050579113824146
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm-only,17,59,32,168,240,76,0,0.09362175967034128
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,SABO-COA w/o key,17,59,25,147,219,68,0,0.12326295075218323
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Full SABO-COA,18,60,14,114,186,63,0,0.17874871051838878
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm+Schedule,18,60,30,162,234,75,0,0.10023975301987793
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm-only,18,60,25,147,219,80,0,0.11197995527280752
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,SABO-COA w/o key,18,60,26,150,222,74,0,0.11399662890390705
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Full SABO-COA,19,61,14,114,186,62,0,0.18018443544505108
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm+Schedule,19,61,33,171,243,80,0,0.08798020306641494
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm-only,19,61,33,171,243,72,0,0.09379502573059864
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,SABO-COA w/o key,19,61,23,141,213,77,0,0.12182942365459053
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Full SABO-COA,20,62,15,117,189,59,0,0.17907952127175056
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm+Schedule,20,62,32,168,240,77,0,0.09287577351618377
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm-only,20,62,28,156,228,83,0,0.09986975247878888
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,SABO-COA w/o key,20,62,23,141,213,77,0,0.12182942365459053
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Full SABO-COA,21,63,14,114,186,61,0,0.181631692237085
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm+Schedule,21,63,28,156,228,83,0,0.09986975247878888
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm-only,21,63,27,153,225,84,0,0.10210665144026346
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,SABO-COA w/o key,21,63,16,120,192,58,0,0.17515634105279582
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Full SABO-COA,22,64,12,108,180,62,0,0.19138421087230598
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm+Schedule,22,64,29,159,231,80,0,0.09925733828926538
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm-only,22,64,29,159,231,87,0,0.09385169787681272
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,SABO-COA w/o key,22,64,22,138,210,71,0,0.13173244149843427
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Full SABO-COA,23,65,12,108,180,62,0,0.19138421087230598
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm+Schedule,23,65,28,156,228,70,0,0.11081552278277076
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm-only,23,65,29,159,231,88,0,0.09310387955544383
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,SABO-COA w/o key,23,65,26,150,222,69,0,0.11864891958479785
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Full SABO-COA,24,66,15,117,189,59,0,0.17907952127175056
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm+Schedule,24,66,26,150,222,76,0,0.11218719689853889
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm-only,24,66,33,171,243,79,0,0.08868686758012771
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,SABO-COA w/o key,24,66,23,141,213,70,0,0.12884651626806123
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Full SABO-COA,25,67,12,108,180,62,0,0.19138421087230598
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm+Schedule,25,67,28,156,228,68,0,0.11260283148784601
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm-only,25,67,34,174,246,81,0,0.08468689070788255
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,SABO-COA w/o key,25,67,26,150,222,84,0,0.10523215157416783
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Full SABO-COA,26,68,17,123,195,69,0,0.1556372447087828
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm+Schedule,26,68,26,150,222,72,0,0.11583524466885349
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm-only,26,68,33,171,243,76,0,0.09084109978637248
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,SABO-COA w/o key,26,68,18,126,198,74,0,0.14509329327501083
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Full SABO-COA,27,69,14,114,186,62,0,0.18018443544505108
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm+Schedule,27,69,31,165,237,77,0,0.09571871507255368
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm-only,27,69,25,147,219,89,0,0.10420080809290433
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,SABO-COA w/o key,27,69,18,126,198,62,0,0.1597127576972048
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Full SABO-COA,28,70,14,114,186,66,0,0.17450981171675625
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm+Schedule,28,70,33,171,243,86,0,0.08385690413653994
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm-only,28,70,30,162,234,75,0,0.10023975301987793
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,SABO-COA w/o key,28,70,26,150,222,76,0,0.11218719689853889
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Full SABO-COA,29,71,15,117,189,59,0,0.17907952127175056
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm+Schedule,29,71,29,159,231,75,0,0.1033081071091261
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm-only,29,71,30,162,234,91,0,0.0881962854191641
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,SABO-COA w/o key,29,71,22,138,210,71,0,0.13173244149843427
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Full SABO-COA,0,42,16,90,139,57,0,0.24425201382476572
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm+Schedule,0,42,24,114,163,61,0,0.18585977198861323
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm-only,0,42,22,108,157,50,0,0.2155718986784398
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,SABO-COA w/o key,0,42,16,90,139,51,0,0.2562620454088511
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Full SABO-COA,1,43,18,96,145,52,0,0.23934320372018367
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm+Schedule,1,43,24,114,163,65,0,0.18000641251471078
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm-only,1,43,21,105,154,64,0,0.19863033775352534
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,SABO-COA w/o key,1,43,16,90,139,50,0,0.258320364069075
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Full SABO-COA,2,44,14,84,133,58,0,0.2573668633709944
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm+Schedule,2,44,26,120,169,61,0,0.17498328589947534
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm-only,2,44,21,105,154,51,0,0.22040031313134756
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,SABO-COA w/o key,2,44,19,99,148,49,0,0.23787552035774234
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Full SABO-COA,3,45,14,84,133,48,0,0.2788021947378662
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm+Schedule,3,45,23,111,160,63,0,0.1885085724227689
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm-only,3,45,26,120,169,65,0,0.16947246414748793
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,SABO-COA w/o key,3,45,14,84,133,50,0,0.274376856732908
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Full SABO-COA,4,46,17,93,142,51,0,0.24865080639816278
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm+Schedule,4,46,26,120,169,64,0,0.1708336814701404
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm-only,4,46,24,114,163,65,0,0.18000641251471078
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,SABO-COA w/o key,4,46,18,96,145,58,0,0.22812609417308138
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Full SABO-COA,5,47,22,108,157,53,0,0.2104597641051407
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm+Schedule,5,47,21,105,154,51,0,0.22040031313134756
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm-only,5,47,23,111,160,59,0,0.19463840092658657
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,SABO-COA w/o key,5,47,17,93,142,45,0,0.26087712949571845
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Full SABO-COA,6,48,11,75,124,42,0,0.32020312934952655
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm+Schedule,6,48,20,102,151,53,0,0.22354137178467542
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm-only,6,48,24,114,163,63,0,0.18290967931324026
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,SABO-COA w/o key,6,48,13,81,130,48,0,0.2873363723325142
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Full SABO-COA,7,49,18,96,145,57,0,0.2299584224672355
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm+Schedule,7,49,23,111,160,60,0,0.1930875055720252
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm-only,7,49,22,108,157,65,0,0.19119512251982865
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,SABO-COA w/o key,7,49,17,93,142,51,0,0.24865080639816278
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Full SABO-COA,8,50,14,84,133,58,0,0.2573668633709944
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm+Schedule,8,50,25,117,166,64,0,0.17606292644859
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm-only,8,50,25,117,166,60,0,0.1817880535934167
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,SABO-COA w/o key,8,50,18,96,145,51,0,0.24126562879733093
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Full SABO-COA,9,51,15,87,136,58,0,0.24972281016201248
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm+Schedule,9,51,22,108,157,63,0,0.1942788485021307
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm-only,9,51,21,105,154,65,0,0.19704763430636188
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,SABO-COA w/o key,9,51,17,93,142,57,0,0.23699748476215632
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Full SABO-COA,10,52,14,84,133,58,0,0.2573668633709944
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm+Schedule,10,52,22,108,157,60,0,0.19899794349167135
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm-only,10,52,22,108,157,62,0,0.1958393128249716
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,SABO-COA w/o key,10,52,17,93,142,55,0,0.24081994263592094
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Full SABO-COA,11,53,17,93,142,50,0,0.2506479909358594
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm+Schedule,11,53,24,114,163,57,0,0.19190346811026102
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm-only,11,53,24,114,163,66,0,0.17857210608991833
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,SABO-COA w/o key,11,53,21,105,154,49,0,0.22395508044524784
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Full SABO-COA,12,54,16,90,139,54,0,0.2501849728859938
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm+Schedule,12,54,22,108,157,61,0,0.19741231093067993
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm-only,12,54,18,96,145,57,0,0.2299584224672355
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,SABO-COA w/o key,12,54,16,90,139,54,0,0.2501849728859938
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Full SABO-COA,13,55,13,81,130,42,0,0.30146489005865995
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm+Schedule,13,55,24,114,163,60,0,0.1873526135690305
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm-only,13,55,27,123,172,65,0,0.16443896248984335
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,SABO-COA w/o key,13,55,18,96,145,52,0,0.23934320372018367
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Full SABO-COA,14,56,17,93,142,58,0,0.23510906862016906
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm+Schedule,14,56,22,108,157,53,0,0.2104597641051407
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm-only,14,56,26,120,169,63,0,0.17220583220671842
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,SABO-COA w/o key,14,56,20,102,151,53,0,0.22354137178467542
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Full SABO-COA,15,57,17,93,142,50,0,0.2506479909358594
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm+Schedule,15,57,27,123,172,63,0,0.16709114678434667
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm-only,15,57,22,108,157,53,0,0.2104597641051407
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,SABO-COA w/o key,15,57,23,111,160,48,0,0.21254282190239465
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Full SABO-COA,16,58,16,90,139,42,0,0.2753933765793455
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm+Schedule,16,58,21,105,154,56,0,0.21175829324246384
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm-only,16,58,25,117,166,56,0,0.1876993475905478
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,SABO-COA w/o key,16,58,19,99,148,51,0,0.23409979835642142
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Full SABO-COA,17,59,13,81,130,39,0,0.3087875680710461
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm+Schedule,17,59,25,117,166,63,0,0.1774770789279577
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm-only,17,59,24,114,163,60,0,0.1873526135690305
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,SABO-COA w/o key,17,59,17,93,142,47,0,0.25673631031433697
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Full SABO-COA,18,60,15,87,136,50,0,0.26622758971108385
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm+Schedule,18,60,24,114,163,65,0,0.18000641251471078
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm-only,18,60,22,108,157,71,0,0.18223453119807176
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,SABO-COA w/o key,18,60,18,96,145,55,0,0.23366734951969143
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Full SABO-COA,19,61,18,96,145,46,0,0.25111186589456336
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm+Schedule,19,61,25,117,166,73,0,0.1638319926673489
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm-only,19,61,24,114,163,57,0,0.19190346811026102
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,SABO-COA w/o key,19,61,20,102,151,49,0,0.23081037952759703
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Full SABO-COA,20,62,15,87,136,66,0,0.23424124442883093
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm+Schedule,20,62,20,102,151,59,0,0.21306483425762812
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm-only,20,62,25,117,166,61,0,0.1803395509007794
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,SABO-COA w/o key,20,62,16,90,139,52,0,0.25422012760700435
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Full SABO-COA,21,63,14,84,133,50,0,0.274376856732908
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm+Schedule,21,63,20,102,151,66,0,0.20146113927258819
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm-only,21,63,23,111,160,61,0,0.1915489678837278
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,SABO-COA w/o key,21,63,18,96,145,47,0,0.24911098516169086
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Full SABO-COA,22,64,15,87,136,52,0,0.26200184438714696
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm+Schedule,22,64,22,108,157,52,0,0.21215019492564238
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm-only,22,64,26,120,169,64,0,0.1708336814701404
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,SABO-COA w/o key,22,64,11,75,124,45,0,0.3126097394037062
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Full SABO-COA,23,65,20,102,151,51,0,0.22714680024543732
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm+Schedule,23,65,22,108,157,61,0,0.19741231093067993
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm-only,23,65,21,105,154,68,0,0.19237478951490347
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,SABO-COA w/o key,23,65,22,108,157,55,0,0.2071192036282596
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Full SABO-COA,24,66,14,84,133,50,0,0.274376856732908
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm+Schedule,24,66,25,117,166,58,0,0.18472005592041124
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm-only,24,66,21,105,154,57,0,0.2100709851279492
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,SABO-COA w/o key,24,66,17,93,142,59,0,0.23323569953882417
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Full SABO-COA,25,67,14,84,133,58,0,0.2573668633709944
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm+Schedule,25,67,22,108,157,63,0,0.1942788485021307
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm-only,25,67,24,114,163,59,0,0.18885744578066604
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,SABO-COA w/o key,25,67,15,87,136,46,0,0.2748846467718829
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Full SABO-COA,26,68,14,84,133,58,0,0.2573668633709944
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm+Schedule,26,68,20,102,151,57,0,0.21650128994047113
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm-only,26,68,23,111,160,64,0,0.18700652006376015
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,SABO-COA w/o key,26,68,16,90,139,49,0,0.2603952153207728
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Full SABO-COA,27,69,15,87,136,44,0,0.2793181747626321
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm+Schedule,27,69,20,102,151,55,0,0.21999317113593475
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm-only,27,69,20,102,151,62,0,0.2080121529376598
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,SABO-COA w/o key,27,69,17,93,142,56,0,0.23890106882406373
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Full SABO-COA,28,70,16,90,139,55,0,0.24819147771555053
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm+Schedule,28,70,18,96,145,57,0,0.2299584224672355
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm-only,28,70,22,108,157,62,0,0.1958393128249716
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,SABO-COA w/o key,28,70,15,87,136,53,0,0.25991419137822297
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Full SABO-COA,29,71,15,87,136,45,0,0.2770925437585667
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm+Schedule,29,71,21,105,154,67,0,0.19391996027315375
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm-only,29,71,26,120,169,62,0,0.17358900417533735
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,SABO-COA w/o key,29,71,17,93,142,49,0,0.2526612170305305
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Full SABO-COA,0,42,39,201,285,112,0,0.049779126242619556
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm+Schedule,0,42,48,228,312,106,0,0.03981471933125365
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm-only,0,42,46,222,306,113,0,0.03998637181691411
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,SABO-COA w/o key,0,42,39,201,285,103,0,0.05349540403945833
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Full SABO-COA,1,43,39,201,285,105,0,0.05264628861262681
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm+Schedule,1,43,47,225,309,105,0,0.04136303815756888
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm-only,1,43,46,222,306,94,0,0.046550544068441085
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,SABO-COA w/o key,1,43,47,225,309,96,0,0.04445101000274684
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Full SABO-COA,2,44,37,195,279,102,0,0.05727692053103593
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm+Schedule,2,44,43,213,297,102,0,0.047798378396632535
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm-only,2,44,47,225,309,115,0,0.03818289665946598
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,SABO-COA w/o key,2,44,39,201,285,104,0,0.053069148104246074
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Full SABO-COA,3,45,39,201,285,101,0,0.05435821458188269
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm+Schedule,3,45,48,228,312,99,0,0.04210795494335713
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm-only,3,45,49,231,315,91,0,0.0435576639719669
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,SABO-COA w/o key,3,45,36,192,276,102,0,0.05903017578193518
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Full SABO-COA,4,46,42,210,294,86,0,0.055988298958097454
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm+Schedule,4,46,41,207,291,98,0,0.05242028995632128
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm-only,4,46,46,222,306,102,0,0.04366464306707328
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,SABO-COA w/o key,4,46,41,207,291,90,0,0.0558848726633082
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Full SABO-COA,5,47,37,195,279,104,0,0.05636778230322793
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm+Schedule,5,47,44,216,300,109,0,0.04385289365991512
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm-only,5,47,41,207,291,107,0,0.048778699371738794
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,SABO-COA w/o key,5,47,38,198,282,105,0,0.0542577995160531
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Full SABO-COA,6,48,39,201,285,118,0,0.047446167113037174
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm+Schedule,6,48,45,219,303,111,0,0.04187502968515917
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm-only,6,48,41,207,291,106,0,0.04917049405587985
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,SABO-COA w/o key,6,48,36,192,276,90,0,0.06497800104112302
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Full SABO-COA,7,49,31,177,261,89,0,0.07615751832176629
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm+Schedule,7,49,45,219,303,108,0,0.0428921874678909
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm-only,7,49,50,234,318,107,0,0.0371860860813727
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,SABO-COA w/o key,7,49,42,210,294,97,0,0.05127189374011499
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Full SABO-COA,8,50,41,207,291,91,0,0.05543957723860694
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm+Schedule,8,50,50,234,318,98,0,0.03996222613216417
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm-only,8,50,49,231,315,104,0,0.03925526866810876
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,SABO-COA w/o key,8,50,36,192,276,97,0,0.061439242956308725
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Full SABO-COA,9,51,45,219,303,98,0,0.046464551988256136
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm+Schedule,9,51,41,207,291,85,0,0.05816557758234083
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm-only,9,51,46,222,306,115,0,0.03935168093491386
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,SABO-COA w/o key,9,51,42,210,294,99,0,0.05045807138061871
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Full SABO-COA,10,52,37,195,279,91,0,0.06254571688624425
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm+Schedule,10,52,48,228,312,101,0,0.04143958885141475
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm-only,10,52,48,228,312,107,0,0.03949747225688369
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,SABO-COA w/o key,10,52,31,177,261,96,0,0.07200991406551992
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Full SABO-COA,11,53,41,207,291,100,0,0.05158823947123544
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm+Schedule,11,53,48,228,312,105,0,0.040134514561250924
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm-only,11,53,49,231,315,108,0,0.03801898608635063
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,SABO-COA w/o key,11,53,40,204,288,97,0,0.05445881548616381
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Full SABO-COA,12,54,38,198,282,86,0,0.06316477271289452
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm+Schedule,12,54,44,216,300,126,0,0.03827667514436818
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm-only,12,54,44,216,300,107,0,0.04456018318590282
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,SABO-COA w/o key,12,54,36,192,276,103,0,0.058559818314121444
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Full SABO-COA,13,55,44,216,300,85,0,0.05313525833131615
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm+Schedule,13,55,44,216,300,110,0,0.043503470068591586
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm-only,13,55,47,225,309,109,0,0.040060374710398465
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,SABO-COA w/o key,13,55,39,201,285,111,0,0.0501789564409283
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Full SABO-COA,14,56,40,204,288,98,0,0.05402488300649726
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm+Schedule,14,56,43,213,297,110,0,0.04483511790550294
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm-only,14,56,48,228,312,103,0,0.04078183152053567
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,SABO-COA w/o key,14,56,37,195,279,94,0,0.06106248960260421
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Full SABO-COA,15,57,36,192,276,97,0,0.061439242956308725
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm+Schedule,15,57,48,228,312,105,0,0.040134514561250924
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm-only,15,57,47,225,309,106,0,0.04103345394693146
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,SABO-COA w/o key,15,57,44,216,300,94,0,0.04944399953419946
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Full SABO-COA,16,58,41,207,291,102,0,0.05076939585719721
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm+Schedule,16,58,45,219,303,106,0,0.043583982065939754
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm-only,16,58,51,237,321,109,0,0.03550891009857661
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,SABO-COA w/o key,16,58,40,204,288,104,0,0.05149294133640186
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Full SABO-COA,17,59,37,195,279,88,0,0.06406497223210793
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm+Schedule,17,59,41,207,291,113,0,0.0464926264609005
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm-only,17,59,42,210,294,111,0,0.04583934216951832
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,SABO-COA w/o key,17,59,49,231,315,99,0,0.040857306573584475
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Full SABO-COA,18,60,31,177,261,92,0,0.07435149682816658
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm+Schedule,18,60,43,213,297,100,0,0.0485693034047133
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm-only,18,60,50,234,318,103,0,0.03839528483280033
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,SABO-COA w/o key,18,60,38,198,282,97,0,0.05784382763758988
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Full SABO-COA,19,61,37,195,279,95,0,0.06057593848518956
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm+Schedule,19,61,50,234,318,109,0,0.03659584323860646
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm-only,19,61,42,210,294,119,0,0.04299753213020798
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,SABO-COA w/o key,19,61,42,210,294,98,0,0.05086335492432858
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Full SABO-COA,20,62,37,195,279,84,0,0.06614820530653776
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm+Schedule,20,62,44,216,300,103,0,0.04600916917904746
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm-only,20,62,49,231,315,107,0,0.03832435783338198
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,SABO-COA w/o key,20,62,44,216,300,103,0,0.04600916917904746
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Full SABO-COA,21,63,41,207,291,89,0,0.05633374473893532
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm+Schedule,21,63,42,210,294,109,0,0.04657867049859282
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm-only,21,63,50,234,318,95,0,0.04093292130853134
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,SABO-COA w/o key,21,63,42,210,294,109,0,0.04657867049859282
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Full SABO-COA,22,64,40,204,288,87,0,0.05899453053705801
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm+Schedule,22,64,43,213,297,103,0,0.047417516846917765
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm-only,22,64,44,216,300,100,0,0.04712674652428991
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,SABO-COA w/o key,22,64,43,213,297,105,0,0.04666487377823352
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Full SABO-COA,23,65,34,186,270,97,0,0.06525813953209567
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm+Schedule,23,65,45,219,303,101,0,0.04536267811643791
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm-only,23,65,42,210,294,114,0,0.04475229470480386
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,SABO-COA w/o key,23,65,40,204,288,98,0,0.05402488300649726
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Full SABO-COA,24,66,37,195,279,97,0,0.059614436001263406
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm+Schedule,24,66,54,246,330,107,0,0.03296118414086248
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm-only,24,66,46,222,306,106,0,0.04228949421459928
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,SABO-COA w/o key,24,66,40,204,288,113,0,0.04791577282971589
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Full SABO-COA,25,67,37,195,279,89,0,0.06355449707740114
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm+Schedule,25,67,49,231,315,107,0,0.03832435783338198
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm-only,25,67,50,234,318,105,0,0.03778584876526313
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,SABO-COA w/o key,25,67,40,204,288,89,0,0.05805812923535459
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Full SABO-COA,26,68,40,204,288,94,0,0.05578163742626944
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm+Schedule,26,68,47,225,309,114,0,0.03848958495023565
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm-only,26,68,51,237,321,98,0,0.03877530805381276
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,SABO-COA w/o key,26,68,44,216,300,117,0,0.041134233496889806
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Full SABO-COA,27,69,41,207,291,105,0,0.04956543566842405
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm+Schedule,27,69,47,225,309,104,0,0.04169526961676699
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm-only,27,69,44,216,300,103,0,0.04600916917904746
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,SABO-COA w/o key,27,69,33,183,267,101,0,0.06513758920814856
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Full SABO-COA,28,70,40,204,288,101,0,0.052743721250586184
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm+Schedule,28,70,51,237,321,99,0,0.03846634309702077
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm-only,28,70,54,246,330,108,0,0.03269854661855676
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,SABO-COA w/o key,28,70,45,219,303,100,0,0.045727035025771974
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Full SABO-COA,29,71,41,207,291,121,0,0.043610316061639356
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm+Schedule,29,71,49,231,315,100,0,0.04053175207527783
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm-only,29,71,43,213,297,93,0,0.0513667827815255
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,SABO-COA w/o key,29,71,44,216,300,99,0,0.04750527258191122

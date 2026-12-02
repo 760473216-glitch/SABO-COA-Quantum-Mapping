@@ -1,0 +1,29 @@
+% Requires longtable, booktabs, array, and either lscape or pdflscape.
+\begingroup
+\setlength{\tabcolsep}{2pt}
+\small
+\begin{landscape}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.0351\linewidth}>{\raggedright\arraybackslash}p{0.0912\linewidth}>{\raggedright\arraybackslash}p{0.0702\linewidth}>{\raggedright\arraybackslash}p{0.1263\linewidth}>{\raggedright\arraybackslash}p{0.1263\linewidth}>{\raggedright\arraybackslash}p{0.0842\linewidth}>{\raggedright\arraybackslash}p{0.1263\linewidth}>{\raggedright\arraybackslash}p{0.0772\linewidth}>{\raggedright\arraybackslash}p{0.1333\linewidth}}
+\toprule
+suite & method & n\_\allowbreak{}circuits & swaps & mapped\_\allowbreak{}cx & mapped\_\allowbreak{}gates & mapped\_\allowbreak{}depth & dir\_\allowbreak{}h\_\allowbreak{}gates & f\_\allowbreak{}proxy \\
+\midrule
+\endfirsthead
+\toprule
+suite & method & n\_\allowbreak{}circuits & swaps & mapped\_\allowbreak{}cx & mapped\_\allowbreak{}gates & mapped\_\allowbreak{}depth & dir\_\allowbreak{}h\_\allowbreak{}gates & f\_\allowbreak{}proxy \\
+\midrule
+\endhead
+exp2 & A* & 32 & 82.25 & 291.22 & 426.03 & 117.73 & 15.125 & 0.40171 \\
+exp2 & Ref-\allowbreak{}Greedy & 32 & 89.047 & 311.61 & 449.67 & 139.19 & 14.875 & 0.35781 \\
+exp2 & SABO-\allowbreak{}COA & 32 & 18.744 & 100.7 & 228.91 & 44.442 & 10.969 & 0.55505 \\
+exp2 & SABRE & 32 & 12.164 & 80.961 & 213.17 & 42.981 & 15.156 & 0.53657 \\
+exp3 & A* & 30 & 149.7 & 504.1 & 614.1 & 231.8 & 0 & 0.083055 \\
+exp3 & SABO-\allowbreak{}COA & 30 & 81.95 & 300.85 & 410.85 & 120.64 & 0 & 0.16039 \\
+exp3 & SABRE & 30 & 65.568 & 251.7 & 361.7 & 100.63 & 0 & 0.17271 \\
+exp4 & Full SABO-COA & 10 & 12.083 & 83.05 & 148.55 & 58.5 & 0 & 0.3117 \\
+exp4 & Perm+\allowbreak{}Schedule & 10 & 19.67 & 105.81 & 171.31 & 68.59 & 0 & 0.23836 \\
+exp4 & Perm-\allowbreak{}only & 10 & 19.827 & 106.28 & 171.78 & 69.087 & 0 & 0.2377 \\
+exp4 & SABO-COA w/o key & 10 & 14.443 & 90.13 & 155.63 & 60.83 & 0 & 0.29208 \\
+\bottomrule
+\end{longtable}
+\end{landscape}
+\endgroup

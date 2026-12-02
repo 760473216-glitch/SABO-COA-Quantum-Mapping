@@ -1,0 +1,2 @@
+job_id,source_file,jsonl_line,record_sha256,payload_file,payload_sha256,saved_fields
+exp3|synthetic.layers12.q08.d50|grid-8|SABO-COA|0,results/phase2/exp3/runs.jsonl,67,f9b3ab8c7dcbd3aad8d5c9b707af5ab5dd9995e190ae9772495a811e7c4a8818,index/exp3-figure-example.json,0cdfc6ad5674c10ba42c7cfbb6df4f19450f5b650247577d61bed6434ad0500a,"gate names and operands, layouts, movement edges"

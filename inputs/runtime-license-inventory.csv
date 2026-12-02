@@ -1,0 +1,26 @@
+package,version,declared_license_evidence,metadata_field,metadata_sha256,redistribution
+colorama,0.4.6,License :: OSI Approved :: BSD License,Classifier (broad category),7baed29eb50c3b29bdb33ff84e3177bf1bc05784f7685ecdcaa4471c7dd810cc,external installation
+contourpy,1.4.0,BSD-3-Clause,License-Expression,40450acd747b288a5db999c435e1e921ffee0a38c7884a80cd46934c8004568f,external installation
+cycler,0.12.1,License :: OSI Approved :: BSD License,Classifier (broad category),23289e19b76f1e01394227696e6af2b6cd1ce79e89731209bf9195148b18ed36,external installation
+dill,0.4.1,BSD-3-Clause,License,040d6c84eddf29c8c14dc2aef214962a919803f557243824dd4f8aa3b49e3868,external installation
+fonttools,4.69.1,MIT,License,081e151d6ab2a7b832bc29590d4515142b9dc54aa5314f63aa7a14c6e81ad3dd,external installation
+iniconfig,2.3.1,MIT,License-Expression,47c2c35d936f5c649d8074c6464719a42966a67b5cebad01e3e5784cf090cfb6,external installation
+kiwisolver,1.5.1,License :: OSI Approved :: BSD License,Classifier (broad category),4e635948bf0b496e7e1bf6b8f7f577504670453459bd98e8dcfb0b919257d476,external installation
+matplotlib,3.11.2,License :: OSI Approved :: Python Software Foundation License,Classifier (broad category),e5f532226d1025af2dd15ff951df27391f66d46403b8244ea61e6b8eb3e4d806,external installation
+networkx,3.7,BSD-3-Clause,License-Expression,ffcf42a343af6ffc54ff9cc4c09cf9638cd73b131370f395abd11b630186c90c,external installation
+numpy,2.5.3,BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0,License-Expression,451a9b8028000588e66b0b415587b6aef0bbc51a96d8e8a0cba0dc23acf64f99,external installation
+packaging,26.4,Apache-2.0 OR BSD-2-Clause,License-Expression,f2fe7a3440ed0e67f703ec9cf0275c9f9b27be0eae3844258606caa7b0c56d62,external installation
+pandas,3.1.1,BSD-3-Clause,License-Expression,cad8d83d2ccb92a42ae58c0164170ec0e21517bec2ffaad4d84f5fea4a2ad096,external installation
+pillow,13.0.0,MIT-CMU,License-Expression,140f39cb31ec9b46109828a6286f034a4848621263d6aab38d2f142083dd06c5,external installation
+pip,25.2,MIT,License-Expression,97a3ad14d71fd8914a38f24af5b31a1f9faeb05aea66a4af40d979d6d7ad229f,external installation
+pluggy,1.7.0,MIT,License,20ac8237e37f1d6e7e75500cd663015177ba80c1a1a595ff6bae18a539ff8a2c,external installation
+Pygments,2.21.0,BSD-2-Clause,License-Expression,1dde075570136774c706bf0009183a793fe0ee262e4a5590cc6eff8453eedd43,external installation
+pyparsing,3.3.3,MIT,License-Expression,f2ca34052d720622d300023472ef8ae94fe5b57d69acbb28a8667f6dd0e13497,external installation
+pytest,9.2.0,MIT,License-Expression,006823d1759e40b4546ff4296945eda3f0692e799f724bb235edd0512d42eead,external installation
+python-dateutil,4.0.0,BSD-3-Clause,License-Expression,39adffb0c736bb6b6839f89fd158bb9b9ad54a3a795e0ea2ea53e79e1f821907,external installation
+qiskit,2.5.1,Apache-2.0,License-Expression,84bb86144ee1c878739c8f0996936ecf2069196df5f78739ecf1349748dc1b70,external installation
+rustworkx,0.18.1,Apache-2.0,License-Expression,1f15eee8731bae7d2b66de5c4caf8995210bca144d13abfdfd568bc99d1ecd47,external installation
+scipy,1.18.1,License :: OSI Approved :: BSD License,Classifier (broad category),c8313d18ca0168ff291fe0a3b50532f3a18b14547695e9aa7ca1c1ce6eca92dc,external installation
+stevedore,5.10.0,Apache-2.0,License-Expression,4ff758cc7c759a7047a7bf8e2dfbeacfc4cfe221752d5e8985b36d21f253adb4,external installation
+typing_extensions,4.16.0,PSF-2.0,License-Expression,b05084ca1d50879865178d9fff9fabeab61bdfb1f361bfbde95421ffc8f9be46,external installation
+tzdata,2026.6,Apache-2.0,License,8173da8700dd125e60c9caf7663d02ee3318851ee60d387b2b080f23a74a86a8,external installation

@@ -1,0 +1,39 @@
+% Requires longtable, booktabs, array, and either lscape or pdflscape.
+\begingroup
+\setlength{\tabcolsep}{2pt}
+\small
+\begin{landscape}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.0750\linewidth}>{\raggedright\arraybackslash}p{0.1125\linewidth}>{\raggedright\arraybackslash}p{0.1200\linewidth}>{\raggedright\arraybackslash}p{0.0300\linewidth}>{\raggedright\arraybackslash}p{0.0450\linewidth}>{\raggedright\arraybackslash}p{0.1875\linewidth}>{\raggedright\arraybackslash}p{0.1350\linewidth}>{\raggedright\arraybackslash}p{0.0825\linewidth}>{\raggedright\arraybackslash}p{0.0825\linewidth}}
+\toprule
+circuit\_\allowbreak{}id & metric & Method & n & W/\allowbreak{}T/\allowbreak{}L & Mean [95\% CI] & Rank biserial & p & Holm p \\
+\midrule
+\endfirsthead
+\toprule
+circuit\_\allowbreak{}id & metric & Method & n & W/\allowbreak{}T/\allowbreak{}L & Mean [95\% CI] & Rank biserial & p & Holm p \\
+\midrule
+\endhead
+all & swaps & Perm-\allowbreak{}only & 10 & 10/\allowbreak{}0/\allowbreak{}0 & 7.743 [5.78, 9.823] & 1 & 0.0019531 & 0.0058594 \\
+all & mapped\_\allowbreak{}cx & Perm-\allowbreak{}only & 10 & 10/\allowbreak{}0/\allowbreak{}0 & 23.23 [17.54, 29.61] & 1 & 0.0019531 & 0.0058594 \\
+all & mapped\_\allowbreak{}gates & Perm-\allowbreak{}only & 10 & 10/\allowbreak{}0/\allowbreak{}0 & 23.23 [17.48, 29.4] & 1 & 0.0019531 & 0.0058594 \\
+all & mapped\_\allowbreak{}depth & Perm-\allowbreak{}only & 10 & 10/\allowbreak{}0/\allowbreak{}0 & 10.59 [8.333, 13.22] & 1 & 0.0019531 & 0.0058594 \\
+all & dir\_\allowbreak{}h\_\allowbreak{}gates & Perm-\allowbreak{}only & 10 & 0/\allowbreak{}10/\allowbreak{}0 & 0 [0, 0] & 0 & 1 & 1 \\
+all & f\_\allowbreak{}proxy & Perm-\allowbreak{}only & 10 & 10/\allowbreak{}0/\allowbreak{}0 & 0.074 [0.05434, 0.09216] & 1 & 0.0019531 & 0.0058594 \\
+all & mapping\_\allowbreak{}seconds & Perm-\allowbreak{}only & 10 & 10/\allowbreak{}0/\allowbreak{}0 & 0.1023 [0.06797, 0.1356] & 1 & 0.0019531 & 0.0058594 \\
+all & swaps & Perm+\allowbreak{}Schedule & 10 & 10/\allowbreak{}0/\allowbreak{}0 & 7.587 [5.887, 9.62] & 1 & 0.0019531 & 0.0058594 \\
+all & mapped\_\allowbreak{}cx & Perm+\allowbreak{}Schedule & 10 & 10/\allowbreak{}0/\allowbreak{}0 & 22.76 [17.37, 29] & 1 & 0.0019531 & 0.0058594 \\
+all & mapped\_\allowbreak{}gates & Perm+\allowbreak{}Schedule & 10 & 10/\allowbreak{}0/\allowbreak{}0 & 22.76 [17.51, 28.86] & 1 & 0.0019531 & 0.0058594 \\
+all & mapped\_\allowbreak{}depth & Perm+\allowbreak{}Schedule & 10 & 10/\allowbreak{}0/\allowbreak{}0 & 10.09 [7.943, 12.87] & 1 & 0.0019531 & 0.0058594 \\
+all & dir\_\allowbreak{}h\_\allowbreak{}gates & Perm+\allowbreak{}Schedule & 10 & 0/\allowbreak{}10/\allowbreak{}0 & 0 [0, 0] & 0 & 1 & 1 \\
+all & f\_\allowbreak{}proxy & Perm+\allowbreak{}Schedule & 10 & 10/\allowbreak{}0/\allowbreak{}0 & 0.07334 [0.05354, 0.09172] & 1 & 0.0019531 & 0.0058594 \\
+all & mapping\_\allowbreak{}seconds & Perm+\allowbreak{}Schedule & 10 & 7/\allowbreak{}0/\allowbreak{}3 & 0.036 [-0.02396, 0.09253] & 0.38182 & 0.32227 & 0.32227 \\
+all & swaps & SABO-COA w/o key & 10 & 9/\allowbreak{}1/\allowbreak{}0 & 2.36 [1.333, 3.66] & 1 & 0.0039062 & 0.0058594 \\
+all & mapped\_\allowbreak{}cx & SABO-COA w/o key & 10 & 9/\allowbreak{}1/\allowbreak{}0 & 7.08 [3.85, 10.95] & 1 & 0.0039062 & 0.0058594 \\
+all & mapped\_\allowbreak{}gates & SABO-COA w/o key & 10 & 9/\allowbreak{}1/\allowbreak{}0 & 7.08 [3.96, 11.11] & 1 & 0.0039062 & 0.0058594 \\
+all & mapped\_\allowbreak{}depth & SABO-COA w/o key & 10 & 8/\allowbreak{}0/\allowbreak{}2 & 2.33 [0.8166, 3.957] & 0.78182 & 0.027344 & 0.027344 \\
+all & dir\_\allowbreak{}h\_\allowbreak{}gates & SABO-COA w/o key & 10 & 0/\allowbreak{}10/\allowbreak{}0 & 0 [0, 0] & 0 & 1 & 1 \\
+all & f\_\allowbreak{}proxy & SABO-COA w/o key & 10 & 10/\allowbreak{}0/\allowbreak{}0 & 0.01962 [0.01188, 0.02796] & 1 & 0.0019531 & 0.0058594 \\
+all & mapping\_\allowbreak{}seconds & SABO-COA w/o key & 10 & 7/\allowbreak{}0/\allowbreak{}3 & 0.0388 [0.01415, 0.06675] & 0.78182 & 0.027344 & 0.054688 \\
+\bottomrule
+\end{longtable}
+\end{landscape}
+\endgroup

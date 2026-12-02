@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "Please cite this software release alongside the associated study. See LICENSE-DATA.md for attribution when reusing team-owned data and documentation."
+title: "Reproduction materials for A Hybrid SABO-COA Algorithm for Topology-Constrained Quantum Circuit Mapping"
+type: software
+version: "1.0.0"
+repository-code: "https://github.com/760473216-glitch/SABO-COA-Quantum-Mapping"
+license: MIT
+contact:
+  - given-names: "Pengxiang"
+    family-names: "Han"
+authors:
+  - given-names: "Hao"
+    family-names: "Jin"
+    affiliation: "School of Computer and Information Engineering, Harbin University of Commerce, Harbin 150028, China"
+  - given-names: "Pengxiang"
+    family-names: "Han"
+    affiliation: "School of Computer and Information Engineering, Harbin University of Commerce, Harbin 150028, China"
+  - given-names: "Jincheng"
+    family-names: "Shang"
+    affiliation: "School of Computer and Information Engineering, Harbin University of Commerce, Harbin 150028, China"
+  - given-names: "Hewen"
+    family-names: "Bai"
+    affiliation: "School of Computer and Information Engineering, Harbin University of Commerce, Harbin 150028, China"
+  - given-names: "Hui"
+    family-names: "Li"
+    affiliation: "School of Computer and Information Engineering, Harbin University of Commerce, Harbin 150028, China"
+abstract: >-
+  Reproduction materials for the topology-constrained SABO-COA quantum circuit mapping study,
+  including experiment source, preserved measurements, validation summaries and table/figure reconstruction scripts.
+  The project software uses the MIT License. Team-owned data and documentation use CC BY 4.0.
+  Third-party materials retain their respective terms.
+  This research was supported by the Heilongjiang Provincial Natural Science Foundation of China (grant No. PL2026F004) and the Harbin University of Commerce Doctoral Research Support Plan (grant No. 22BQ89).
+keywords:
+  - quantum circuit mapping
+  - qubit routing
+  - SABO-COA
+  - reproducibility

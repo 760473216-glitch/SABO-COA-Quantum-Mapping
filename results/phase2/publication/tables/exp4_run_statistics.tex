@@ -1,0 +1,39 @@
+% Requires longtable, booktabs, array, and either lscape or pdflscape.
+\begingroup
+\setlength{\tabcolsep}{2pt}
+\small
+\begin{landscape}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.0617\linewidth}>{\raggedright\arraybackslash}p{0.0926\linewidth}>{\raggedright\arraybackslash}p{0.0987\linewidth}>{\raggedright\arraybackslash}p{0.0247\linewidth}>{\raggedright\arraybackslash}p{0.0555\linewidth}>{\raggedright\arraybackslash}p{0.1543\linewidth}>{\raggedright\arraybackslash}p{0.1111\linewidth}>{\raggedright\arraybackslash}p{0.1357\linewidth}>{\raggedright\arraybackslash}p{0.1357\linewidth}}
+\toprule
+circuit\_\allowbreak{}id & metric & Method & n & W/\allowbreak{}T/\allowbreak{}L & Mean [95\% CI] & Rank biserial & p & Holm p \\
+\midrule
+\endfirsthead
+\toprule
+circuit\_\allowbreak{}id & metric & Method & n & W/\allowbreak{}T/\allowbreak{}L & Mean [95\% CI] & Rank biserial & p & Holm p \\
+\midrule
+\endhead
+all & swaps & Perm-\allowbreak{}only & 300 & 300/\allowbreak{}0/\allowbreak{}0 & 7.743 [7.257, 8.247] & 1 & 5.2121e-51 & 1.5636e-50 \\
+all & mapped\_\allowbreak{}cx & Perm-\allowbreak{}only & 300 & 300/\allowbreak{}0/\allowbreak{}0 & 23.23 [21.78, 24.75] & 1 & 5.2121e-51 & 1.5636e-50 \\
+all & mapped\_\allowbreak{}gates & Perm-\allowbreak{}only & 300 & 300/\allowbreak{}0/\allowbreak{}0 & 23.23 [21.81, 24.7] & 1 & 5.2121e-51 & 1.5636e-50 \\
+all & mapped\_\allowbreak{}depth & Perm-\allowbreak{}only & 300 & 278/\allowbreak{}2/\allowbreak{}20 & 10.59 [9.563, 11.68] & 0.92182 & 2.6779e-43 & 8.0338e-43 \\
+all & dir\_\allowbreak{}h\_\allowbreak{}gates & Perm-\allowbreak{}only & 300 & 0/\allowbreak{}300/\allowbreak{}0 & 0 [0, 0] & 0 & 1 & 1 \\
+all & f\_\allowbreak{}proxy & Perm-\allowbreak{}only & 300 & 297/\allowbreak{}0/\allowbreak{}3 & 0.074 [0.06968, 0.07815] & 0.99934 & 7.0698e-51 & 2.1209e-50 \\
+all & mapping\_\allowbreak{}seconds & Perm-\allowbreak{}only & 300 & 211/\allowbreak{}0/\allowbreak{}89 & 0.1023 [0.07653, 0.1282] & 0.52248 & 4.3737e-15 & 1.3121e-14 \\
+all & swaps & Perm+\allowbreak{}Schedule & 300 & 296/\allowbreak{}1/\allowbreak{}3 & 7.587 [7.137, 8.053] & 0.9969 & 1.4783e-50 & 2.9566e-50 \\
+all & mapped\_\allowbreak{}cx & Perm+\allowbreak{}Schedule & 300 & 296/\allowbreak{}1/\allowbreak{}3 & 22.76 [21.35, 24.16] & 0.9969 & 1.4783e-50 & 2.9566e-50 \\
+all & mapped\_\allowbreak{}gates & Perm+\allowbreak{}Schedule & 300 & 296/\allowbreak{}1/\allowbreak{}3 & 22.76 [21.39, 24.18] & 0.9969 & 1.4783e-50 & 2.9566e-50 \\
+all & mapped\_\allowbreak{}depth & Perm+\allowbreak{}Schedule & 300 & 270/\allowbreak{}9/\allowbreak{}21 & 10.09 [9.067, 11.13] & 0.92824 & 6.679e-43 & 1.3358e-42 \\
+all & dir\_\allowbreak{}h\_\allowbreak{}gates & Perm+\allowbreak{}Schedule & 300 & 0/\allowbreak{}300/\allowbreak{}0 & 0 [0, 0] & 0 & 1 & 1 \\
+all & f\_\allowbreak{}proxy & Perm+\allowbreak{}Schedule & 300 & 298/\allowbreak{}0/\allowbreak{}2 & 0.07334 [0.06908, 0.07759] & 0.9988 & 7.9734e-51 & 2.1209e-50 \\
+all & mapping\_\allowbreak{}seconds & Perm+\allowbreak{}Schedule & 300 & 182/\allowbreak{}0/\allowbreak{}118 & 0.036 [0.002588, 0.06823] & 0.25032 & 0.00017132 & 0.00034264 \\
+all & swaps & SABO-COA w/o key & 300 & 199/\allowbreak{}61/\allowbreak{}40 & 2.36 [1.967, 2.763] & 0.76531 & 7.211e-25 & 7.211e-25 \\
+all & mapped\_\allowbreak{}cx & SABO-COA w/o key & 300 & 199/\allowbreak{}61/\allowbreak{}40 & 7.08 [5.94, 8.29] & 0.76531 & 7.211e-25 & 7.211e-25 \\
+all & mapped\_\allowbreak{}gates & SABO-COA w/o key & 300 & 199/\allowbreak{}61/\allowbreak{}40 & 7.08 [5.87, 8.33] & 0.76531 & 7.211e-25 & 7.211e-25 \\
+all & mapped\_\allowbreak{}depth & SABO-COA w/o key & 300 & 167/\allowbreak{}43/\allowbreak{}90 & 2.33 [1.44, 3.177] & 0.3815 & 1.1099e-07 & 1.1099e-07 \\
+all & dir\_\allowbreak{}h\_\allowbreak{}gates & SABO-COA w/o key & 300 & 0/\allowbreak{}300/\allowbreak{}0 & 0 [0, 0] & 0 & 1 & 1 \\
+all & f\_\allowbreak{}proxy & SABO-COA w/o key & 300 & 215/\allowbreak{}26/\allowbreak{}59 & 0.01962 [0.01641, 0.02277] & 0.72074 & 4.575e-25 & 4.575e-25 \\
+all & mapping\_\allowbreak{}seconds & SABO-COA w/o key & 300 & 173/\allowbreak{}0/\allowbreak{}127 & 0.0388 [0.01151, 0.06627] & 0.22884 & 0.00059165 & 0.00059165 \\
+\bottomrule
+\end{longtable}
+\end{landscape}
+\endgroup

@@ -1,0 +1,613 @@
+{
+  "scope": "Historical development unit/regression test run; not a test execution of this portable release candidate.",
+  "source_evidence_archive_sha256": "001fb2e73c3ba37739ea9bfb6e1169f79c2200beace33071c88786ba27f0368e",
+  "source_report_member": "results/phase2/pytest.xml",
+  "source_report_sha256": "698cda83854b70347d36b0a50e01ee32be8bc55140225f32a9af97252760acf1",
+  "suite": {
+    "name": "pytest",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "tests": "85",
+    "time": "12.325",
+    "timestamp": "2026-11-27T01:23:41.614731+08:00"
+  },
+  "testcases": [
+    {
+      "classname": "tests.test_batch_resume",
+      "name": "test_failed_job_retries_and_torn_tail_recovers_without_rerunning_successes",
+      "file": "tests\\test_batch_resume.py",
+      "line": "37",
+      "time": "0.118"
+    },
+    {
+      "classname": "tests.test_batch_resume",
+      "name": "test_reader_and_resume_reject_invalid_committed_evidence[result]",
+      "file": "tests\\test_batch_resume.py",
+      "line": "73",
+      "time": "0.033"
+    },
+    {
+      "classname": "tests.test_batch_resume",
+      "name": "test_reader_and_resume_reject_invalid_committed_evidence[manifest_binding]",
+      "file": "tests\\test_batch_resume.py",
+      "line": "73",
+      "time": "0.034"
+    },
+    {
+      "classname": "tests.test_batch_resume",
+      "name": "test_reader_and_resume_reject_invalid_committed_evidence[duplicate]",
+      "file": "tests\\test_batch_resume.py",
+      "line": "73",
+      "time": "0.033"
+    },
+    {
+      "classname": "tests.test_batch_resume",
+      "name": "test_resume_rejects_a_changed_manifest_before_accepting_old_rows[manifest_file]",
+      "file": "tests\\test_batch_resume.py",
+      "line": "98",
+      "time": "0.031"
+    },
+    {
+      "classname": "tests.test_batch_resume",
+      "name": "test_resume_rejects_a_changed_manifest_before_accepting_old_rows[planned_setting]",
+      "file": "tests\\test_batch_resume.py",
+      "line": "98",
+      "time": "0.029"
+    },
+    {
+      "classname": "tests.test_batch_resume",
+      "name": "test_resume_rejects_a_changed_manifest_before_accepting_old_rows[execution_source]",
+      "file": "tests\\test_batch_resume.py",
+      "line": "98",
+      "time": "0.029"
+    },
+    {
+      "classname": "tests.test_batch_resume",
+      "name": "test_duplicate_plan_fails_before_any_job_is_executed",
+      "file": "tests\\test_batch_resume.py",
+      "line": "120",
+      "time": "0.010"
+    },
+    {
+      "classname": "tests.test_circuit_ir",
+      "name": "test_public_generator_matches_frozen_bound_recipe[real_amplitudes]",
+      "file": "tests\\test_circuit_ir.py",
+      "line": "12",
+      "time": "0.033"
+    },
+    {
+      "classname": "tests.test_circuit_ir",
+      "name": "test_public_generator_matches_frozen_bound_recipe[efficient_su2_ryrz]",
+      "file": "tests\\test_circuit_ir.py",
+      "line": "12",
+      "time": "0.009"
+    },
+    {
+      "classname": "tests.test_circuit_ir",
+      "name": "test_binding_and_causal_feature_ties",
+      "file": "tests\\test_circuit_ir.py",
+      "line": "23",
+      "time": "0.001"
+    },
+    {
+      "classname": "tests.test_circuit_ir",
+      "name": "test_wide_gate_lowering_preserves_unitary_and_source_statistics",
+      "file": "tests\\test_circuit_ir.py",
+      "line": "43",
+      "time": "0.003"
+    },
+    {
+      "classname": "tests.test_circuit_ir",
+      "name": "test_qaoa_literal_gate_definitions_and_phase_survive_ir",
+      "file": "tests\\test_circuit_ir.py",
+      "line": "54",
+      "time": "0.088"
+    },
+    {
+      "classname": "tests.test_circuit_ir",
+      "name": "test_unitary_profile_rejects_classical_side_effects",
+      "file": "tests\\test_circuit_ir.py",
+      "line": "63",
+      "time": "0.001"
+    },
+    {
+      "classname": "tests.test_circuit_ir",
+      "name": "test_same_name_and_close_angle_do_not_override_literal_definition",
+      "file": "tests\\test_circuit_ir.py",
+      "line": "70",
+      "time": "0.001"
+    },
+    {
+      "classname": "tests.test_circuit_ir",
+      "name": "test_mqt_graphstate_records_exact_source_spans_and_detects_cz_tampering",
+      "file": "tests\\test_circuit_ir.py",
+      "line": "82",
+      "time": "0.008"
+    },
+    {
+      "classname": "tests.test_circuit_ir",
+      "name": "test_source_audit_rejects_one_ulp_change_in_standard_frozen_angle",
+      "file": "tests\\test_circuit_ir.py",
+      "line": "117",
+      "time": "0.001"
+    },
+    {
+      "classname": "tests.test_continuous",
+      "name": "test_benchmark_definitions_and_noisy_quartic",
+      "file": "tests\\test_continuous.py",
+      "line": "7",
+      "time": "0.001"
+    },
+    {
+      "classname": "tests.test_continuous",
+      "name": "test_continuous_bounds_actual_fes_and_replay[PSO]",
+      "file": "tests\\test_continuous.py",
+      "line": "18",
+      "time": "0.002"
+    },
+    {
+      "classname": "tests.test_continuous",
+      "name": "test_continuous_bounds_actual_fes_and_replay[DE]",
+      "file": "tests\\test_continuous.py",
+      "line": "18",
+      "time": "0.004"
+    },
+    {
+      "classname": "tests.test_continuous",
+      "name": "test_continuous_bounds_actual_fes_and_replay[SABO]",
+      "file": "tests\\test_continuous.py",
+      "line": "18",
+      "time": "0.003"
+    },
+    {
+      "classname": "tests.test_continuous",
+      "name": "test_continuous_bounds_actual_fes_and_replay[COA]",
+      "file": "tests\\test_continuous.py",
+      "line": "18",
+      "time": "0.002"
+    },
+    {
+      "classname": "tests.test_continuous",
+      "name": "test_continuous_bounds_actual_fes_and_replay[SABO-COA]",
+      "file": "tests\\test_continuous.py",
+      "line": "18",
+      "time": "0.003"
+    },
+    {
+      "classname": "tests.test_continuous",
+      "name": "test_hybrid_switch_and_charged_restart",
+      "file": "tests\\test_continuous.py",
+      "line": "36",
+      "time": "0.001"
+    },
+    {
+      "classname": "tests.test_continuous",
+      "name": "test_initialization_and_noise_stream_are_paired_across_methods",
+      "file": "tests\\test_continuous.py",
+      "line": "50",
+      "time": "0.001"
+    },
+    {
+      "classname": "tests.test_continuous",
+      "name": "test_full_seed_plan_statistics_and_all_ties",
+      "file": "tests\\test_continuous.py",
+      "line": "56",
+      "time": "0.033"
+    },
+    {
+      "classname": "tests.test_equivalence_strict",
+      "name": "test_numeric_matches_independent_full_physical_operator_with_idle_wire",
+      "file": "tests\\test_equivalence_strict.py",
+      "line": "27",
+      "time": "0.003"
+    },
+    {
+      "classname": "tests.test_equivalence_strict",
+      "name": "test_algebraic_proof_rejects_native_and_provenance_corruption",
+      "file": "tests\\test_equivalence_strict.py",
+      "line": "41",
+      "time": "0.001"
+    },
+    {
+      "classname": "tests.test_equivalence_strict",
+      "name": "test_numeric_detects_coherent_error_in_logical_reference",
+      "file": "tests\\test_equivalence_strict.py",
+      "line": "61",
+      "time": "0.002"
+    },
+    {
+      "classname": "tests.test_equivalence_strict",
+      "name": "test_numeric_sample_policy_and_large_physical_target[8-256]",
+      "file": "tests\\test_equivalence_strict.py",
+      "line": "73",
+      "time": "0.017"
+    },
+    {
+      "classname": "tests.test_equivalence_strict",
+      "name": "test_numeric_sample_policy_and_large_physical_target[9-32]",
+      "file": "tests\\test_equivalence_strict.py",
+      "line": "73",
+      "time": "0.009"
+    },
+    {
+      "classname": "tests.test_equivalence_strict",
+      "name": "test_numeric_sample_policy_and_large_physical_target[10-32]",
+      "file": "tests\\test_equivalence_strict.py",
+      "line": "73",
+      "time": "0.012"
+    },
+    {
+      "classname": "tests.test_equivalence_strict",
+      "name": "test_all_widths_algebraic_and_unchecked_above_ten_is_explicit",
+      "file": "tests\\test_equivalence_strict.py",
+      "line": "89",
+      "time": "0.008"
+    },
+    {
+      "classname": "tests.test_equivalence_strict",
+      "name": "test_two_logical_qubits_cross_more_than_twelve_physical_wires",
+      "file": "tests\\test_equivalence_strict.py",
+      "line": "101",
+      "time": "0.003"
+    },
+    {
+      "classname": "tests.test_equivalence_strict",
+      "name": "test_device_graphs_and_distances",
+      "file": "tests\\test_equivalence_strict.py",
+      "line": "113",
+      "time": "0.013"
+    },
+    {
+      "classname": "tests.test_experiment_design",
+      "name": "test_published_experiment_memberships_and_pairing[primary_jobs-2280-32]",
+      "file": "tests\\test_experiment_design.py",
+      "line": "13",
+      "time": "0.008"
+    },
+    {
+      "classname": "tests.test_experiment_design",
+      "name": "test_published_experiment_memberships_and_pairing[scalability_jobs-1800-30]",
+      "file": "tests\\test_experiment_design.py",
+      "line": "13",
+      "time": "0.002"
+    },
+    {
+      "classname": "tests.test_experiment_design",
+      "name": "test_published_experiment_memberships_and_pairing[ablation_jobs-1200-10]",
+      "file": "tests\\test_experiment_design.py",
+      "line": "13",
+      "time": "0.002"
+    },
+    {
+      "classname": "tests.test_experiment_design",
+      "name": "test_published_experiment_memberships_and_pairing[sensitivity_jobs-350-5]",
+      "file": "tests\\test_experiment_design.py",
+      "line": "13",
+      "time": "0.005"
+    },
+    {
+      "classname": "tests.test_experiment_design",
+      "name": "test_optional_revlib_content_fingerprint",
+      "file": "tests\\test_experiment_design.py",
+      "line": "32",
+      "time": "0.015"
+    },
+    {
+      "classname": "tests.test_experiment_design",
+      "name": "test_all_layer_densities_include_only_disjoint_gates_and_correct_depth",
+      "file": "tests\\test_experiment_design.py",
+      "line": "43",
+      "time": "0.060"
+    },
+    {
+      "classname": "tests.test_experiment_design",
+      "name": "test_qaoa_graphs_angles_and_cost_hamiltonian",
+      "file": "tests\\test_experiment_design.py",
+      "line": "60",
+      "time": "0.008"
+    },
+    {
+      "classname": "tests.test_experiment_design",
+      "name": "test_equivalence_summary_checks_basis_and_error_for_all_small_rows",
+      "file": "tests\\test_experiment_design.py",
+      "line": "81",
+      "time": "0.000"
+    },
+    {
+      "classname": "tests.test_experiment_design",
+      "name": "test_posthoc_accepts_only_the_designed_seed_and_hyperparameters",
+      "file": "tests\\test_experiment_design.py",
+      "line": "94",
+      "time": "0.004"
+    },
+    {
+      "classname": "tests.test_experiment_design",
+      "name": "test_posthoc_rechecks_fe_overhead_depth_proxy_and_paired_input_hashes",
+      "file": "tests\\test_experiment_design.py",
+      "line": "103",
+      "time": "0.001"
+    },
+    {
+      "classname": "tests.test_experiment_design",
+      "name": "test_queko_reference_is_accessed_only_for_posthoc_reporting",
+      "file": "tests\\test_experiment_design.py",
+      "line": "128",
+      "time": "0.005"
+    },
+    {
+      "classname": "tests.test_experiment_design",
+      "name": "test_sensitivity_delta_pairs_with_same_seed_center",
+      "file": "tests\\test_experiment_design.py",
+      "line": "135",
+      "time": "0.001"
+    },
+    {
+      "classname": "tests.test_optimizer",
+      "name": "test_key_decoding_and_repair",
+      "file": "tests\\test_optimizer.py",
+      "line": "30",
+      "time": "0.001"
+    },
+    {
+      "classname": "tests.test_optimizer",
+      "name": "test_key_seeding_and_swapping_survive_clipped_ties",
+      "file": "tests\\test_optimizer.py",
+      "line": "44",
+      "time": "0.001"
+    },
+    {
+      "classname": "tests.test_optimizer",
+      "name": "test_sabo_matches_equation_on_frozen_population",
+      "file": "tests\\test_optimizer.py",
+      "line": "56",
+      "time": "0.001"
+    },
+    {
+      "classname": "tests.test_optimizer",
+      "name": "test_switch_and_restart_share_the_fixed_evaluation_budget",
+      "file": "tests\\test_optimizer.py",
+      "line": "78",
+      "time": "0.029"
+    },
+    {
+      "classname": "tests.test_optimizer",
+      "name": "test_pareto_archive_and_final_selection",
+      "file": "tests\\test_optimizer.py",
+      "line": "115",
+      "time": "0.001"
+    },
+    {
+      "classname": "tests.test_optimizer",
+      "name": "test_seed_replay_and_frozen_angles_with_real_router",
+      "file": "tests\\test_optimizer.py",
+      "line": "144",
+      "time": "0.006"
+    },
+    {
+      "classname": "tests.test_optimizer",
+      "name": "test_sabo_only_ablation_has_no_key_seed_or_switch",
+      "file": "tests\\test_optimizer.py",
+      "line": "165",
+      "time": "0.001"
+    },
+    {
+      "classname": "tests.test_optimizer",
+      "name": "test_pure_single_qubit_circuit_has_empty_schedule_and_no_polish_move",
+      "file": "tests\\test_optimizer.py",
+      "line": "176",
+      "time": "0.001"
+    },
+    {
+      "classname": "tests.test_phase2_figures",
+      "name": "test_native_gate_trace_export_and_tex_escaping",
+      "file": "tests\\test_phase2_figures.py",
+      "line": "7",
+      "time": "0.568"
+    },
+    {
+      "classname": "tests.test_phase2_statistics",
+      "name": "test_pairs_require_method_seed_completeness",
+      "file": "tests\\test_phase2_statistics.py",
+      "line": "20",
+      "time": "0.010"
+    },
+    {
+      "classname": "tests.test_phase2_statistics",
+      "name": "test_circuit_units_holm_families_and_contrast_direction",
+      "file": "tests\\test_phase2_statistics.py",
+      "line": "28",
+      "time": "0.248"
+    },
+    {
+      "classname": "tests.test_phase2_statistics",
+      "name": "test_effect_midrank_zero_handling_and_bootstrap",
+      "file": "tests\\test_phase2_statistics.py",
+      "line": "43",
+      "time": "0.002"
+    },
+    {
+      "classname": "tests.test_phase2_statistics",
+      "name": "test_manifest_full_coverage_and_metadata_validation",
+      "file": "tests\\test_phase2_statistics.py",
+      "line": "52",
+      "time": "0.000"
+    },
+    {
+      "classname": "tests.test_phase2_statistics",
+      "name": "test_method_means_weight_each_circuit_once",
+      "file": "tests\\test_phase2_statistics.py",
+      "line": "64",
+      "time": "0.011"
+    },
+    {
+      "classname": "tests.test_readonly_guard",
+      "name": "test_entire_benchmark_checkout_is_unchanged",
+      "file": "tests\\test_readonly_guard.py",
+      "line": "54",
+      "time": "6.287"
+    },
+    {
+      "classname": "tests.test_routing_and_repair",
+      "name": "test_native_direction_templates_and_depth",
+      "file": "tests\\test_routing_and_repair.py",
+      "line": "14",
+      "time": "0.001"
+    },
+    {
+      "classname": "tests.test_routing_and_repair",
+      "name": "test_baseline_ledger_conservation[False-ref_greedy]",
+      "file": "tests\\test_routing_and_repair.py",
+      "line": "31",
+      "time": "0.001"
+    },
+    {
+      "classname": "tests.test_routing_and_repair",
+      "name": "test_baseline_ledger_conservation[False-astar]",
+      "file": "tests\\test_routing_and_repair.py",
+      "line": "31",
+      "time": "0.001"
+    },
+    {
+      "classname": "tests.test_routing_and_repair",
+      "name": "test_baseline_ledger_conservation[False-sabre]",
+      "file": "tests\\test_routing_and_repair.py",
+      "line": "31",
+      "time": "0.004"
+    },
+    {
+      "classname": "tests.test_routing_and_repair",
+      "name": "test_baseline_ledger_conservation[True-ref_greedy]",
+      "file": "tests\\test_routing_and_repair.py",
+      "line": "31",
+      "time": "0.001"
+    },
+    {
+      "classname": "tests.test_routing_and_repair",
+      "name": "test_baseline_ledger_conservation[True-astar]",
+      "file": "tests\\test_routing_and_repair.py",
+      "line": "31",
+      "time": "0.001"
+    },
+    {
+      "classname": "tests.test_routing_and_repair",
+      "name": "test_baseline_ledger_conservation[True-sabre]",
+      "file": "tests\\test_routing_and_repair.py",
+      "line": "31",
+      "time": "0.002"
+    },
+    {
+      "classname": "tests.test_routing_and_repair",
+      "name": "test_astar_lookahead_and_budget_fallback",
+      "file": "tests\\test_routing_and_repair.py",
+      "line": "58",
+      "time": "0.001"
+    },
+    {
+      "classname": "tests.test_routing_and_repair",
+      "name": "test_four_kahn_waves_and_inner_routing_score",
+      "file": "tests\\test_routing_and_repair.py",
+      "line": "69",
+      "time": "0.001"
+    },
+    {
+      "classname": "tests.test_routing_and_repair",
+      "name": "test_schedule_and_fallback_preserve_dependencies_and_idle_wires",
+      "file": "tests\\test_routing_and_repair.py",
+      "line": "87",
+      "time": "0.001"
+    },
+    {
+      "classname": "tests.test_routing_and_repair",
+      "name": "test_compact_schedule_drains_ready_single_qubit_chains",
+      "file": "tests\\test_routing_and_repair.py",
+      "line": "108",
+      "time": "0.001"
+    },
+    {
+      "classname": "tests.test_routing_and_repair",
+      "name": "test_busy_decay_prefers_disjoint_swap_at_equal_distance",
+      "file": "tests\\test_routing_and_repair.py",
+      "line": "128",
+      "time": "0.001"
+    },
+    {
+      "classname": "tests.test_routing_and_repair",
+      "name": "test_direction_bias_prefers_immediately_native_front_gate",
+      "file": "tests\\test_routing_and_repair.py",
+      "line": "140",
+      "time": "0.001"
+    },
+    {
+      "classname": "tests.test_smoke_protocol",
+      "name": "test_resume_reuses_matching_verified_row_and_discards_torn_tail",
+      "file": "tests\\test_smoke_protocol.py",
+      "line": "28",
+      "time": "0.011"
+    },
+    {
+      "classname": "tests.test_smoke_protocol",
+      "name": "test_resume_rejects_modified_committed_row",
+      "file": "tests\\test_smoke_protocol.py",
+      "line": "42",
+      "time": "0.005"
+    },
+    {
+      "classname": "tests.test_smoke_protocol",
+      "name": "test_process_workers_preserve_source_and_normalized_metrics",
+      "file": "tests\\test_smoke_protocol.py",
+      "line": "51",
+      "time": "1.183"
+    },
+    {
+      "classname": "tests.test_smoke_protocol",
+      "name": "test_smoke_requires_820_actual_evaluations_and_archives_native_counts",
+      "file": "tests\\test_smoke_protocol.py",
+      "line": "72",
+      "time": "0.001"
+    },
+    {
+      "classname": "tests.test_smoke_protocol",
+      "name": "test_comparison_pairs_verified_runs_and_uses_new_minus_old",
+      "file": "tests\\test_smoke_protocol.py",
+      "line": "94",
+      "time": "0.000"
+    },
+    {
+      "classname": "tests.test_structured_layout",
+      "name": "test_distinct_degree_sorted_seed_centers_and_identity_anchor",
+      "file": "tests\\test_structured_layout.py",
+      "line": "22",
+      "time": "0.001"
+    },
+    {
+      "classname": "tests.test_structured_layout",
+      "name": "test_seed_favors_more_frequent_already_placed_partner",
+      "file": "tests\\test_structured_layout.py",
+      "line": "42",
+      "time": "0.000"
+    },
+    {
+      "classname": "tests.test_structured_layout",
+      "name": "test_seed_direction_ties_follow_the_original_control_and_target",
+      "file": "tests\\test_structured_layout.py",
+      "line": "52",
+      "time": "0.001"
+    },
+    {
+      "classname": "tests.test_structured_layout",
+      "name": "test_frequent_partner_neighbors_rank_first_and_do_not_expand_footprint",
+      "file": "tests\\test_structured_layout.py",
+      "line": "63",
+      "time": "0.001"
+    },
+    {
+      "classname": "tests.test_structured_layout",
+      "name": "test_cut_vertex_cannot_leave_the_occupied_subgraph_disconnected",
+      "file": "tests\\test_structured_layout.py",
+      "line": "83",
+      "time": "0.001"
+    }
+  ],
+  "release_preparation": "Summary transcribed from the retained XML report. No tests, experiments or validators were executed during this preparation."
+}

@@ -1,0 +1,5 @@
+# PDF producer recorded in all five redrawn figure PDFs.
+matplotlib==3.10.8
+# Required by the R2 script. Their exact R2 versions were not recorded.
+numpy
+pandas

@@ -1,0 +1,94 @@
+{
+  "suites": {
+    "exp2": {
+      "tier1_required": 2280,
+      "tier1_passed": 2280,
+      "tier2_required": 1440,
+      "tier2_passed": 1440,
+      "basis_count": 133760,
+      "max_l2": 4.165426082638614e-14,
+      "ineligible_metadata_consistent": true,
+      "ok": true
+    },
+    "exp3": {
+      "tier1_required": 1800,
+      "tier1_passed": 1800,
+      "tier2_required": 300,
+      "tier2_passed": 300,
+      "basis_count": 76800,
+      "max_l2": 1.1230138020786187e-15,
+      "ineligible_metadata_consistent": true,
+      "ok": true
+    },
+    "exp4": {
+      "tier1_required": 1200,
+      "tier1_passed": 1200,
+      "tier2_required": 720,
+      "tier2_passed": 720,
+      "basis_count": 84480,
+      "max_l2": 6.783333994555701e-15,
+      "ineligible_metadata_consistent": true,
+      "ok": true
+    },
+    "exp5": {
+      "tier1_required": 350,
+      "tier1_passed": 350,
+      "tier2_required": 210,
+      "tier2_passed": 210,
+      "basis_count": 24640,
+      "max_l2": 3.2083237285055726e-14,
+      "ineligible_metadata_consistent": true,
+      "ok": true
+    }
+  },
+  "total": {
+    "tier1_required": 5280,
+    "tier1_passed": 5280,
+    "tier2_required": 2460,
+    "tier2_passed": 2460,
+    "basis_count": 295040,
+    "max_l2": 4.165426082638614e-14,
+    "ineligible_metadata_consistent": true,
+    "ok": true
+  },
+  "total_scope": [
+    "exp2",
+    "exp3",
+    "exp4"
+  ],
+  "threshold_strict": 1e-12,
+  "sensitivity_circuits": [
+    "qasmbench.qasm2.qaoa.q06",
+    "mqt.alg.graphstate.q08.d03.s17",
+    "qasmbench.qasm2.ising.q10",
+    "controlled.efficient_su2_ryrz.q12.r02",
+    "mqt.alg.graphstate.q16.d03.s17"
+  ],
+  "resource_checks": {
+    "exp2": {
+      "resource_rows": 2280,
+      "gate_depth_proxy_rows_passed": 2280,
+      "method_budget_rows_passed": 2280,
+      "ok": true
+    },
+    "exp3": {
+      "resource_rows": 1800,
+      "gate_depth_proxy_rows_passed": 1800,
+      "method_budget_rows_passed": 1800,
+      "ok": true
+    },
+    "exp4": {
+      "resource_rows": 1200,
+      "gate_depth_proxy_rows_passed": 1200,
+      "method_budget_rows_passed": 1200,
+      "ok": true
+    },
+    "exp5": {
+      "resource_rows": 350,
+      "gate_depth_proxy_rows_passed": 350,
+      "method_budget_rows_passed": 350,
+      "ok": true
+    }
+  },
+  "distinct_verified_inputs": 71
+}

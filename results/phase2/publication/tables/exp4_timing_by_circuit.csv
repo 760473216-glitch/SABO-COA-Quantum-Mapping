@@ -1,0 +1,41 @@
+circuit_id,topology,method,n_runs,mapping_seconds_mean,mapping_seconds_std
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Full SABO-COA,30,1.3313647800001491,0.10616738623939018
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm+Schedule,30,1.422753429999769,0.1682597083644901
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,Perm-only,30,1.497192596666961,0.11881865247986054
+qasmbench.qasm2.qaoa.q06,IBM-QX5-undirected,SABO-COA w/o key,30,1.3466929133338756,0.1681443361299537
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Full SABO-COA,30,0.43937738666742615,0.047606248000668094
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm+Schedule,30,0.4740698366673314,0.05009534764025688
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,Perm-only,30,0.4724021433340871,0.051380482813873904
+synthetic.maxcut3.q06.p1,IBM-QX5-undirected,SABO-COA w/o key,30,0.431617956666499,0.0671592919555847
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Full SABO-COA,30,0.6759078833320624,0.055247370964720904
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm+Schedule,30,0.744767943334106,0.08225604505372013
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,Perm-only,30,0.7600229199995131,0.07004333705325003
+synthetic.maxcut3.q08.p1,IBM-QX5-undirected,SABO-COA w/o key,30,0.6983150000000024,0.09096559492123478
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Full SABO-COA,30,1.2237344433337662,0.10701768269022356
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm+Schedule,30,1.2752144866664215,0.12588008827351688
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,Perm-only,30,1.3155651266662365,0.16335219353513278
+synthetic.maxcut3.q08.p2,IBM-QX5-undirected,SABO-COA w/o key,30,1.2870421366661806,0.1542069555202237
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Full SABO-COA,30,0.9158393933333476,0.08365670833118512
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm+Schedule,30,0.9051433466665912,0.11581307534817666
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,Perm-only,30,0.9586785533334478,0.11019512947569066
+synthetic.maxcut3.q10.p1,IBM-QX5-undirected,SABO-COA w/o key,30,0.9296962866668764,0.10849731276398582
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Full SABO-COA,30,1.7608311500002551,0.12393081397908207
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm+Schedule,30,1.855922136666777,0.18905101903937113
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,Perm-only,30,1.906278059999992,0.1474026807839463
+synthetic.maxcut3.q10.p2,IBM-QX5-undirected,SABO-COA w/o key,30,1.7590913300002284,0.22561622993726196
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Full SABO-COA,30,1.085321196666094,0.13276320079979126
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm+Schedule,30,1.1452823433331407,0.14217844150609601
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,Perm-only,30,1.1951730399998874,0.15816077977251775
+synthetic.maxcut3.q12.p1,IBM-QX5-undirected,SABO-COA w/o key,30,1.1659364933325074,0.10259501592229861
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Full SABO-COA,30,2.1711455699994984,0.21378354571316704
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm+Schedule,30,2.3739851866659594,0.2569862994362034
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,Perm-only,30,2.357147613333412,0.25769096245715106
+synthetic.maxcut3.q12.p2,IBM-QX5-undirected,SABO-COA w/o key,30,2.3014804566657405,0.24661401869762573
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Full SABO-COA,30,1.476241516666778,0.19784218744885196
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm+Schedule,30,1.383872370000366,0.20651515545265228
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,Perm-only,30,1.4966789033339107,0.14242600800449806
+synthetic.maxcut3.q14.p1,IBM-QX5-undirected,SABO-COA w/o key,30,1.4736575833332608,0.1390699638138313
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Full SABO-COA,30,2.996221426666792,0.34451401059893827
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm+Schedule,30,2.8549492099996616,0.47270343495820977
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,Perm-only,30,3.1402501699997325,0.24939872848203495
+synthetic.maxcut3.q14.p2,IBM-QX5-undirected,SABO-COA w/o key,30,3.070482340000793,0.29286193410371486

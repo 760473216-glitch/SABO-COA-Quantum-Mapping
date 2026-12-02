@@ -1,0 +1,56 @@
+% Requires longtable, booktabs, array, and either lscape or pdflscape.
+\begingroup
+\setlength{\tabcolsep}{2pt}
+\small
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.2578\linewidth}>{\raggedright\arraybackslash}p{0.1933\linewidth}>{\raggedright\arraybackslash}p{0.1719\linewidth}>{\raggedright\arraybackslash}p{0.0644\linewidth}>{\raggedright\arraybackslash}p{0.1826\linewidth}}
+\toprule
+circuit\_\allowbreak{}id & topology & method & n\_\allowbreak{}runs & Time (s) \\
+\midrule
+\endfirsthead
+\toprule
+circuit\_\allowbreak{}id & topology & method & n\_\allowbreak{}runs & Time (s) \\
+\midrule
+\endhead
+qasmbench.\allowbreak{}qasm2.\allowbreak{}qaoa.\allowbreak{}q06 & IBM-\allowbreak{}QX5-\allowbreak{}undirected & Full SABO-COA & 30 & 1.3314 ± 0.1062 \\
+qasmbench.\allowbreak{}qasm2.\allowbreak{}qaoa.\allowbreak{}q06 & IBM-\allowbreak{}QX5-\allowbreak{}undirected & Perm+Schedule & 30 & 1.4228 ± 0.1683 \\
+qasmbench.\allowbreak{}qasm2.\allowbreak{}qaoa.\allowbreak{}q06 & IBM-\allowbreak{}QX5-\allowbreak{}undirected & Perm-\allowbreak{}only & 30 & 1.4972 ± 0.1188 \\
+qasmbench.\allowbreak{}qasm2.\allowbreak{}qaoa.\allowbreak{}q06 & IBM-\allowbreak{}QX5-\allowbreak{}undirected & SABO-COA w/o key & 30 & 1.3467 ± 0.1681 \\
+synthetic.\allowbreak{}maxcut3.\allowbreak{}q06.\allowbreak{}p1 & IBM-\allowbreak{}QX5-\allowbreak{}undirected & Full SABO-COA & 30 & 0.43938 ± 0.04761 \\
+synthetic.\allowbreak{}maxcut3.\allowbreak{}q06.\allowbreak{}p1 & IBM-\allowbreak{}QX5-\allowbreak{}undirected & Perm+Schedule & 30 & 0.47407 ± 0.0501 \\
+synthetic.\allowbreak{}maxcut3.\allowbreak{}q06.\allowbreak{}p1 & IBM-\allowbreak{}QX5-\allowbreak{}undirected & Perm-\allowbreak{}only & 30 & 0.4724 ± 0.05138 \\
+synthetic.\allowbreak{}maxcut3.\allowbreak{}q06.\allowbreak{}p1 & IBM-\allowbreak{}QX5-\allowbreak{}undirected & SABO-COA w/o key & 30 & 0.43162 ± 0.06716 \\
+synthetic.\allowbreak{}maxcut3.\allowbreak{}q08.\allowbreak{}p1 & IBM-\allowbreak{}QX5-\allowbreak{}undirected & Full SABO-COA & 30 & 0.67591 ± 0.05525 \\
+synthetic.\allowbreak{}maxcut3.\allowbreak{}q08.\allowbreak{}p1 & IBM-\allowbreak{}QX5-\allowbreak{}undirected & Perm+Schedule & 30 & 0.74477 ± 0.08226 \\
+synthetic.\allowbreak{}maxcut3.\allowbreak{}q08.\allowbreak{}p1 & IBM-\allowbreak{}QX5-\allowbreak{}undirected & Perm-\allowbreak{}only & 30 & 0.76002 ± 0.07004 \\
+synthetic.\allowbreak{}maxcut3.\allowbreak{}q08.\allowbreak{}p1 & IBM-\allowbreak{}QX5-\allowbreak{}undirected & SABO-COA w/o key & 30 & 0.69832 ± 0.09097 \\
+synthetic.\allowbreak{}maxcut3.\allowbreak{}q08.\allowbreak{}p2 & IBM-\allowbreak{}QX5-\allowbreak{}undirected & Full SABO-COA & 30 & 1.2237 ± 0.107 \\
+synthetic.\allowbreak{}maxcut3.\allowbreak{}q08.\allowbreak{}p2 & IBM-\allowbreak{}QX5-\allowbreak{}undirected & Perm+Schedule & 30 & 1.2752 ± 0.1259 \\
+synthetic.\allowbreak{}maxcut3.\allowbreak{}q08.\allowbreak{}p2 & IBM-\allowbreak{}QX5-\allowbreak{}undirected & Perm-\allowbreak{}only & 30 & 1.3156 ± 0.1634 \\
+synthetic.\allowbreak{}maxcut3.\allowbreak{}q08.\allowbreak{}p2 & IBM-\allowbreak{}QX5-\allowbreak{}undirected & SABO-COA w/o key & 30 & 1.287 ± 0.1542 \\
+synthetic.\allowbreak{}maxcut3.\allowbreak{}q10.\allowbreak{}p1 & IBM-\allowbreak{}QX5-\allowbreak{}undirected & Full SABO-COA & 30 & 0.91584 ± 0.08366 \\
+synthetic.\allowbreak{}maxcut3.\allowbreak{}q10.\allowbreak{}p1 & IBM-\allowbreak{}QX5-\allowbreak{}undirected & Perm+Schedule & 30 & 0.90514 ± 0.1158 \\
+synthetic.\allowbreak{}maxcut3.\allowbreak{}q10.\allowbreak{}p1 & IBM-\allowbreak{}QX5-\allowbreak{}undirected & Perm-\allowbreak{}only & 30 & 0.95868 ± 0.1102 \\
+synthetic.\allowbreak{}maxcut3.\allowbreak{}q10.\allowbreak{}p1 & IBM-\allowbreak{}QX5-\allowbreak{}undirected & SABO-COA w/o key & 30 & 0.9297 ± 0.1085 \\
+synthetic.\allowbreak{}maxcut3.\allowbreak{}q10.\allowbreak{}p2 & IBM-\allowbreak{}QX5-\allowbreak{}undirected & Full SABO-COA & 30 & 1.7608 ± 0.1239 \\
+synthetic.\allowbreak{}maxcut3.\allowbreak{}q10.\allowbreak{}p2 & IBM-\allowbreak{}QX5-\allowbreak{}undirected & Perm+Schedule & 30 & 1.8559 ± 0.1891 \\
+synthetic.\allowbreak{}maxcut3.\allowbreak{}q10.\allowbreak{}p2 & IBM-\allowbreak{}QX5-\allowbreak{}undirected & Perm-\allowbreak{}only & 30 & 1.9063 ± 0.1474 \\
+synthetic.\allowbreak{}maxcut3.\allowbreak{}q10.\allowbreak{}p2 & IBM-\allowbreak{}QX5-\allowbreak{}undirected & SABO-COA w/o key & 30 & 1.7591 ± 0.2256 \\
+synthetic.\allowbreak{}maxcut3.\allowbreak{}q12.\allowbreak{}p1 & IBM-\allowbreak{}QX5-\allowbreak{}undirected & Full SABO-COA & 30 & 1.0853 ± 0.1328 \\
+synthetic.\allowbreak{}maxcut3.\allowbreak{}q12.\allowbreak{}p1 & IBM-\allowbreak{}QX5-\allowbreak{}undirected & Perm+Schedule & 30 & 1.1453 ± 0.1422 \\
+synthetic.\allowbreak{}maxcut3.\allowbreak{}q12.\allowbreak{}p1 & IBM-\allowbreak{}QX5-\allowbreak{}undirected & Perm-\allowbreak{}only & 30 & 1.1952 ± 0.1582 \\
+synthetic.\allowbreak{}maxcut3.\allowbreak{}q12.\allowbreak{}p1 & IBM-\allowbreak{}QX5-\allowbreak{}undirected & SABO-COA w/o key & 30 & 1.1659 ± 0.1026 \\
+synthetic.\allowbreak{}maxcut3.\allowbreak{}q12.\allowbreak{}p2 & IBM-\allowbreak{}QX5-\allowbreak{}undirected & Full SABO-COA & 30 & 2.1711 ± 0.2138 \\
+synthetic.\allowbreak{}maxcut3.\allowbreak{}q12.\allowbreak{}p2 & IBM-\allowbreak{}QX5-\allowbreak{}undirected & Perm+Schedule & 30 & 2.374 ± 0.257 \\
+synthetic.\allowbreak{}maxcut3.\allowbreak{}q12.\allowbreak{}p2 & IBM-\allowbreak{}QX5-\allowbreak{}undirected & Perm-\allowbreak{}only & 30 & 2.3571 ± 0.2577 \\
+synthetic.\allowbreak{}maxcut3.\allowbreak{}q12.\allowbreak{}p2 & IBM-\allowbreak{}QX5-\allowbreak{}undirected & SABO-COA w/o key & 30 & 2.3015 ± 0.2466 \\
+synthetic.\allowbreak{}maxcut3.\allowbreak{}q14.\allowbreak{}p1 & IBM-\allowbreak{}QX5-\allowbreak{}undirected & Full SABO-COA & 30 & 1.4762 ± 0.1978 \\
+synthetic.\allowbreak{}maxcut3.\allowbreak{}q14.\allowbreak{}p1 & IBM-\allowbreak{}QX5-\allowbreak{}undirected & Perm+Schedule & 30 & 1.3839 ± 0.2065 \\
+synthetic.\allowbreak{}maxcut3.\allowbreak{}q14.\allowbreak{}p1 & IBM-\allowbreak{}QX5-\allowbreak{}undirected & Perm-\allowbreak{}only & 30 & 1.4967 ± 0.1424 \\
+synthetic.\allowbreak{}maxcut3.\allowbreak{}q14.\allowbreak{}p1 & IBM-\allowbreak{}QX5-\allowbreak{}undirected & SABO-COA w/o key & 30 & 1.4737 ± 0.1391 \\
+synthetic.\allowbreak{}maxcut3.\allowbreak{}q14.\allowbreak{}p2 & IBM-\allowbreak{}QX5-\allowbreak{}undirected & Full SABO-COA & 30 & 2.9962 ± 0.3445 \\
+synthetic.\allowbreak{}maxcut3.\allowbreak{}q14.\allowbreak{}p2 & IBM-\allowbreak{}QX5-\allowbreak{}undirected & Perm+Schedule & 30 & 2.8549 ± 0.4727 \\
+synthetic.\allowbreak{}maxcut3.\allowbreak{}q14.\allowbreak{}p2 & IBM-\allowbreak{}QX5-\allowbreak{}undirected & Perm-\allowbreak{}only & 30 & 3.1403 ± 0.2494 \\
+synthetic.\allowbreak{}maxcut3.\allowbreak{}q14.\allowbreak{}p2 & IBM-\allowbreak{}QX5-\allowbreak{}undirected & SABO-COA w/o key & 30 & 3.0705 ± 0.2929 \\
+\bottomrule
+\end{longtable}
+\endgroup

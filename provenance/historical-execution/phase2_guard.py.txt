@@ -1,0 +1,85 @@
+"""Start/finish the full-run isolation comparison against the same persisted snapshot."""
+import argparse
+import gzip
+import hashlib
+import json
+import os
+from datetime import datetime, timezone
+from pathlib import Path
+
+from scripts.export_protocol import ROOT, RESULTS, verify_frozen
+from scripts.run_smoke import _environment
+from src.benchmark_adapter import DEFAULT_ROOT, snapshot_checkout
+
+OUT = RESULTS / "phase2"
+BASE = OUT / "checkout_before.json.gz"
+FROZEN_PROTOCOL_SHA = "935f13f69134c9c357320529ea1982f60c457096a47a7226c1c6ae76bdb90e62"
+
+
+def now():
+    return datetime.now(timezone.utc).isoformat()
+
+
+def atomic_json(path, data):
+    path = Path(path)
+    tmp = path.with_name(f".{path.name}.{os.getpid()}.tmp")
+    tmp.write_text(json.dumps(data, ensure_ascii=False, allow_nan=False, indent=2) + "\n", encoding="utf-8")
+    os.replace(tmp, path)
+
+
+def check_protocol():
+    if verify_frozen() != FROZEN_PROTOCOL_SHA:
+        raise ValueError("phase 1.5 implementation or approved protocol drift")
+
+
+def encoded_snapshot():
+    return {str(k): [v.hex() if isinstance(v, bytes) else v for v in values]
+            for k, values in snapshot_checkout(DEFAULT_ROOT).items()}
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("stage", choices=("start", "finish"))
+    stage = parser.parse_args().stage
+    check_protocol()
+    probe = json.loads((OUT / "probe_54q/summary.json").read_bytes())
+    if not probe["complete"] or probe["protocol_sha256"] != FROZEN_PROTOCOL_SHA:
+        raise ValueError("verified 54Q probe unavailable")
+    if stage == "start":
+        if BASE.exists():
+            if not (OUT / "run_start.json").exists():
+                raise RuntimeError("missing start manifest for existing baseline")
+            print("Reusing original start manifest", flush=True)
+            return
+        before = encoded_snapshot()
+        tmp = BASE.with_suffix(".tmp")
+        with gzip.open(tmp, "wt", encoding="utf8") as stream:
+            json.dump(before, stream, sort_keys=True, separators=(",", ":"))
+        os.replace(tmp, BASE)
+        atomic_json(OUT / "run_start.json", {
+            "utc": now(), "environment": _environment(16), "verified_entries": len(before),
+            "frozen_protocol_sha256": FROZEN_PROTOCOL_SHA,
+            "snapshot_sha256": hashlib.sha256(BASE.read_bytes()).hexdigest(),
+            "probe_sabo_seconds": probe["sabo_mapping_seconds"],
+            "probe_overrun_accepted_by_user": True, "requested_workers": 16,
+        })
+        print("Captured initial isolation baseline:", len(before), flush=True)
+        return
+    start = json.loads((OUT / "run_start.json").read_bytes())
+    if hashlib.sha256(BASE.read_bytes()).hexdigest() != start["snapshot_sha256"]:
+        raise RuntimeError("starting evidence damaged")
+    with gzip.open(BASE, "rt", encoding="utf8") as stream:
+        before = json.load(stream)
+    after = encoded_snapshot()
+    changes = [k for k in before.keys() | after.keys() if before.get(k) != after.get(k)]
+    result = {"start_utc": start["utc"], "finish_utc": now(), "before_entries": len(before),
+              "after_entries": len(after), "changed_entries": len(changes), "changed_examples": sorted(changes)[:40],
+              "frozen_protocol_sha256": FROZEN_PROTOCOL_SHA, "frozen_sources_match": True}
+    atomic_json(OUT / "readonly_final.json", result)
+    print(json.dumps(result), flush=True)
+    if changes or len(before) != 19466:
+        raise RuntimeError("external checkout did not pass its full-run audit")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,398 @@
+"""Run the four phase 1.5 V1 smoke circuits on directed IBM QX5, at seed 42."""
+from __future__ import annotations
+
+import argparse
+import csv
+import hashlib
+import io
+import json
+import os
+import platform
+import sys
+from concurrent.futures import ProcessPoolExecutor, as_completed
+from contextlib import contextmanager
+from dataclasses import asdict, dataclass
+from datetime import datetime, timezone
+from importlib import metadata
+from pathlib import Path
+from time import perf_counter_ns
+
+PROJECT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(PROJECT))
+sys.dont_write_bytecode = True
+os.environ["PYTHONDONTWRITEBYTECODE"] = "1"
+
+from src.baselines import astar, ref_greedy, sabre
+from src.benchmark_adapter import BenchmarkAdapter, READ_INTERFACES, snapshot_checkout
+from src.circuit_ir import bind_parameters, to_ir
+from src.equivalence import verify_tier2
+from src.sabo_coa import optimize
+from src.topologies import qx5
+
+METHODS = ("Ref-Greedy", "A*", "SABRE", "SABO-COA")
+DEPENDENCIES = ("numpy", "scipy", "networkx", "qiskit", "matplotlib", "pandas", "pytest")
+CONFIG = PROJECT / "config/default_config.yaml"
+PHASE1 = PROJECT / "results"
+RESULTS = PHASE1 / "phase1_5"
+CHECKPOINT = RESULTS / "smoke.jsonl"
+RUN_ID = 0
+MAX_FES = 820
+MEDIUM_CIRCUIT = "mqt.alg.graphstate.q08.d03.s17"
+SMOKE_IDS = frozenset(("controlled.efficient_su2_ryrz.q04.r02", "mqt.alg.graphstate.q04.d03.s17",
+                       "qasmbench.qasm2.qaoa.q06", MEDIUM_CIRCUIT))
+
+
+def _canonical(obj):
+    return json.dumps(obj, sort_keys=True, ensure_ascii=False, separators=(",", ":"),
+                      allow_nan=False).encode("utf-8")
+
+
+def _digest(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def _write_text(path, content):
+    temp = path.with_suffix(path.suffix + ".tmp")
+    temp.write_text(content, encoding="utf-8", newline="")
+    temp.replace(path)
+
+
+def _write_json(path, obj):
+    _write_text(path, json.dumps(obj, indent=2, ensure_ascii=False, allow_nan=False) + "\n")
+
+
+@contextmanager
+def _exclusive_lock():
+    # OS locks are released on process exit, including a crash during a checkpoint append.
+    lock_path = PROJECT / ".cache/smoke.lock"
+    lock_path.parent.mkdir(exist_ok=True)
+    with lock_path.open("a+b") as lock:
+        if lock.tell() == 0:
+            lock.write(b"0")
+            lock.flush()
+        lock.seek(0)
+        try:
+            if os.name == "nt":
+                import msvcrt
+                msvcrt.locking(lock.fileno(), msvcrt.LK_NBLCK, 1)
+            else:
+                import fcntl
+                fcntl.flock(lock.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except OSError as exc:
+            raise RuntimeError("Another smoke runner owns the result files") from exc
+        yield
+
+
+def _environment(workers):
+    cpu = platform.processor()
+    if os.name == "nt":
+        import winreg
+        with winreg.OpenKey(winreg.HKEY_LOCAL_MACHINE,
+                            r"HARDWARE\DESCRIPTION\System\CentralProcessor\0") as key:
+            cpu = winreg.QueryValueEx(key, "ProcessorNameString")[0].strip()
+    return {
+        "os": platform.platform(), "machine": platform.machine(),
+        "cpu": cpu, "logical_cpus": os.cpu_count(), "workers": workers,
+        "python": sys.version, "executable": sys.executable,
+        "packages": {name: metadata.version(name) for name in DEPENDENCIES},
+        "thread_settings": {name: os.environ.get(name) for name in
+                            ("OPENBLAS_NUM_THREADS", "OMP_NUM_THREADS", "RAYON_NUM_THREADS",
+                             "QISKIT_PARALLEL")},
+    }
+
+
+@dataclass(frozen=True)
+class FrozenInput:
+    ir: object
+    bound: object
+    sha256: str
+    source_instruction_count: int
+    source_parameter_count: int
+    source_cx: int
+    source_cz: int
+    source_depth: int
+
+
+def _load_inputs(config, adapter):
+    ids = config["smoke_circuit_ids"]
+    if len(ids) != len(SMOKE_IDS) or set(ids) != SMOKE_IDS:
+        raise ValueError("phase 1.5 smoke needs the original three circuits and V1 GraphState 8Q")
+    if (config["base_seed"], config["param_seed"], config["population_size"],
+            config["iterations"]) != (42, 42, 20, 40):
+        raise ValueError("paired smoke protocol requires both seeds 42 and population 20 for 40 generations")
+    inputs = {}
+    for cid in ids:
+        source = adapter.load(cid)
+        if not 1 <= source.num_qubits <= 10 or (cid.startswith("controlled.") and not source.parameters):
+            raise ValueError(f"unexpected smoke circuit width or missing Controlled parameters: {cid}")
+        bound = bind_parameters(source, param_seed=config["param_seed"])
+        named_gates = source.count_ops()
+        inputs[cid] = FrozenInput(to_ir(bound), bound, adapter.asset_hash(cid),
+                                  len(source.data), len(source.parameters),
+                                  named_gates.get("cx", 0), named_gates.get("cz", 0), source.depth())
+    return inputs
+
+
+def _protocol(config, environment, inputs):
+    paths = [*sorted((PROJECT / "src").glob("*.py")), Path(__file__).resolve(), CONFIG,
+             PROJECT / "scripts/local.ps1"]
+    hashes = {p.relative_to(PROJECT).as_posix(): _digest(p.read_bytes()) for p in paths}
+    protocol = {"config": config, "source_sha256": hashes, "environment": environment,
+                "assets": {cid: sample.sha256 for cid, sample in inputs.items()},
+                "methods": METHODS, "topology": qx5().name, "run_id": RUN_ID}
+    return _digest(_canonical(protocol)), protocol
+
+
+def _key(row):
+    return row["circuit_id"], row["topology"], row["method"], row["run_id"]
+
+
+def _restore(fingerprint):
+    records = {}
+    if not CHECKPOINT.exists():
+        return records
+    with CHECKPOINT.open("r+b") as stream:
+        while True:
+            pos = stream.tell()
+            line = stream.readline()
+            if not line:
+                break
+            if not line.endswith(b"\n"):
+                # Appends always include the newline. A torn tail never committed.
+                stream.seek(pos)
+                stream.truncate()
+                break
+            row = json.loads(line)
+            checksum = row.pop("record_sha256")
+            if _digest(_canonical(row)) != checksum:
+                raise ValueError(f"invalid checkpoint checksum at byte {pos}")
+            if row["protocol_sha256"] != fingerprint:
+                continue
+            key = _key(row)
+            if key in records or not row["tier1_pass"] or not 0 <= row["max_l2"] < 1e-12:
+                raise ValueError(f"inconsistent verified checkpoint: {key}")
+            records[key] = row
+    return records
+
+
+def _append(row):
+    saved = {**row, "record_sha256": _digest(_canonical(row))}
+    with CHECKPOINT.open("ab") as stream:
+        stream.write(_canonical(saved) + b"\n")
+        stream.flush()
+        os.fsync(stream.fileno())
+
+
+def _set_inputs(inputs, config, fingerprint):
+    global _INPUTS, _CONFIG, _FINGERPRINT, _GRAPH
+    _INPUTS, _CONFIG, _FINGERPRINT, _GRAPH = inputs, config, fingerprint, qx5(directed=True)
+
+
+def _search_record(search, config):
+    """Check every generation charged its routed proposals, including elite polishing."""
+    population, generations = config["population_size"], config["iterations"]
+    expected = [population * (i + 2) for i in range(generations)]
+    if search.evaluations != MAX_FES or [g.evaluations for g in search.history] != expected:
+        raise ValueError("SABO-COA violated the 820-call smoke budget or a generation budget")
+    archive = []
+    for point, metrics, score in zip(search.archive, search.archive_metrics, search.archive_scores,
+                                     strict=True):
+        archive.append({"objectives": point._asdict(), "metrics": asdict(metrics),
+                        "score": float(score), "selected": metrics == search.route.metrics})
+    if sum(row["selected"] for row in archive) != 1:
+        raise ValueError("selected SABO-COA route must occur exactly once in the Pareto archive")
+    polish = [g.polish_evaluations for g in search.history]
+    return {"objective_evaluations": search.evaluations, "max_fes": MAX_FES,
+            "structured_seeds": search.seeded_count, "polish_evaluations": sum(polish),
+            "polish_per_generation": polish, "pareto_size": len(archive),
+            "selection_score": float(search.selection_score), "pareto_archive": archive}
+
+
+def _map_verify(key):
+    cid, topology, method, run_id = key
+    sample = _INPUTS[cid]
+    config = _CONFIG
+    seed = config["base_seed"] + run_id
+    if method == "SABO-COA":
+        start = perf_counter_ns()
+        search = optimize(sample.ir, _GRAPH, seed=seed, population_size=config["population_size"],
+                          iterations=config["iterations"], switch_after=config["switch_after"],
+                          restart_after=config["restart_after"])
+        elapsed = perf_counter_ns() - start
+        mapped = search.route
+        diagnostics = _search_record(search, config)
+    else:
+        mapper = {"Ref-Greedy": ref_greedy, "A*": astar, "SABRE": sabre}[method]
+        start = perf_counter_ns()
+        mapped = mapper(sample.ir, _GRAPH, seed=seed)
+        elapsed = perf_counter_ns() - start
+        diagnostics = {"objective_evaluations": None}
+    check = verify_tier2(sample.ir, _GRAPH, mapped, reference_circuit=sample.bound)
+    return {"protocol_sha256": _FINGERPRINT, "circuit_id": cid, "topology": topology,
+            "method": method, "run_id": run_id, "seed": seed, "param_seed": config["param_seed"],
+            "asset_sha256": sample.sha256, "n_qubits": sample.ir.n_qubits,
+            "source_instruction_count": sample.source_instruction_count,
+            "source_parameter_count": sample.source_parameter_count,
+            "source_cx": sample.source_cx, "source_cz": sample.source_cz,
+            "source_depth": sample.source_depth,
+            "mapping_seconds": elapsed / 1e9, **diagnostics,
+            "initial_layout": list(mapped.initial_layout), "final_layout": list(mapped.final_layout),
+            **asdict(mapped.metrics), "tier1_pass": True,
+            "basis_count": check.basis_count, "max_l2": check.max_l2,
+            "tier2_simulator": check.simulator}
+
+
+def _verified_runs(keys, workers, inputs, config, fingerprint):
+    args = inputs, config, fingerprint
+    if not keys:
+        return
+    if workers == 1:
+        _set_inputs(*args)
+        for key in keys:
+            yield _map_verify(key)
+    else:
+        with ProcessPoolExecutor(max_workers=workers, initializer=_set_inputs, initargs=args) as pool:
+            tasks = [pool.submit(_map_verify, key) for key in keys]
+            for future in as_completed(tasks):
+                yield future.result()
+
+
+def _write_csv(rows):
+    fields = ("circuit_id", "n_qubits", "topology", "method", "run_id", "seed",
+              "source_instruction_count", "source_parameter_count", "source_cx", "source_cz",
+              "source_depth", "orig_gates",
+              "orig_cx", "orig_depth", "swaps", "mapped_cx", "mapped_gates", "dir_h_gates",
+              "mapped_depth", "mapping_seconds", "tier1_pass", "basis_count", "max_l2",
+              "objective_evaluations", "max_fes", "structured_seeds", "polish_evaluations",
+              "pareto_size", "selection_score")
+    out = io.StringIO(newline="")
+    writer = csv.DictWriter(out, fieldnames=fields, extrasaction="ignore")
+    writer.writeheader()
+    writer.writerows(rows)
+    _write_text(RESULTS / "smoke.csv", out.getvalue())
+
+
+def _completed_rows(directory):
+    """Read the verified rows for the published protocol, without changing its checkpoint."""
+    summary = json.loads((directory / "smoke_summary.json").read_bytes())
+    if not summary["complete"] or summary["readonly_guard"]["changed_entries"] != 0:
+        raise ValueError(f"cannot compare an incomplete smoke run in {directory}")
+    rows = []
+    with (directory / "smoke.jsonl").open("rb") as stream:
+        for line in stream:
+            row = json.loads(line)
+            checksum = row.pop("record_sha256")
+            if _digest(_canonical(row)) != checksum:
+                raise ValueError(f"invalid historical checkpoint checksum in {directory}")
+            if row["protocol_sha256"] == summary["protocol_sha256"]:
+                rows.append(row)
+    if len(rows) != summary["verified_runs"] or len({_key(r) for r in rows}) != len(rows):
+        raise ValueError(f"verified rows disagree with the smoke summary in {directory}")
+    return rows
+
+
+def _comparison_rows(old, new):
+    before = {_key(r): r for r in old}
+    after = {_key(r): r for r in new}
+    if len(before) != len(old) or len(after) != len(new) or before.keys() != after.keys():
+        raise ValueError("comparison requires one old and one new result for each paired task")
+    rows = []
+    metrics = ("swaps", "mapped_cx", "mapped_gates", "dir_h_gates", "mapped_depth", "max_l2")
+    for key, current in after.items():
+        previous = before[key]
+        for field in ("asset_sha256", "seed", "param_seed", "orig_gates", "orig_cx", "orig_depth",
+                      "basis_count", "objective_evaluations"):
+            if previous[field] != current[field]:
+                raise ValueError(f"old and new {field} differ for {key}")
+        if any(not r["tier1_pass"] or not 0 <= r["max_l2"] < 1e-12 for r in (previous, current)):
+            raise ValueError(f"cannot compare unverified task {key}")
+        row = {field: current[field] for field in ("circuit_id", "topology", "method", "run_id",
+                                                   "seed", "param_seed", "objective_evaluations")}
+        row["old_source"] = "phase1_mapper_replay" if current["circuit_id"] == MEDIUM_CIRCUIT else "phase1_smoke"
+        for field in (*metrics, "mapping_ms"):
+            if field == "mapping_ms":
+                prior, updated = (r["mapping_seconds"] * 1000 for r in (previous, current))
+            else:
+                prior, updated = previous[field], current[field]
+            row.update({f"old_{field}": prior, f"new_{field}": updated, f"delta_{field}": updated - prior})
+        rows.append(row)
+    return rows
+
+
+def _write_comparison():
+    historic = _completed_rows(PHASE1)
+    medium = json.loads((RESULTS / "old_medium.json").read_bytes())
+    current = _completed_rows(RESULTS)
+    if len(medium) != len(METHODS) or any(
+            r["circuit_id"] != MEDIUM_CIRCUIT or r["readonly_guard"]["changed_entries"] != 0
+            for r in medium):
+        raise ValueError("expected four verified phase-one replays for the 8-qubit comparison")
+    expected = {(cid, qx5().name, method, RUN_ID) for cid in SMOKE_IDS for method in METHODS}
+    if {_key(r) for r in current} != expected:
+        raise ValueError("comparison requires all sixteen phase 1.5 tasks")
+    rows = _comparison_rows([*historic, *medium], current)
+    out = io.StringIO(newline="")
+    writer = csv.DictWriter(out, fieldnames=rows[0].keys())
+    writer.writeheader()
+    writer.writerows(rows)
+    _write_text(RESULTS / "comparison.csv", out.getvalue())
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--workers", type=int, default=1,
+                        help="parallel mapping jobs (default 1 for isolated wall-clock timings)")
+    parser.add_argument("--compare", action="store_true",
+                        help="write comparison.csv from the verified old and new runs")
+    args = parser.parse_args()
+    if args.compare:
+        _write_comparison()
+        print(RESULTS / "comparison.csv")
+        return
+    workers = args.workers
+    if workers < 1:
+        parser.error("--workers must be positive")
+    RESULTS.mkdir(exist_ok=True, parents=True)
+    config = json.loads(CONFIG.read_text(encoding="utf-8"))
+    bench = Path(config["benchmark_root"])
+    with _exclusive_lock():
+        environment = _environment(workers)
+        _write_json(RESULTS / "environment.json", environment)
+        before = snapshot_checkout(bench)
+        summary = {"start_utc": datetime.now(timezone.utc).isoformat(), "complete": False,
+                   "read_interfaces": READ_INTERFACES, "planned_runs": len(SMOKE_IDS) * len(METHODS),
+                   "workers": workers, "max_fes_per_sabo_run": MAX_FES}
+        try:
+            inputs = _load_inputs(config, BenchmarkAdapter(bench))
+            fingerprint, protocol = _protocol(config, environment, inputs)
+            summary.update(protocol_sha256=fingerprint, protocol=protocol)
+            keys = [(cid, qx5().name, method, RUN_ID) for cid in inputs for method in METHODS]
+            records = _restore(fingerprint)
+            if set(records) - set(keys):
+                raise ValueError("unexpected task in the smoke checkpoint")
+            summary["resumed_runs"] = len(records)
+            todo = [key for key in keys if key not in records]
+            for row in _verified_runs(todo, workers, inputs, config, fingerprint):
+                _append(row)
+                records[_key(row)] = row
+                print(f"{row['circuit_id']}  {row['method']}  {row['mapping_seconds']:.6f}s  "
+                      f"L2={row['max_l2']:.3e}", flush=True)
+            rows = [records[key] for key in keys]
+            _write_csv(rows)
+            summary.update(verified_runs=len(rows), tier1_passes=sum(r["tier1_pass"] for r in rows),
+                           numerical_basis_checks=sum(r["basis_count"] for r in rows),
+                           max_l2=max(r["max_l2"] for r in rows), complete=True)
+        finally:
+            after = snapshot_checkout(bench)
+            changed = [str(p) for p in before.keys() | after.keys() if before.get(p) != after.get(p)]
+            summary["readonly_guard"] = {"before_entries": len(before), "after_entries": len(after),
+                                         "changed_entries": len(changed), "examples": sorted(changed)[:20]}
+            summary["complete"] &= not bool(changed)
+            summary["end_utc"] = datetime.now(timezone.utc).isoformat()
+            _write_json(RESULTS / "smoke_summary.json", summary)
+            if changed:
+                raise RuntimeError("external benchmark checkout changed during smoke run")
+
+
+if __name__ == "__main__":
+    main()

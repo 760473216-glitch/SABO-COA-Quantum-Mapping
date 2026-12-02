@@ -1,0 +1,229 @@
+{
+  "protocol": "SABO-COA phase 2 / frozen phase 1.5 mapping protocol, v1",
+  "freeze": {
+    "verified_phase1_5_protocol_sha256": "ecb2217a80078999dad1a249984d64e432da0ffceab0cffd56b449401097cb07",
+    "source_sha256": {
+      "src/__init__.py": "6bb1d45e641ced462e31688be7729728718baeb433fc0792f9079222424274e8",
+      "src/baselines.py": "886799d65772c8851879154c242d2dabd60441be1d93722c6b752627ed4c17e3",
+      "src/benchmark_adapter.py": "8bbe7be4613d8c9c8ec46bc15f3c28fc4c1eccae7a9ce30154fa3ddd70ea1c28",
+      "src/circuit_ir.py": "333d5ce6d62c328123aa5bb508dda30e5117801fd290c7a161369122bb35b358",
+      "src/equivalence.py": "fcb3aa34a45ce5933a5daf5b1d08c187b565cd567aa6f6caa03d21482fced5b9",
+      "src/routing_eval.py": "e9cdbd8f94a881a93c5a7a18381189a7662763cb3e2ceb18beb8dfdf52d4ebb4",
+      "src/sabo_coa.py": "3fbefe1e24673c9bf553180c6b370fae7ea5fa890089b577f60ad9cd422efa59",
+      "src/topologies.py": "1f4641a13ae99b7dfa25a2111a58866b4591bc50d884359832c4d59106e88e85",
+      "scripts/run_smoke.py": "c5b60ae7061ae9d2feaeff40743af995ff6dd91bcdf898b9baee53cbeb9b53c1",
+      "config/default_config.yaml": "ef247c0fd4e622e9562498d9d3d82fde9d363550bf20e43da55e84cdd9f3ed22",
+      "scripts/local.ps1": "028b8b30693b1b9f3212924405d40ab1506bf973abb8b7feefb40c71e824fcd4"
+    },
+    "archive": "results/phase1_5/frozen_mapper.zip",
+    "archive_sha256": "8abddc854675bf978e8b6a33f29b0d8c45b8052ce7e9d4b29519810c21e84441"
+  },
+  "encoding": {
+    "dimension": "number of physical sites + number of logical IR CX gates",
+    "placement": "stable argsort of clipped random keys; first n sites in logical-qubit order",
+    "schedule": "ascending priorities for ready CX, then gate ID; eagerly drain ready 1Q by gate ID",
+    "parameter_binding": "deep copy, Qiskit parameter order, frozen uniform angles; param_seed=42",
+    "rng": "seed=42+run_id; two independent default_rng streams from SeedSequence(seed).spawn(2)",
+    "seeding": "if use_key_qubit: max(1,int(0.4*N+0.5)) structured, including one identity anchor; otherwise zero"
+  },
+  "objective": {
+    "symbols": {
+      "G": "mapped native gate count = metrics.cost",
+      "X": "mapped CX count",
+      "D": "native ASAP depth after SWAP and direction correction",
+      "G0,X0,D0": "pre-routing IR counts/depth on the frozen 1Q+CX basis",
+      "N1": "mapped native one-qubit gates = G-X"
+    },
+    "resource_proxy": "F = 0.999^N1 * 0.99^X * exp(-0.008*D)",
+    "rho_formula": "log1p(-0.01)/log1p(-0.001)",
+    "rho": 10.045309847627674,
+    "loss_minimize": "wC*(G+(rho-1)*X)/max(1,G0+(rho-1)*X0) + wD*D/max(1,D0) + wF*(1-F)",
+    "weight_order": [
+      "wC",
+      "wD",
+      "wF"
+    ],
+    "primary_scalability_sensitivity_weights": [
+      0.6,
+      0.4,
+      0.0
+    ],
+    "archive_axes": [
+      "min G",
+      "min D",
+      "max F",
+      "min X"
+    ],
+    "archive_update": "consider every router evaluation, retain nondominated unique objective tuples",
+    "greedy_and_final_order": [
+      "min loss",
+      "min X",
+      "min G",
+      "min D",
+      "max F"
+    ],
+    "reported_utility": "-loss; same fixed denominators in both search and final archive ranking",
+    "ahp": {
+      "matrix": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          0.5,
+          1,
+          2
+        ],
+        [
+          0.3333333333333333,
+          0.5,
+          1
+        ]
+      ],
+      "method": "normalized principal right eigenvector",
+      "weights": [
+        0.5396145502210747,
+        0.2969613312124973,
+        0.16342411856642794
+      ],
+      "RI3": 0.5247,
+      "CR_formula": "(lambda_max-3)/(2*RI3)",
+      "CR": 0.0087694994418514,
+      "required_CR_strictly_below": 0.1
+    }
+  },
+  "router": {
+    "candidate_edges": "undirected movement edges incident to either endpoint of blocked front CXs; exclude last three SWAP edges unless none remain",
+    "tentative": "pi' is current placement after one candidate SWAP",
+    "score_minimize": "1.5*d_front + 0.6*d_look + 3.5 + 4*U - 6*E + 0.04*B + 0.08*J",
+    "d_front": "sum over blocked front CXs of (undirected distance under pi' minus 1)",
+    "d_look": "sum of gamma[layer]*(distance under pi' minus 1) for future CXs in up to four successive Kahn waves",
+    "gamma": [
+      0.8,
+      0.6,
+      0.6,
+      0.6
+    ],
+    "U": "number of front CXs still nonadjacent under pi'",
+    "E": "number of newly executable CXs = front size - U",
+    "B": "maximum of the two endpoints' most recent SWAP recency weights, zero if absent",
+    "recency_weights_age_0_to_3": [
+      1.0,
+      0.5,
+      0.25,
+      0.125
+    ],
+    "recency_clock": "one tick per emitted logical CX or inserted SWAP; only a SWAP marks its endpoints",
+    "J": "on directed graphs: newly adjacent front CXs in reverse native direction / max(1,E); otherwise 0",
+    "penalty_bounds": {
+      "reuse": [
+        0,
+        0.04
+      ],
+      "reverse": [
+        0,
+        0.08
+      ],
+      "sum": [
+        0,
+        0.12
+      ]
+    },
+    "tie_break": "lexicographically smallest sorted physical edge",
+    "fallback": "after two consecutive SWAPs without CX, take first shortest-path edge for highest-priority blocked gate until a CX executes",
+    "gate_conservation": {
+      "X": "X0+3*SWAP",
+      "undirected_G": "G0+3*SWAP",
+      "directed_G": "G0+7*SWAP+dir_h_gates; dir_h_gates=4 per reversed original CX, excludes SWAP-internal H"
+    }
+  },
+  "search": {
+    "S_switch_default": 8,
+    "tau_restart_default": 5,
+    "stagnation": "previous_best_loss-current_best_loss < 1e-6",
+    "layer_step_caps_sabo": [
+      1.0,
+      0.5
+    ],
+    "coa_contraction": [
+      "Cf=2*(1-t/(2*T))",
+      "0.5*Cf"
+    ],
+    "coa_local_choice": "with probability 0.7 use ranked moves, uniformly among first min(3,count) when available"
+  },
+  "budgets": {
+    "unit": "one call to the frozen route() for one candidate, including duplicate layouts",
+    "initial": "N",
+    "each_of_T_generations": "R + P + (N-R-P) = N",
+    "R": "0 or floor(N/2), charged when a queued COA-stagnation restart is actually evaluated at the beginning of the next generation",
+    "P": "min(2,max(1,N-R-1),len(eligible_moves)) for use_coa=True; zero otherwise; elite polish uses a fixed center in each generation",
+    "ordinary": "N-R-P",
+    "exp2_exp3_full": {
+      "N": 20,
+      "T": 40,
+      "initial": 20,
+      "per_generation": 20,
+      "total": 820
+    },
+    "exp4_each_configuration": {
+      "N": 16,
+      "T": 40,
+      "initial": 16,
+      "per_generation": 16,
+      "total": 656
+    },
+    "exp4_flag_order": [
+      "use_schedule",
+      "use_coa",
+      "use_key_qubit",
+      "use_ahp"
+    ],
+    "exp4_flags": {
+      "Perm-only": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "Perm+Schedule": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "SABO-COA w/o key": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "Full SABO-COA": [
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  },
+  "verification": {
+    "tier1": "all size mappings, DAG/permutation/parameters/native direction/counts/ASAP depth",
+    "tier2": "all computational basis inputs for n<=8; 32 distinct fixed inputs for n=9,10, seed=42; strict max complex-state L2 < 1e-12"
+  },
+  "probe": {
+    "circuit_id": "queko.bntf.q54.d45.qse.s00",
+    "topology": "Sycamore",
+    "seed": 42,
+    "astar_expansion_cap_per_blocked_gate": 64,
+    "astar_lookahead": 4,
+    "serial_methods": [
+      "Ref-Greedy",
+      "A*",
+      "SABRE",
+      "SABO-COA"
+    ],
+    "memory": "fresh process per method",
+    "gate": "pause before any full experiment if SABO-COA mapping wall seconds > 60; exclude load, IR conversion, verification and reporting"
+  },
+  "queko": "map with independently declared device graph; reference optimal depth, swap count and graph comparison are used only after mapping"
+}

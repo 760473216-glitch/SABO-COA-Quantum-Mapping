@@ -1,0 +1,18 @@
+suite,method,logged_evaluations_per_run,number_of_runs
+exp1,COA,15030,300
+exp1,DE,15030,300
+exp1,PSO,15030,300
+exp1,SABO,15030,300
+exp1,SABO-COA,15030,300
+exp2,A*,,570
+exp2,Ref-Greedy,,570
+exp2,SABO-COA,820,570
+exp2,SABRE,,570
+exp3,A*,,600
+exp3,SABO-COA,820,600
+exp3,SABRE,,600
+exp4,Full SABO-COA,656,300
+exp4,Perm+Schedule,656,300
+exp4,Perm-only,656,300
+exp4,SABO-COA w/o key,656,300
+exp5,SABO-COA,820,350

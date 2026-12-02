@@ -1,0 +1,36 @@
+{
+  "source_file": "results/phase2/exp2/runs.jsonl",
+  "source_sha256": "33b8d419da46c39b8a9ed7bb65db24f4dc6a9087c49dabed35d3bd013acb1259",
+  "records_read": 2280,
+  "unique_circuit_ids": 32,
+  "method": "Static extraction and exact duplicate comparison of retained input metadata; no mapping, simulation, performance-statistics computation, or original file edits.",
+  "compared_fields": [
+    "n_qubits",
+    "source_instruction_count",
+    "source_parameter_count",
+    "orig_1q",
+    "orig_cx",
+    "orig_gates",
+    "orig_depth",
+    "asset_sha256",
+    "logical_ir_sha256"
+  ],
+  "within_circuit_consistency": "All compared fields identical across every retained topology, method, and run for each circuit_id.",
+  "field_sources": {
+    "source_instruction_count": "len(raw.data) in scripts/mapping_jobs.py:48-49, before parameter binding and 1Q+CX lowering",
+    "source_parameter_count": "raw.num_parameters in the same input preparation; symbolic parameter count before binding",
+    "orig_1q": "Retained pre-routing normalized IR single-qubit gate count",
+    "orig_cx": "Retained pre-routing normalized IR CNOT count",
+    "orig_gates": "Retained pre-routing normalized IR total gate count G0",
+    "orig_depth": "Retained pre-routing normalized IR ASAP depth D0",
+    "asset_sha256": "Retained exact input-byte fingerprint",
+    "logical_ir_sha256": "Retained bound normalized IR fingerprint"
+  },
+  "table_caption": "Pre-routing characteristics of the 32 primary benchmark circuits. Source instructions and free parameters are counted before parameter binding and lowering. The 1Q, CX, total gate count G0 and ASAP depth D0 refer to the common bound 1Q+CX intermediate representation. Values are copied from retained run metadata and are constant across compared methods, topologies and seeds for each circuit.",
+  "csv_sha256": "078019196cd77e7a7421e2508d6525acae10a3f5d25255ddd99f322ab957a924",
+  "derived_file": "inputs/exp2_pre_routing_inventory.csv",
+  "source_code_locations": [
+    "scripts/mapping_jobs.py",
+    "src/circuit_ir.py"
+  ]
+}

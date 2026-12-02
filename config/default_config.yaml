@@ -1,0 +1,15 @@
+{
+  "benchmark_root": "external/QCB",
+  "base_seed": 42,
+  "param_seed": 42,
+  "population_size": 20,
+  "iterations": 40,
+  "switch_after": 8,
+  "restart_after": 5,
+  "smoke_circuit_ids": [
+    "controlled.efficient_su2_ryrz.q04.r02",
+    "mqt.alg.graphstate.q04.d03.s17",
+    "qasmbench.qasm2.qaoa.q06",
+    "mqt.alg.graphstate.q08.d03.s17"
+  ]
+}

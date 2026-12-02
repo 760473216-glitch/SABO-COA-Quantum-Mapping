@@ -1,0 +1,71 @@
+{
+  "title": "A Hybrid SABO-COA Algorithm for Topology-Constrained Quantum Circuit Mapping",
+  "journal": "Electronics",
+  "manuscript_id": "electronics-4732215",
+  "package_version": "1.0.0",
+  "paper_authors": [
+    {
+      "name": "Hao Jin",
+      "affiliation": "School of Computer and Information Engineering, Harbin University of Commerce, Harbin 150028, China"
+    },
+    {
+      "name": "Pengxiang Han",
+      "affiliation": "School of Computer and Information Engineering, Harbin University of Commerce, Harbin 150028, China"
+    },
+    {
+      "name": "Jincheng Shang",
+      "affiliation": "School of Computer and Information Engineering, Harbin University of Commerce, Harbin 150028, China"
+    },
+    {
+      "name": "Hewen Bai",
+      "affiliation": "School of Computer and Information Engineering, Harbin University of Commerce, Harbin 150028, China"
+    },
+    {
+      "name": "Hui Li",
+      "affiliation": "School of Computer and Information Engineering, Harbin University of Commerce, Harbin 150028, China"
+    }
+  ],
+  "paper_contributions": {
+    "software_investigation_formal_analysis": [
+      "Pengxiang Han",
+      "Hao Jin"
+    ],
+    "validation": [
+      "Jincheng Shang",
+      "Hewen Bai"
+    ]
+  },
+  "funding": [
+    {
+      "program_as_acknowledged": "Heilongjiang Provincial Natural Science Foundation of China",
+      "award_number": "PL2026F004"
+    },
+    {
+      "program_as_acknowledged": "Harbin University of Commerce Doctoral Research Support Plan",
+      "award_number": "22BQ89"
+    }
+  ],
+  "repository": {
+    "host": "GitHub",
+    "owner": "760473216-glitch",
+    "name": "SABO-COA-Quantum-Mapping",
+    "url": "https://github.com/760473216-glitch/SABO-COA-Quantum-Mapping",
+    "maintainer": "Pengxiang Han"
+  },
+  "rights": {
+    "project_software": {
+      "spdx": "MIT",
+      "notice": "Copyright (c) 2026 Pengxiang Han",
+      "file": "LICENSE"
+    },
+    "team_owned_experimental_data_and_documentation": {
+      "spdx": "CC-BY-4.0",
+      "file": "LICENSE-DATA.md",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "third_party_materials": {
+      "terms": "Applicable upstream terms and attributions",
+      "file": "docs/THIRD_PARTY.md"
+    }
+  }
+}

@@ -1,0 +1,5 @@
+suite,tier1_required,tier1_passed,tier2_required,tier2_passed,basis_count,max_l2,ineligible_metadata_consistent,ok
+exp2,2280,2280,1440,1440,133760,4.165426082638614e-14,True,True
+exp3,1800,1800,300,300,76800,1.1230138020786187e-15,True,True
+exp4,1200,1200,720,720,84480,6.783333994555701e-15,True,True
+exp5,350,350,210,210,24640,3.2083237285055726e-14,True,True

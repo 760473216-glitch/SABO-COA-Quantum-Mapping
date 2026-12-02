@@ -1,0 +1,39 @@
+% Requires longtable, booktabs, array, and either lscape or pdflscape.
+\begingroup
+\setlength{\tabcolsep}{2pt}
+\small
+\begin{landscape}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.0644\linewidth}>{\raggedright\arraybackslash}p{0.0967\linewidth}>{\raggedright\arraybackslash}p{0.0644\linewidth}>{\raggedright\arraybackslash}p{0.0258\linewidth}>{\raggedright\arraybackslash}p{0.0644\linewidth}>{\raggedright\arraybackslash}p{0.1482\linewidth}>{\raggedright\arraybackslash}p{0.1224\linewidth}>{\raggedright\arraybackslash}p{0.1418\linewidth}>{\raggedright\arraybackslash}p{0.1418\linewidth}}
+\toprule
+circuit\_\allowbreak{}id & metric & Method & n & W/\allowbreak{}T/\allowbreak{}L & Mean [95\% CI] & Rank biserial & p & Holm p \\
+\midrule
+\endfirsthead
+\toprule
+circuit\_\allowbreak{}id & metric & Method & n & W/\allowbreak{}T/\allowbreak{}L & Mean [95\% CI] & Rank biserial & p & Holm p \\
+\midrule
+\endhead
+all & swaps & Ref-\allowbreak{}Greedy & 570 & 320/\allowbreak{}250/\allowbreak{}0 & 45.32 [33.7, 58.67] & 1 & 3.0114e-54 & 9.0341e-54 \\
+all & mapped\_\allowbreak{}cx & Ref-\allowbreak{}Greedy & 570 & 320/\allowbreak{}250/\allowbreak{}0 & 136 [101.4, 176.9] & 1 & 3.0114e-54 & 9.0341e-54 \\
+all & mapped\_\allowbreak{}gates & Ref-\allowbreak{}Greedy & 570 & 460/\allowbreak{}110/\allowbreak{}0 & 147 [111.2, 186.1] & 1 & 3.1607e-77 & 9.2258e-77 \\
+all & mapped\_\allowbreak{}depth & Ref-\allowbreak{}Greedy & 570 & 480/\allowbreak{}90/\allowbreak{}0 & 69.56 [57.76, 82.14] & 1 & 1.9253e-80 & 5.7758e-80 \\
+all & dir\_\allowbreak{}h\_\allowbreak{}gates & Ref-\allowbreak{}Greedy & 570 & 175/\allowbreak{}393/\allowbreak{}2 & 4.386 [3.502, 5.382] & 0.99708 & 1.1973e-31 & 3.592e-31 \\
+all & f\_\allowbreak{}proxy & Ref-\allowbreak{}Greedy & 570 & 480/\allowbreak{}90/\allowbreak{}0 & 0.1956 [0.1784, 0.2132] & 1 & 2.3014e-80 & 6.9043e-80 \\
+all & mapping\_\allowbreak{}seconds & Ref-\allowbreak{}Greedy & 570 & 0/\allowbreak{}0/\allowbreak{}570 & -5.613 [-7.639, -3.867] & -1 & 4.7149e-95 & 1.4145e-94 \\
+all & swaps & A* & 570 & 307/\allowbreak{}260/\allowbreak{}3 & 39.55 [28.34, 51.74] & 0.99956 & 1.4349e-52 & 2.8698e-52 \\
+all & mapped\_\allowbreak{}cx & A* & 570 & 307/\allowbreak{}260/\allowbreak{}3 & 118.7 [84.36, 156.4] & 0.99956 & 1.4349e-52 & 2.8698e-52 \\
+all & mapped\_\allowbreak{}gates & A* & 570 & 457/\allowbreak{}110/\allowbreak{}3 & 126.1 [92.49, 164.9] & 0.9998 & 3.0753e-77 & 9.2258e-77 \\
+all & mapped\_\allowbreak{}depth & A* & 570 & 474/\allowbreak{}90/\allowbreak{}6 & 51.35 [41.04, 63.05] & 0.99409 & 1.533e-79 & 3.0659e-79 \\
+all & dir\_\allowbreak{}h\_\allowbreak{}gates & A* & 570 & 181/\allowbreak{}384/\allowbreak{}5 & 4.667 [3.775, 5.663] & 0.96251 & 2.0507e-31 & 4.1015e-31 \\
+all & f\_\allowbreak{}proxy & A* & 570 & 477/\allowbreak{}90/\allowbreak{}3 & 0.149 [0.1354, 0.1626] & 0.99893 & 3.3923e-80 & 6.9043e-80 \\
+all & mapping\_\allowbreak{}seconds & A* & 570 & 0/\allowbreak{}0/\allowbreak{}570 & -5.549 [-7.458, -3.748] & -1 & 4.7149e-95 & 1.4145e-94 \\
+all & swaps & SABRE & 570 & 106/\allowbreak{}370/\allowbreak{}94 & -3.516 [-5.77, -1.6] & -0.08199 & 0.31341 & 0.31341 \\
+all & mapped\_\allowbreak{}cx & SABRE & 570 & 106/\allowbreak{}370/\allowbreak{}94 & -10.55 [-17.33, -4.758] & -0.08199 & 0.31341 & 0.31341 \\
+all & mapped\_\allowbreak{}gates & SABRE & 570 & 273/\allowbreak{}197/\allowbreak{}100 & -6.056 [-13, -0.1069] & 0.37604 & 2.9484e-10 & 2.9484e-10 \\
+all & mapped\_\allowbreak{}depth & SABRE & 570 & 330/\allowbreak{}166/\allowbreak{}74 & 1.077 [-0.9141, 2.823] & 0.6208 & 2.5e-27 & 2.5e-27 \\
+all & dir\_\allowbreak{}h\_\allowbreak{}gates & SABRE & 570 & 174/\allowbreak{}382/\allowbreak{}14 & 4.702 [3.804, 5.691] & 0.89683 & 6.0628e-27 & 6.0628e-27 \\
+all & f\_\allowbreak{}proxy & SABRE & 570 & 324/\allowbreak{}155/\allowbreak{}91 & 0.02378 [0.01964, 0.02796] & 0.6566 & 4.5762e-31 & 4.5762e-31 \\
+all & mapping\_\allowbreak{}seconds & SABRE & 570 & 0/\allowbreak{}0/\allowbreak{}570 & -5.608 [-7.582, -3.789] & -1 & 4.7149e-95 & 1.4145e-94 \\
+\bottomrule
+\end{longtable}
+\end{landscape}
+\endgroup

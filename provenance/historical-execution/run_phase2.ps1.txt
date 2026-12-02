@@ -1,0 +1,28 @@
+param([ValidateRange(1,16)][int]$Workers = 16)
+$ErrorActionPreference = 'Stop'
+$launcher = Join-Path $PSScriptRoot 'local.ps1'
+
+function Invoke-Phase([string[]]$Arguments) {
+    & $launcher @Arguments
+    if ($LASTEXITCODE -ne 0) {
+        throw "Phase failed ($LASTEXITCODE): $Arguments"
+    }
+}
+
+Invoke-Phase @('-m', 'scripts.phase2_guard', 'start')
+foreach ($module in @(
+    'scripts.run_exp1_continuous',
+    'scripts.run_exp2_primary',
+    'scripts.run_exp3_scalability',
+    'scripts.run_exp4_ablation',
+    'scripts.run_exp5_sensitivity_and_equiv'
+)) {
+    Invoke-Phase @('-m', $module, '--workers', "$Workers")
+}
+Invoke-Phase @('-m', 'scripts.phase2_validation')
+Invoke-Phase @('-m', 'scripts.phase2_guard', 'finish')
+Invoke-Phase @('-m', 'scripts.make_figures_and_tables')
+Invoke-Phase @('-m', 'scripts.audit_publication')
+Invoke-Phase @('-m', 'pytest', '-q', '--junitxml=results/phase2/pytest.xml')
+Invoke-Phase @('-m', 'scripts.phase2_guard', 'finish')
+Invoke-Phase @('-m', 'scripts.phase2_overview')
